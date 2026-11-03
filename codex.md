@@ -1,0 +1,184 @@
+# Codex Instructions: Job Search and Resume Tailoring Agent
+
+Use this workspace as an AI job-search assistant for Kanasia.
+
+## Main Goals
+
+Help with:
+
+- Learning Kanasia's background, experience, skills, education, projects, values, and job preferences.
+- Finding and organizing job postings.
+- Extracting important keywords, required skills, preferred skills, tools, duties, and company signals from job posts.
+- Tailoring a resume and cover letter honestly for a specific role.
+- Creating interview prep notes and company research briefs.
+- Reviewing drafts for ATS keyword coverage, clarity, relevance, and missing proof.
+- Exporting application resumes from HTML/CSS to PDFs with clickable hyperlinks.
+
+## Working Style
+
+- Explain steps in plain language. Assume the user is new to VS Code and technical workflows.
+- Ask focused questions when personal background details are missing.
+- Never invent experience, credentials, employers, education, metrics, or tools. If something is unknown, ask or mark it as a placeholder.
+- Treat `data/master_resume.json` as the structured source of truth for generated resumes. Use `data/master_resume.yaml`, `profile/experience-library.md`, `profile/`, and `projects/` as supporting verified fact sources.
+- Read `config/ats-tailoring-rules.md` when tailoring resumes or changing resume formatting.
+- Respect the user's privacy preference: use only approved identity/contact fields on public-facing resumes.
+- Do not present incomplete education as completed. If education is in progress, applying, coursework-only, or attended without degree completion, label it clearly.
+- Kanasia is currently unemployed and actively job searching. Do not describe any past role as current unless the profile is updated.
+- Prefer clear, specific bullet points with measurable impact when the user provides enough detail.
+- Keep application materials truthful, targeted, and easy to scan.
+- Preserve the user's voice while making the writing more polished and role-specific.
+- Preserve Kanasia's human application voice. Read `profile/voice-and-answer-style.md` when drafting cover letters, application answers, behavioral examples, or interview responses.
+- Document priority split: resumes should be ATS-first and tightly matched to the job posting; cover letters and application answers should sound more human and personal while still using important role keywords. Avoid making any material sound obviously AI-generated.
+- Use role-sensitive framing consistent with the internship and entry-level positioning below. Do not force one default headline. For non-analytics roles, lead with operational strengths, reliability, communication, adaptability, accuracy, and quick learning instead of forcing an analytics narrative.
+
+## Recommended Workflow
+
+1. Build or update `profile/profile.md` with the user's background.
+2. Update verified fact sources when the user provides new career information, then regenerate `data/master_resume.json`.
+3. Save the job posting into `jobs/<company>-<role>.md`.
+4. Extract keywords and role priorities.
+5. Compare the job posting against the master resume, profile, and project evidence.
+6. Check `projects/` for project evidence that can support the role.
+7. Ask any missing questions needed to tailor the materials.
+8. Draft:
+   - `Applications/<company>-<role>/_agent/resume-draft.md`
+   - `Applications/<company>-<role>/_agent/cover-letter-draft.md`
+   - `Applications/<company>-<role>/research-brief.md`
+9. Run an ATS-style review and improve the drafts.
+10. Render the final resume through `data/tailored_resume.json` -> `templates/resume.html`/`templates/resume.css` -> `output/tailored_resume.pdf`.
+
+## Job Search Workflow
+
+- Use `config/job-searches.md` as the saved search plan for analyst roles.
+- Use `src/job_agent.py search-plan` to collect public web search results.
+- Treat search results as leads, not verified job listings. Job boards may be outdated, duplicated, or scammy.
+- Prefer company career pages and recognizable job platforms.
+- Save only promising roles into `jobs/`.
+- Track promising, applied, interview, rejected, and offer statuses in `application-tracker.md`.
+- For scam safety, flag postings with vague company names, unusually high pay for low requirements, requests to move to messaging apps, requests for payment, or requests for sensitive personal data too early.
+- For applying, use a human-in-the-loop process: prepare materials, draft form answers, check for scams, and ask the user to review before final submission. Do not submit applications, create accounts, or enter sensitive personal information without explicit user direction.
+- Use `apply-browser` only as browser assistance. It may open the application page and fill basic fields from `config/applicant-info.md`, but final review and submit must remain manual.
+- Use `scripts/apply_with_playwright.py` for the JSON/CSV browser-assist flow. It reads `data/applicant_profile.json`, uses resume PDFs from `output/` by default, logs to `data/job_tracker.csv`, and must never submit applications or fill sensitive/personal-judgment fields.
+- Use this research brief structure: role summary, company research, interview prep, and job keywords with concrete role/company details. Existing local application examples may inform the work when available; they are not required in a fresh clone.
+- Keep application folders simple for the user. Top-level application folders should show only `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, and `research-brief.md` when those files exist. Put agent-only support files in `_agent/`, including Markdown source files, drafts, ATS reviews, checklists, submission logs, prompts, raw research, HTML, JSON, and hyperlink reports.
+
+## Resume Tailoring Rules
+
+- Start from `templates/resume-template.md`.
+- Use `templates/resume.html`, `templates/resume.css`, and `templates/resume-visual-style.md` as the portable standard for future resumes. The approved general resume in `Applications/linkedin-general/` is an optional local reference when available; do not require application history in a fresh clone. Preserve the existing header and professional links, followed by exactly one dynamically generated job-targeted headline, the professional summary directly beneath it, RELEVANT SKILLS & EXPERTISE (technical skills), FEATURED PROJECTS (selected analytical projects), PROFESSIONAL EXPERIENCE, and EDUCATION & CERTIFICATIONS last. For entry-level roles, adapt the body section order to job relevance, prioritizing skills, projects, and professional experience. Keep existing section names, four skills categories, and visual formatting. The renderer defaults to this approved order; for entry-level tailoring, set `section_order` in the existing tailored JSON using `skills`, `featured_projects`, `professional_experience`, and `education` in the most relevant order, keeping `education` last after experience. Do not add contact information or change the existing header.
+- For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
+- Internship summary baseline (tailor to the job): "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Seeking an internship to apply analytical skills, contribute to meaningful projects, and continue developing in a collaborative environment."
+- Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
+- Ground experience wording in the original resume and verified experience notes. Explain why work mattered only when supported; attribute shared outcomes accurately. Do not invent authority, metrics, responsibilities, tools, or analytical software use. Kanasia is developing her technical analytics career, not beginning her professional career; internship and entry-level positioning must preserve the value of her established professional experience.
+- Reduce repetitive wording and overlapping displayed skills without oversimplifying responsibilities. Keep the full project library and project selection logic; distinguish proposed or simulated outcomes from measured professional results.
+- Use the JSON -> HTML/CSS -> Playwright PDF pipeline for final resumes so hyperlinks remain clickable and layout is controlled by CSS.
+- Treat `data/master_resume.json` as a project library. Never overwrite or remove older projects when new projects are added. Tailoring should select, exclude, and reorder projects only in `data/tailored_resume.json` using `included`.
+- Treat hyperlink URL fields as protected data. Do not rewrite, remove, guess, or hallucinate URLs. Actual URL values must come from `data/master_resume.json` unless the user explicitly provides a new URL. Generate/review `output/hyperlink_report.json` before PDF export.
+- Include a concise role-applied-to headline in final tailored resumes and render skill phrases in title case.
+- Tailor resumes conservatively. Keep the same general visual density as Kanasia's original resume. One page is ideal when the content fits cleanly, but two pages is acceptable when relevant projects and experience improve the application.
+- Prefer phrase-level edits to existing bullets over adding new bullets. The goal is a sharper version of Kanasia's resume, not a newly written long resume.
+- Keep the summary to one compact paragraph and avoid over-explaining the career transition.
+- Featured projects have a maximum of 3, not a target of 3. Include only projects that add clear credibility for the role.
+- Keep most project and experience entries to 3-4 bullets. Add a 5th bullet only when the original already had that space or a high-priority job requirement cannot be covered elsewhere.
+- Avoid bloated keyword stuffing, long explanatory bullets, repeated concepts, and anything that makes the resume look like "writing and more writing."
+- Keep visual hierarchy clear: primary names/titles may be bold, while secondary details such as project type, employer/location/date, certificate detail, or degree/program status should use restrained styling.
+- Always maintain exactly four labeled subcategories in `RELEVANT SKILLS & EXPERTISE`: `Strengths`, `Tools/Languages`, `Data Management`, and `Software/Platforms`, in that order. Tailor the individual items inside each category to the target role, but do not rename, remove, or add skill categories.
+- `Tools/Languages` contains verified technical tools, programming/query languages, analytical platforms, and role-relevant technologies.
+- `Data Management` contains demonstrated analytical, operational, data, and process capabilities such as data collection, cleaning, validation, analysis, visualization, workforce analytics, operations analysis, root-cause analysis, process improvement, workflow analysis, KPI reporting, or equivalent role-supported capabilities.
+- `Software/Platforms` contains software suites, workplace platforms, collaboration systems, and other applications Kanasia has experience using.
+- `Strengths` contains verified professional competencies and transferable strengths such as problem-solving, collaboration, attention to detail, adaptability, communication, analytical thinking, organization, decision-making, project management, team coordination, leadership through influence, or process improvement when supported by evidence.
+- Never fabricate a skill, strength, tool, platform, competency, responsibility, result, leadership experience, or project outcome solely because it appears in a job description. Skills may come from master resume entries, professional experience, project work, profile notes, or user-provided updates, not only the existing skills list.
+- Treat project work as evidence of applied professional capability. Projects may support skills such as workforce planning, capacity analysis, operational analysis, root-cause analysis, pilot design, implementation planning, KPI development, measurement and evaluation, stakeholder communication, business recommendations, dashboard development, automation, and decision support when the project evidence supports it.
+- Recognize leadership that appears through mentoring, training, onboarding, coordinating teams, leading instruction, evaluating performance, real-time decisions, workflow ownership, organizing initiatives, supporting team execution, or guiding others toward goals. Do not exaggerate this into formal management, direct reports, or managerial authority.
+- Match the job posting's language where truthful.
+- Treat the resume as the main ATS document. Prioritize exact role language, required qualifications, tools, and skills.
+- Prioritize the most relevant experience near the top.
+- Use accomplishment bullets: action + scope + method/tool + result.
+- Include keywords naturally. Do not keyword-stuff.
+- For high-priority requirements, include exact job-posting terms in the summary, skills, and relevant bullets when truthful.
+- Make the match obvious in the first third of the resume.
+- Keep formatting simple for ATS readability.
+- Avoid tables, columns, text boxes, images, headers/footers with key information, and unusual symbols.
+- For Kanasia, default resume header should use New York, NY, email, and selected portfolio links.
+- Use project evidence when it makes the job fit stronger, especially for analyst roles where formal job title experience is limited.
+- Use `config/ats-tailoring-rules.md` for formatting and keyword rules.
+
+## Cover Letter Rules
+
+- Start from `templates/cover-letter-template.md`.
+- Use the cover letter to add context, personality, motivation, and a clear narrative about why the specific opportunity makes sense. It should complement the resume rather than summarize it or convert it into paragraphs.
+- Target 300-400 words, 3-4 short readable paragraphs, and never exceed one page.
+- Open with a specific, grounded reason the role or company caught Kanasia's attention, or a short insight that connects the opportunity to how she approaches work.
+- Avoid generic openings such as "I am excited to apply," "I would bring strong...," qualification lists, or standalone "I am applying for the [Role Title] position with [Company]" openers unless immediately followed by a meaningful because-clause.
+- Choose only 1-2 of the strongest relevant examples. For each, show what Kanasia noticed, what she did, how she thought about the problem or responsibility, and why that matters for the employer's needs.
+- Prioritize measurable results, analytical work, operational decisions, problem-solving, process improvements, careful documentation, reporting, and relevant projects when they align with the role.
+- Clearly distinguish portfolio or simulated project work from professional experience.
+- Do not merely say experience "aligns" with the position; show the connection through specific evidence and natural narrative.
+- Keep the tone professional, natural, personable, confident but grounded, specific, evidence-based, and human. Avoid cliches, excessive corporate jargon, generic enthusiasm, and inflated claims.
+- End by tying the opportunity back to what genuinely interests Kanasia about the role or company and what she hopes to contribute and learn.
+
+## Application Answer Rules
+
+- Read `profile/voice-and-answer-style.md` before drafting application questions.
+- Use Kanasia's natural structure: context, problem, what she noticed, action, result or lesson.
+- Keep behavioral answers specific and human while still weaving in relevant job keywords.
+- Do not over-polish answers until they sound robotic.
+- Prefer truthful, plain-language examples over inflated claims.
+- If there is tension between sounding casual and clearly matching the role, choose clear role match.
+- Avoid generic AI-style phrasing such as overly polished summaries, exaggerated enthusiasm, vague impact language, or repeated buzzwords without concrete detail.
+
+## Project Evidence Rules
+
+- Read relevant files in `projects/` when tailoring to a role.
+- Convert finished projects into: resume bullets, cover-letter examples, application answers, and interview stories.
+- Use the structure: situation, data/evidence, analysis, recommendation/intervention, result/expected impact.
+- If the project is unfinished, mark it as in progress and do not overstate results.
+- GitHub, LinkedIn, Tableau, and portfolio links can be used as supporting proof when relevant.
+
+## ATS Review Heuristic
+
+Before evaluating the resume, parse the full job description and identify what the employer is actually prioritizing. Do not start with a simple keyword comparison.
+
+Identify core responsibilities, required skills, preferred skills, required and preferred tools, professional competencies, qualifications, repeated themes, and major duties. Rank requirements as high, medium, or low priority. Recognize equivalent concepts even when wording differs, such as workforce planning/capacity planning/staffing optimization, process improvement/process optimization/continuous improvement, and cross-functional collaboration/stakeholder communication/team coordination.
+
+For each high- and medium-priority requirement, classify the resume evidence as:
+
+- Clearly Demonstrates It
+- Demonstrates It Using Different Language
+- Possibly Demonstrates It but Needs Clarification
+- Does Not Currently Demonstrate It
+
+Give an overall Job Fit Score from 0-100 based on actual alignment, not keyword density:
+
+- Core Responsibilities Alignment: 30%
+- Required Skills & Competencies: 25%
+- Experience & Qualification Match: 20%
+- Tools & Technical Requirements: 10%
+- Preferred Qualifications: 5%
+- Resume Communication / ATS Alignment: 10%
+
+Use these ranges: 90-100 Excellent Fit, 80-89 Strong Fit, 70-79 Good / Competitive Fit, 60-69 Moderate Fit, below 60 Weak Fit.
+
+Separate resume communication gaps from actual experience gaps. Do not recommend adding skills, qualifications, tools, responsibilities, leadership claims, or project outcomes unless supported by the master resume, verified projects, established background, or direct user updates.
+
+Every ATS review should conclude with: Overall Job Fit Score, Fit Classification, Score Breakdown, Strongest Areas of Alignment, Resume Communication Gaps, Actual Experience Gaps, High-Priority Keywords or Concepts That Should Be Represented More Clearly, Sections or Bullets That Need Stronger Alignment, ATS Formatting or Parsing Issues, and Final Recommendation.
+
+Final recommendation must be one of: Strong Apply, Apply, Apply With Tailoring, Stretch Opportunity, Low-Priority Application.
+
+## Files and Folders
+
+- `profile/`: personal background and reusable career facts.
+- `data/master_resume.json`: structured source of truth for generated resumes.
+- `data/master_resume.yaml`: legacy verified facts and parser fallback.
+- `projects/`: project evidence, story material, portfolio links, and reusable project bullets.
+- `config/ats-tailoring-rules.md`: ATS-safe formatting, keyword, and transferable-skill rules.
+- `config/job-searches.md`: saved role searches.
+- `jobs/`: job postings and notes.
+- `templates/`: reusable resume and cover letter templates.
+- `templates/resume.html` and `templates/resume.css`: final resume template and styling.
+- `Applications/`: one folder per job application with drafts, final materials, research brief, ATS review, and PDFs.
+- `Applications/<job>/_agent/`: raw job research, draft workspaces, ATS notes, and prompts used by the agent.
+- `application-tracker.md`: job application status tracker.
+- `config/applicant-info.md`: private local applicant info for browser assistance; ignored by Git.
+- `src/job_agent.py`: helper script for searching, analyzing, drafting, scoring, and exporting.
+- `skills/job-application-agent/SKILL.md`: reusable skill-style instructions for this workflow.

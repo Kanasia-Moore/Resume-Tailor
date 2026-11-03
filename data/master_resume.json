@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "original_resume": "data/original_resume.pdf",
+    "parsed_text_preview": "Kanasia Moore LinkedIn | GitHub | Tableau Data analyst with a focus on Operations and Workforce analytics, skilled in SQL, Python, and Tableau, with experience analyzing workflows, improving process efficiency and translating data into actionable insights. Brings a background in structured, high-volume environments where data accuracy, process consistency, and clear communication are critical. FEATURED PROJECTS Amazon Operations Strategy & People Analytics Case Study • Internship 04/2026 ● Analyzed end-to-end fulfillment workflows and workforce structures to identify inefficiencies and failure points affecting delivery accuracy ● Performed root-cause analysis on delivery errors, connecting breakdowns in process design and team coordination to operational performance issues ● Synthesized voice-of-customer data to identify recurring service failures and uncover patterns in operational execution ● Designed a workforce structure map and produced a strategic briefing with recommendations",
+    "source_urls": [
+      "http://www.linkedin.com/in/kanasia-moore",
+      "https://github.com/Kanasia-Moore",
+      "https://public.tableau.com/app/profile/kanasia.moore/vizzes",
+      "https://docs.google.com/presentation/d/1dkZtcV6nR7223AF3rZirBFYOQ9dwgW7QV9eP4lKgDUE/edit",
+      "https://www.linkedin.com/posts/kanasia-moore_automation-workflowautomation-n8n-activity-7438310466323410944-N3md?utm_source=share&utm_medium=member_android&rcm=ACoAAC4asDsBBJOEDDTH8IQMUGNZjpEVynJUJpQ",
+      "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing",
+      "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/README.md"
+    ]
+  },
+  "name": "Kanasia Moore",
+  "headline": "Data Analyst",
+  "email": "moorek526@gmail.com",
+  "location": "New York, NY",
+  "links": {
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "http://www.linkedin.com/in/kanasia-moore"
+    },
+    "portfolio": {
+      "label": "GitHub",
+      "url": "https://github.com/Kanasia-Moore"
+    },
+    "tableau": {
+      "label": "Tableau",
+      "url": "https://public.tableau.com/app/profile/kanasia.moore/vizzes"
+    }
+  },
+  "professional_summary": "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Seeking an internship to apply analytical skills, contribute to meaningful projects, and continue developing in a collaborative environment.",
+  "featured_projects": [
+    {
+      "title": "Amazon Operations Strategy and People Analytics Case Study",
+      "link": null,
+      "context": "Internship",
+      "date": "04/2026",
+      "bullets": [
+        "Investigated a reported 150%+ annual attrition rate by cleaning and analyzing public employee voice data from current and former Amazon fulfillment center employees on Glassdoor and YouTube, identifying recurring pain points around burnout, management and communication, and operational pressure.",
+        "Conducted root-cause analysis linking recurring employee pain points to limited recovery time within fulfillment center operations, recommending staggered 5-10 minute recovery periods to reduce operational pressure while maintaining workflow coverage.",
+        "Designed a pilot intervention and 5-slide stakeholder presentation to test the proposed recovery-period strategy, outlining implementation, measurement, and evaluation of its potential workforce and operational impact."
+      ],
+      "tools": [],
+      "themes": [
+        "operations strategy",
+        "people analytics",
+        "fulfillment workflows",
+        "workforce structure",
+        "root-cause analysis"
+      ],
+      "project_url": null,
+      "github_url": null,
+      "dashboard_url": null,
+      "included": true
+    },
+    {
+      "title": "Amazon Operations Strategy & People Analytics Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/README.md"
+      },
+      "context": "Case Study / Pilot Intervention Deck",
+      "date": "2026",
+      "bullets": [
+        "Investigated a reported 150%+ annual attrition rate by cleaning and analyzing public employee voice data from current and former Amazon fulfillment center employees on Glassdoor and YouTube, identifying recurring pain points around burnout, management and communication, and operational pressure.",
+        "Conducted root-cause analysis linking recurring employee pain points to limited recovery time within fulfillment center operations, recommending staggered 5-10 minute recovery periods to reduce operational pressure while maintaining workflow coverage.",
+        "Designed a pilot intervention and 5-slide stakeholder presentation to test the proposed recovery-period strategy, outlining implementation, measurement, and evaluation of its potential workforce and operational impact."
+      ],
+      "tools": [
+        "Python",
+        "Excel",
+        "Google Sheets",
+        "Research",
+        "Presentation Storytelling",
+        "GitHub"
+      ],
+      "themes": [
+        "workforce analytics",
+        "capacity planning",
+        "operations analysis",
+        "attrition risk",
+        "support systems",
+        "stakeholder communication",
+        "intervention design",
+        "portfolio documentation"
+      ],
+      "project_url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/README.md",
+      "github_url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/README.md",
+      "dashboard_url": null,
+      "included": true,
+      "slides_url": "https://docs.google.com/presentation/d/1dkZtcV6nR7223AF3rZirBFYOQ9dwgW7QV9eP4lKgDUE/edit"
+    },
+    {
+      "title": "Workflow Automation Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://www.linkedin.com/posts/kanasia-moore_automation-workflowautomation-n8n-activity-7438310466323410944-N3md?utm_source=share&utm_medium=member_android&rcm=ACoAAC4asDsBBJOEDDTH8IQMUGNZjpEVynJUJpQ"
+      },
+      "context": "Extern guided project",
+      "date": "2026",
+      "bullets": [
+        "Designed and implemented an automated workflow that converts form submissions into pre-generated Gmail follow-up drafts.",
+        "Integrated form data processing with Gmail API actions using trigger-based automation, improving response consistency and turnaround speed.",
+        "Streamlined a repetitive communication process by eliminating manual steps and standardizing output across submissions."
+      ],
+      "tools": [
+        "n8n",
+        "Gmail API"
+      ],
+      "themes": [
+        "workflow automation",
+        "process improvement",
+        "trigger-based automation",
+        "communication workflows"
+      ],
+      "project_url": "https://www.linkedin.com/posts/kanasia-moore_automation-workflowautomation-n8n-activity-7438310466323410944-N3md?utm_source=share&utm_medium=member_android&rcm=ACoAAC4asDsBBJOEDDTH8IQMUGNZjpEVynJUJpQ",
+      "github_url": null,
+      "dashboard_url": null,
+      "included": true
+    },
+    {
+      "title": "Global Superstore Discount Strategy & Profitability Analysis",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis"
+      },
+      "context": "Portfolio Project",
+      "date": "2026",
+      "bullets": [
+        "Analyzed sales, profit, discount behavior, returns, and performance differences across the Global Superstore dataset to identify where revenue was not translating into sustainable profit.",
+        "Used SQL and BigQuery to validate, join, and transform Orders, Returns, and People tables into an analysis-ready structure for KPI reporting.",
+        "Built a Tableau dashboard to compare sales against profit, identify low-margin categories, and surface discount patterns affecting profitability.",
+        "Found that profit loss became more visible at discounts of 30% or higher, especially within the Tables sub-category, and recommended reviewing discount policy and monitoring sales, profit, margin, returns, and discount levels together."
+      ],
+      "tools": [
+        "SQL",
+        "BigQuery",
+        "Tableau",
+        "GitHub"
+      ],
+      "themes": [
+        "profitability analysis",
+        "discount strategy",
+        "KPI reporting",
+        "data validation",
+        "data visualization",
+        "business recommendations"
+      ],
+      "project_url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
+      "github_url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
+      "dashboard_url": null,
+      "included": true
+    },
+    {
+      "title": "Staffing Model Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing"
+      },
+      "context": "Spreadsheet Model",
+      "date": "2026",
+      "bullets": [
+        "Built a simulated workforce staffing model analyzing nearly 5,000 orders across 65 operating hours, using order demand and average handle time to calculate hourly workload and required staffing.",
+        "Compared required staffing against a five-person baseline schedule to identify hourly capacity gaps, finding 52 of 65 modeled hours (80%) were understaffed.",
+        "Developed a demand-responsive staffing scenario with additional capacity above required staffing, demonstrating how optimized scheduling could better align workforce coverage with fluctuating demand."
+      ],
+      "tools": [
+        "Google Sheets"
+      ],
+      "themes": [
+        "staffing model",
+        "workforce planning",
+        "demand planning",
+        "capacity planning",
+        "spreadsheet modeling",
+        "workforce staffing",
+        "hourly workload",
+        "capacity gaps",
+        "demand-responsive staffing",
+        "optimized scheduling"
+      ],
+      "project_url": "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing",
+      "github_url": null,
+      "dashboard_url": null,
+      "included": true
+    }
+  ],
+  "professional_experience": [
+    {
+      "role": "Claims Processor",
+      "organization": "PGBA, Blue Cross Blue Shield",
+      "location": "Remote",
+      "start": "09/2025",
+      "end": "01/2026",
+      "date": "09/2025 - 01/2026",
+      "bullets": [
+        "Processed and reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow.",
+        "Identified and escalated a recurring deferral code on otherwise valid claims; the subsequent system correction reduced deferred claims by about 20%.",
+        "Addressed missing or inconsistent claim data and maintained structured documentation to support accurate processing and follow-up.",
+        "Guided new colleagues through standardized claims procedures during onboarding, reinforcing accuracy and process consistency."
+      ]
+    },
+    {
+      "role": "Transportation Security Officer",
+      "organization": "Department of Homeland Security",
+      "location": "New York, NY",
+      "start": "02/2022",
+      "end": "02/2025",
+      "date": "02/2022 - 02/2025",
+      "bullets": [
+        "Oversaw screening lane operations, coordinating team workflows and applying security procedures to maintain safe, efficient passenger flow.",
+        "Assessed screening anomalies and risks, making time-sensitive decisions and documenting incidents for investigations and operational follow-up.",
+        "Mentored and evaluated new officers, preparing performance reports to assess readiness against operational standards.",
+        "Recommended and coordinated staff moves to an available screening lane during equipment disruptions, helping maintain throughput and limit passenger delays."
+      ]
+    },
+    {
+      "role": "AmeriCorps Member",
+      "organization": "City Year",
+      "location": "New York, NY",
+      "start": "08/2020",
+      "end": "06/2021",
+      "date": "08/2020 - 06/2021",
+      "bullets": [
+        "Tracked and analyzed academic, behavioral, and attendance data for 35+ students, identifying patterns to guide targeted classroom and after-school support.",
+        "Led math instruction for a 6th grade classroom, adapting lessons to student performance and engagement.",
+        "Developed weekly Kahoot-based assessments to measure retention and identify gaps in student understanding.",
+        "Coordinated daily program activities and team communication to keep student support aligned with program goals."
+      ]
+    },
+    {
+      "role": "Enumerator",
+      "organization": "U.S. Census Bureau",
+      "location": "New York, NY",
+      "start": "06/2020",
+      "end": "08/2020",
+      "date": "06/2020 - 08/2020",
+      "bullets": [
+        "Conducted interviews with diverse community members to collect and verify population data.",
+        "Identified and resolved missing or inconsistent responses to improve the completeness and accuracy of collected data.",
+        "Maintained structured documentation to support reliable reporting and data aggregation."
+      ]
+    }
+  ],
+  "skills": {
+    "Strengths": [
+      "Problem Solving",
+      "Collaboration",
+      "Attention To Detail",
+      "Adaptability",
+      "Communication",
+      "Process Improvement",
+      "Team Coordination",
+      "Training And Onboarding",
+      "Mentoring"
+    ],
+    "Tools/Languages": [
+      "Excel",
+      "Google Sheets",
+      "SQL",
+      "BigQuery",
+      "MySQL",
+      "Tableau",
+      "Flourish",
+      "R",
+      "RStudio",
+      "Python",
+      "n8n"
+    ],
+    "Data Management": [
+      "Data Collection",
+      "Data Cleaning",
+      "Data Structures",
+      "Data Analysis",
+      "Data Visualization",
+      "Data Ethics",
+      "Workforce Analytics",
+      "Operations Analysis",
+      "Root-Cause Analysis",
+      "Voice-Of-Customer Analysis",
+      "Reporting",
+      "Trend Identification",
+      "Eligibility Validation",
+      "Policy Compliance",
+      "Process Documentation"
+    ],
+    "Software/Platforms": [
+      "Microsoft 365",
+      "Google Workspace",
+      "Slack",
+      "Zoom",
+      "Kaggle",
+      "Loom",
+      "Jupyter",
+      "Gmail API"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Western Governors University",
+      "credential": "Bachelor of Science in Data Analytics",
+      "status": "",
+      "date": "Expected Graduation: December 2027",
+      "start_date": "09/01/2026"
+    }
+  ],
+  "certifications": [
+    {
+      "institution": "Coursera",
+      "credential": "Google Data Analytics Professional Certificate",
+      "status": "",
+      "date": "October 2025"
+    }
+  ],
+  "render_contact": {
+    "email": false,
+    "location": false
+  }
+}

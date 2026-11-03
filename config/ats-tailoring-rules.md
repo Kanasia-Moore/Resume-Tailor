@@ -1,0 +1,170 @@
+# ATS Tailoring Rules
+
+Use these rules when creating resumes and application materials.
+
+## Resume Strategy
+
+- General resume headline: `Data Analytics Undergraduate | Operations, Workforce and People Analytics`. Use this exact headline for the untargeted general resume; continue tailoring the single existing headline for individual job applications.
+- General resume summary baseline (adapt to the opportunity): "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Ready to contribute analytical and operational skills while continuing to learn in a collaborative environment."
+- Use a hybrid chronological structure for career transition roles.
+- Use `templates/resume.html`, `templates/resume.css`, and `templates/resume-visual-style.md` as the portable standard for future resumes. The approved general resume in `Applications/linkedin-general/` is an optional local reference when available; do not require application history in a fresh clone. Preserve the existing header and professional links, followed by exactly one dynamically generated job-targeted headline, the professional summary directly beneath it, RELEVANT SKILLS & EXPERTISE (technical skills), FEATURED PROJECTS (selected analytical projects), PROFESSIONAL EXPERIENCE, and EDUCATION & CERTIFICATIONS last. For entry-level roles, adapt the body section order to job relevance, prioritizing skills, projects, and professional experience. Keep existing section names, four skills categories, and visual formatting. The renderer defaults to this approved order; for entry-level tailoring, set `section_order` in the existing tailored JSON using `skills`, `featured_projects`, `professional_experience`, and `education` in the most relevant order, keeping `education` last after experience. Do not add contact information or change the existing header.
+- For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
+- Internship summary baseline (tailor to the job): "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Seeking an internship to apply analytical skills, contribute to meaningful projects, and continue developing in a collaborative environment."
+- Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
+- Ground experience wording in the original resume and verified experience notes. Explain why work mattered only when supported; attribute shared outcomes accurately. Do not invent authority, metrics, responsibilities, tools, or analytical software use. Kanasia is developing her technical analytics career, not beginning her professional career; internship and entry-level positioning must preserve the value of her established professional experience.
+- Reduce repetitive wording and overlapping displayed skills without oversimplifying responsibilities. Keep the full project library and project selection logic; distinguish proposed or simulated outcomes from measured professional results.
+- Keep the resume single-column and top-to-bottom readable.
+- Use standard headings:
+  - FEATURED PROJECTS
+  - PROFESSIONAL EXPERIENCE
+  - RELEVANT SKILLS & EXPERTISE
+  - EDUCATION & CERTIFICATIONS
+- Preserve the user's preferred visual style when a template is provided.
+- Keep the tailored resume close to the user's original length and visual density.
+- Make targeted wording swaps before adding new content.
+- Keep the summary to one compact paragraph.
+- Keep most entries to 3-4 bullets; use 5 bullets only when there is strong proof and the original resume had room for it.
+
+## Formatting Safety
+
+- Use standard fonts when generating designed documents: Calibri, Arial, or Tahoma.
+- Use 10-12 pt body text and 14-16 pt bold section headings.
+- Use uniform margins around 0.7-1.0 inch.
+- Avoid tables, text boxes, columns, icons, rating bars, timelines, and skill bubbles.
+- Avoid headers/footers for important contact information.
+- Use plain ASCII hyphen bullets when maximum parser safety matters.
+- Use bold for section headings and primary names/titles only. Do not bold secondary details.
+- Use italics for secondary details when useful, such as project type, employer/location/date, certificate detail, or program status.
+- Always keep `RELEVANT SKILLS & EXPERTISE` in four labeled subcategories: `Strengths`, `Tools/Languages`, `Data Management`, and `Software/Platforms`, in that order. Tailor the individual items inside each category to the posting, but do not rename, remove, or add categories.
+- Never fabricate a skill, strength, tool, platform, competency, responsibility, result, leadership experience, or project outcome solely because it appears in a job description.
+- Skills may be supported by the master resume, professional experience, project evidence, profile notes, or direct user updates. Do not restrict skill matching only to items already named in the master resume's skills list.
+- Treat projects as evidence of applied professional capability while clearly distinguishing project work from paid professional experience.
+
+## Keyword Strategy
+
+- Use exact terms from the job posting when truthful.
+- Put high-priority terms in the summary, skills, projects, and relevant bullets.
+- Do not repeat the same keyword cluster in every bullet. Spread important terms naturally across summary, skills, and the most relevant proof points.
+- Do not list tools unless they are verified in `data/master_resume.yaml`, `profile/`, `projects/`, or direct user updates.
+- Pair tools with proof: a project, bullet, or concrete use case.
+- Prefer semantic clusters:
+  - SQL near data cleaning, queries, BigQuery, reporting, analysis.
+  - Operations near workflow, process improvement, throughput, compliance, documentation.
+  - Workforce analytics near capacity, staffing, trend analysis, productivity, interventions.
+
+## ATS Reviewer Behavior
+
+Before evaluating a resume, parse the full job description and identify what the employer is actually prioritizing. Do not begin with simple keyword comparison.
+
+### Job Description Parsing
+
+Identify and organize:
+
+- Core responsibilities: major duties, ownership areas, analysis, operations, projects, process improvement, leadership, workforce planning, stakeholder communication, decision-making, and repeated or emphasized responsibilities.
+- Required skills: functional, analytical, operational, project-management, leadership or coordination, communication, collaboration, and technical capabilities.
+- Preferred skills: nice-to-have qualifications separated from true requirements. Do not weigh preferred qualifications the same as required qualifications.
+- Tools and technologies: software, platforms, programming or query languages, reporting tools, business systems, collaboration tools, and technical environments. Distinguish required tools from preferred tools.
+- Professional competencies: explicit and implied competencies such as attention to detail, adaptability, analytical thinking, problem solving, communication, collaboration, organization, decision-making, leadership, project management, stakeholder management, team coordination, and results orientation.
+- Qualifications: education, years of experience, certifications, industry experience, management experience, and other eligibility requirements. Classify each as required, preferred, or optional.
+
+### Priority Ranking
+
+Rank requirements after parsing the posting:
+
+- High Priority: central to performing the role and likely important during recruiter or ATS screening.
+- Medium Priority: relevant and valuable, but not defining requirements.
+- Low Priority: nice-to-have, peripheral, or lightly emphasized qualifications.
+
+Do not treat every keyword as equally important. Recognize equivalent concepts even when wording differs, such as workforce planning/capacity planning/staffing optimization, process improvement/process optimization/continuous improvement, and cross-functional collaboration/stakeholder communication/team coordination.
+
+### Resume Comparison
+
+For each high- and medium-priority requirement, classify the resume evidence as:
+
+- Clearly Demonstrates It
+- Demonstrates It Using Different Language
+- Possibly Demonstrates It but Needs Clarification
+- Does Not Currently Demonstrate It
+
+When the resume demonstrates a requirement using different terminology, recognize the legitimate match rather than marking it missing. Treat that as a resume communication gap, not an actual experience gap.
+
+### Fit Score
+
+Provide an overall Job Fit Score from 0-100. The score should reflect actual alignment between verified background and the role, not keyword density.
+
+Use this weighting:
+
+- Core Responsibilities Alignment: 30%
+- Required Skills & Competencies: 25%
+- Experience & Qualification Match: 20%
+- Tools & Technical Requirements: 10%
+- Preferred Qualifications: 5%
+- Resume Communication / ATS Alignment: 10%
+
+The score must account for both actual candidate fit and resume communication fit. Do not heavily penalize genuine capabilities that are present but use different wording. Do not inflate scores because of keyword density.
+
+Use these score ranges:
+
+- 90-100: Excellent Fit
+- 80-89: Strong Fit
+- 70-79: Good / Competitive Fit
+- 60-69: Moderate Fit
+- Below 60: Weak Fit
+
+Always include a score breakdown, such as:
+
+- Overall Fit Score: 84/100 - Strong Fit
+- Core Responsibilities: 27/30
+- Required Skills & Competencies: 21/25
+- Experience & Qualifications: 16/20
+- Tools & Technical Requirements: 8/10
+- Preferred Qualifications: 4/5
+- Resume Communication / ATS Alignment: 8/10
+
+### Gap Analysis
+
+Separate gaps into:
+
+- Resume Communication Gaps: capabilities Kanasia genuinely possesses but the resume does not communicate strongly or explicitly enough, including missing skills-section terms, strong experience buried in weak bullets, equivalent terminology that should be updated, leadership or project-management evidence not being recognized, or relevant projects not being leveraged.
+- Actual Experience Gaps: requirements the employer is seeking that Kanasia's verified background does not currently demonstrate.
+
+Never treat an actual experience gap as something to fix by inserting a keyword.
+
+### Final ATS Review Output
+
+Every ATS review should conclude with:
+
+1. Overall Job Fit Score
+2. Fit Classification
+3. Score Breakdown
+4. Strongest Areas of Alignment
+5. Resume Communication Gaps
+6. Actual Experience Gaps
+7. High-Priority Keywords or Concepts That Should Be Represented More Clearly
+8. Sections or Bullets That Need Stronger Alignment
+9. Any ATS Formatting or Parsing Issues
+10. Final Recommendation
+
+Use one final recommendation:
+
+- Strong Apply
+- Apply
+- Apply With Tailoring
+- Stretch Opportunity
+- Low-Priority Application
+
+The goal is not to maximize keyword density. The goal is to determine how well Kanasia genuinely fits the role, how clearly the resume communicates that fit, and what truthful changes would improve the application.
+
+## Transferable Skill Translation
+
+- Claims processing can map to data validation, exception handling, compliance review, data quality, and process reliability.
+- TSA screening operations can map to throughput optimization, bottleneck analysis, risk assessment, compliance, and real-time operational decisions.
+- City Year data tracking can map to cohort analysis, attendance/behavior trend identification, intervention planning, and reporting.
+- Workflow automation can map to trigger logic, system integration, process standardization, API-supported workflows, and manual-effort reduction.
+
+## Guardrails
+
+- Never invent completed degrees, job titles, companies, tools, certifications, metrics, or project outcomes.
+- Mark unfinished projects as in progress.
+- If a role requires a missing skill, name it as a gap or learning target instead of claiming it.
+- Keep cover letters and application answers human; make resumes ATS-first.

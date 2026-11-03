@@ -1,0 +1,56 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Application history, saved postings, and generated materials stay local.
+/Applications/*
+!/Applications/.gitkeep
+/jobs/*
+!/jobs/.gitkeep
+/output/
+/_agent/
+**/pdf_checks/
+/data/tailored_resume.json
+/data/job_description.txt
+/data/job_links.csv
+/data/job_tracker.csv
+/application-tracker.md
+
+# Credentials, browser sessions, and private form-fill configuration
+.env
+.env.*
+!.env.example
+/config/applicant-info.md
+*.pem
+*.key
+*.pfx
+*.p12
+.netrc
+.pypirc
+secrets/
+credentials*.json
+token*.json
+cookies*.json
+storage_state*.json
+playwright/.auth/
+
+# Temporary files and operating-system metadata
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
