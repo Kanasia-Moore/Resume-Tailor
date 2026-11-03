@@ -1,4 +1,4 @@
-<!-- Approved standard section order below. For entry-level roles, reorder body sections by job relevance, prioritizing skills, projects, and experience; keep education and certifications last. Preserve the actual existing header; add no contact information. -->
+<!-- Required order for every role: header, summary, projects, technical skills, experience, education. Dynamically select at least three distinct verified projects. Preserve professional links and approved contact visibility. -->
 
 # [Existing name, unchanged]
 
@@ -6,17 +6,7 @@
 
 [Existing dynamically generated job-targeted headline; exactly one headline]
 
-[One job-tailored professional summary directly beneath the headline. Use the internship baseline in data/master_resume.json for internships; emphasize practical capabilities and contributions for entry-level roles.]
-
-## RELEVANT SKILLS & EXPERTISE
-
-Strengths: [Verified professional competencies and transferable strengths. Do not exaggerate formal leadership or management authority.]
-
-Tools/Languages: [Verified technical tools, programming/query languages, analytical platforms, and role-relevant technologies. Tailor items to the job.]
-
-Data Management: [Verified analytical, operational, data, and process-related capabilities. Include exact job terms only when supported.]
-
-Software/Platforms: [Verified software suites, workplace platforms, collaboration systems, and applications.]
+[One job-tailored professional summary directly beneath the headline. Use the current general baseline in data/master_resume.json and tailor practical capabilities and contributions to the target role.]
 
 ## FEATURED PROJECTS
 
@@ -32,6 +22,22 @@ Software/Platforms: [Verified software suites, workplace platforms, collaboratio
 - [Project bullet.]
 - [Project bullet.]
 
+### [Third distinct relevant project] | [Project Type] [Date]
+
+- [Verified project bullet.]
+- [Verified project bullet.]
+- [Verified project bullet.]
+
+## TECHNICAL SKILLS
+
+Strengths: [Verified professional competencies.]
+
+Tools/Languages: [Verified technical tools and languages.]
+
+Data Management: [Verified analytical and process capabilities.]
+
+Software/Platforms: [Verified software suites and applications.]
+
 ## PROFESSIONAL EXPERIENCE
 
 ### [Role Title] | [Organization] [Location] [Dates]
@@ -46,7 +52,7 @@ Software/Platforms: [Verified software suites, workplace platforms, collaboratio
 - [Action + scope + tool/process + result.]
 - [Action + operational/data/process impact.]
 
-## EDUCATION & CERTIFICATIONS
+## EDUCATION
 
 Western Governors University
 

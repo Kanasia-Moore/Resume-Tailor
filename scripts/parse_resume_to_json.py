@@ -177,6 +177,8 @@ def education_and_certs(items: list[dict]) -> tuple[list[dict], list[dict]]:
             "status": item.get("status", ""),
             "date": item.get("completion_date") or item.get("date", ""),
         }
+        if item.get("start_date"):
+            row["start_date"] = item["start_date"]
         if "certificate" in credential.lower():
             certifications.append(row)
         else:
@@ -194,7 +196,7 @@ def build_master_resume(source_pdf: Path, yaml_file: Path, existing_master: dict
     source_links = candidate.get("links", {})
 
     linkedin_url = find_url(pdf_urls, "linkedin.com/in") or source_links.get("linkedin")
-    portfolio_url = find_url(pdf_urls, "github.com") or source_links.get("portfolio")
+    portfolio_url = next((url for url in pdf_urls if re.fullmatch(r"https?://github\.com/[^/]+/?", url)), None) or source_links.get("portfolio") or source_links.get("github")
     tableau_url = find_url(pdf_urls, "public.tableau.com") or source_links.get("tableau")
 
     education, certifications = education_and_certs(yaml_data.get("education", []))
@@ -206,12 +208,14 @@ def build_master_resume(source_pdf: Path, yaml_file: Path, existing_master: dict
     return {
         "schema_version": "1.0",
         "source": {
+            **existing_master.get("source", {}),
             "original_resume": str(source_pdf.relative_to(ROOT.resolve())).replace("\\", "/"),
             "parsed_text_preview": re.sub(r"\s+", " ", pdf_text).strip()[:1000],
             "source_urls": pdf_urls,
         },
         "name": candidate.get("name", "Kanasia Moore"),
-        "headline": "Data Analyst",
+        "headline": candidate.get("headline", "Data Analyst"),
+        "section_order": ["featured_projects", "skills", "professional_experience", "education"],
         "email": candidate.get("email", "moorek526@gmail.com"),
         "location": candidate.get("location", "New York, NY"),
         "render_contact": existing_master.get("render_contact", {"email": False, "location": False}),

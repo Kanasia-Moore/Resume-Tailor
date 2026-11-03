@@ -247,15 +247,13 @@ def render_html(data: dict, template_path: Path, css_path: Path) -> str:
     skills = render_skills(data.get("skills", {}))
     education = render_education(data)
     section_blocks = {
-        "skills": section("Relevant Skills & Expertise", f'<div class="skills">\n{skills}\n        </div>'),
         "featured_projects": section("Featured Projects", projects),
+        "skills": section("Technical Skills", f'<div class="skills">\n{skills}\n        </div>'),
         "professional_experience": section("Professional Experience", experience),
-        "education": section("Education & Certifications", f'<div class="education">\n{education}\n        </div>'),
+        "education": section("Education", f'<div class="education">\n{education}\n        </div>'),
     }
-    # Internship order by default; tailored resumes may prioritize sections for
-    # entry-level roles without changing the header, summary, or visual style.
-    section_order = list(dict.fromkeys(data.get("section_order") or section_blocks))
-    section_order.extend(key for key in section_blocks if key not in section_order)
+    # The user requires projects before skills and experience for every role.
+    section_order = list(section_blocks)
     sections = "\n".join(section_blocks[key] for key in section_order if key in section_blocks and section_blocks[key])
     replacements = {
         "{{CSS}}": css,
@@ -282,7 +280,8 @@ def render_pdf(output_html: Path, output_pdf: Path) -> Path:
 
     output_pdf.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
+        edge = Path("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe")
+        browser = playwright.chromium.launch(channel="msedge") if not Path(playwright.chromium.executable_path).exists() and edge.exists() else playwright.chromium.launch()
         page = browser.new_page()
         page.goto(output_html.resolve().as_uri(), wait_until="networkidle")
         page.pdf(

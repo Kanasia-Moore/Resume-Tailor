@@ -1,6 +1,6 @@
 ﻿# Career Profile
 
-This profile was started from `Kanasia Moore - Resume.pdf` on 2026-06-30. Use it as the source of truth for tailoring resumes, cover letters, job applications, and interview prep.
+Primary resume reference: `data/original_resume.pdf`, supplied as `Kanasia-resume(4).pdf` and reviewed November 3, 2026. Use synchronized `data/master_resume.yaml` and `data/master_resume.json` for resume content; this profile provides supporting context.
 
 ## Target Roles
 
@@ -17,9 +17,7 @@ This profile was started from `Kanasia Moore - Resume.pdf` on 2026-06-30. Use it
 
 ## Professional Summary
 
-Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Seeking an internship to apply analytical skills, contribute to meaningful projects, and continue developing in a collaborative environment.
-
-For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
+Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Ready to contribute analytical and operational skills while continuing to learn in a collaborative environment.
 
 ## Motivation and Work Style
 

@@ -21,7 +21,7 @@ The assistant can help you:
 - `data/applicant_profile.json`: safe browser-assist profile fields only; no phone number, passwords, or sensitive identity fields.
 - `data/job_links.csv`: optional application links for the Playwright assistant.
 - `data/job_tracker.csv`: application assistant activity log.
-- `data/master_resume.yaml`: legacy verified fact source used as a parser fallback.
+- `data/master_resume.yaml`: synchronized verified facts used to regenerate master JSON.
 - `profile/profile.md`: your reusable career background.
 - `profile/experience-library.md`: deeper role-by-role notes used to tailor resumes, cover letters, application answers, and interviews.
 - `profile/voice-and-answer-style.md`: examples and rules for keeping applications sounding like you.
@@ -410,3 +410,7 @@ The resume-as-code layer uses `data/master_resume.json` to reduce hallucinations
 `data/master_resume.json` is a resume content library. Add new projects there without deleting older projects. The tailoring step ranks the project library for the target job, marks selected projects with `included: true`, and keeps unselected projects in `data/tailored_resume.json` with `included: false`.
 
 Hyperlinks are protected data. The tailoring step must copy actual URL values from `data/master_resume.json`; it may adjust display labels or surrounding wording only when appropriate. Before PDF export, the renderer writes `output/hyperlink_report.json` listing master links, tailored links, rendered HTML links, intentionally excluded links, and missing or changed links that must be fixed before export.
+
+## Current resume reference and layout
+
+- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, FEATURED PROJECTS, TECHNICAL SKILLS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `featured_projects`, `skills`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.

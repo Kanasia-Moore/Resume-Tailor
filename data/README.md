@@ -2,14 +2,14 @@
 
 This folder stores structured source-of-truth data for resume generation.
 
-- `original_resume.pdf`: source resume used for visual reference and hyperlink extraction.
+- `original_resume.pdf`: current authoritative general resume (supplied as `Kanasia-resume(4).pdf`), used for content, visual reference, and hyperlink extraction.
 - `master_resume.json`: normalized master resume data used for tailoring and rendering.
 - `tailored_resume.json`: job-specific resume data generated from the master resume.
 - `job_description.txt`: current job description used by the tailoring step.
 - `applicant_profile.json`: safe browser-assist profile fields only.
 - `job_links.csv`: optional job URLs for the Playwright application assistant.
 - `job_tracker.csv`: application assistant log.
-- `master_resume.yaml`: legacy verified career facts used as a parser fallback.
+- `master_resume.yaml`: synchronized verified career facts used to regenerate master JSON.
 
 Use `master_resume.json` as a resume content library. Store all projects there, including older projects and future additions. The tailoring step may select, exclude, and reorder projects for a specific job in `tailored_resume.json`, but it must not delete project data from the master library.
 
@@ -26,3 +26,7 @@ Include `master_resume.json`, `master_resume.yaml`, `original_resume.pdf`, `appl
 Keep `tailored_resume.json`, `job_description.txt`, `job_links.csv`, and `job_tracker.csv` local. A fresh clone supplies the target job with `--job`; tailoring recreates tailored JSON, and rendering recreates ignored HTML/PDF/report output. CSV helpers create their runtime files when used. Existing local files are preserved by this cleanup.
 
 The master carries the existing header's `render_contact` visibility settings so a new tailored copy validates without adding contact information. Regeneration preserves approved master project URLs instead of replacing them with older fallback YAML links.
+
+## Current resume reference and layout
+
+- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, FEATURED PROJECTS, TECHNICAL SKILLS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `featured_projects`, `skills`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.

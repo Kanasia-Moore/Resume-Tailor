@@ -11,7 +11,8 @@ DATA_DIR = ROOT / "data"
 DEFAULT_MASTER = DATA_DIR / "master_resume.json"
 DEFAULT_JOB = DATA_DIR / "job_description.txt"
 DEFAULT_OUTPUT = DATA_DIR / "tailored_resume.json"
-DEFAULT_MAX_PROJECTS = 2
+DEFAULT_MAX_PROJECTS = 3
+SECTION_ORDER = ["featured_projects", "skills", "professional_experience", "education"]
 SKILL_CATEGORY_ALIASES = {
     "tools/languages": "Tools/Languages",
     "tools/language": "Tools/Languages",
@@ -113,18 +114,33 @@ def score_project(project: dict, job_words: set[str]) -> int:
 
 def select_projects(projects: list[dict], job_words: set[str], max_projects: int) -> list[dict]:
     """Rank projects for a target job while preserving the full project library."""
+    if max_projects < 3:
+        raise ValueError("Every resume requires at least three distinct verified projects; --max-projects must be 3 or more.")
     def project_score(project: dict) -> int:
         return score_project(project, job_words)
 
     ranked = sorted(deepcopy(projects), key=project_score, reverse=True)
-    for index, project in enumerate(ranked):
-        project["included"] = index < max_projects
+    seen = set()
+    for project in ranked:
+        identity = project.get("canonical_id") or project.get("project_url") or project.get("title", "").strip().casefold()
+        eligible = project.get("selection_eligible", True) and identity not in seen
+        project["included"] = bool(eligible and len(seen) < max_projects)
+        if project["included"]:
+            seen.add(identity)
+    if len(seen) < 3:
+        raise ValueError("Fewer than three distinct verified projects are available. Add verified project evidence before generating a resume.")
     return ranked
 
 
-def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_PROJECTS) -> dict:
+def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_PROJECTS,
+           *, headline: str | None = None, summary: str | None = None) -> dict:
     """Create a tailored copy while preserving fixed identity and URL fields."""
     tailored = deepcopy(master)
+    tailored["section_order"] = SECTION_ORDER.copy()
+    if headline:
+        tailored["headline"] = headline
+    if summary:
+        tailored["professional_summary"] = summary
     job_words = keywords(job_description)
     tailored["tailoring"] = {
         "source": "data/master_resume.json",
@@ -154,11 +170,13 @@ def main() -> None:
     parser.add_argument("--job", type=Path, default=DEFAULT_JOB)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--max-projects", type=int, default=DEFAULT_MAX_PROJECTS)
+    parser.add_argument("--headline", help="Reviewed job-target headline; defaults to the current master headline.")
+    parser.add_argument("--summary", help="Reviewed, fact-supported job-target summary; defaults to the current master summary.")
     args = parser.parse_args()
 
     master = read_json(args.master)
     job_description = read_text(args.job)
-    tailored = tailor(master, job_description, max_projects=args.max_projects)
+    tailored = tailor(master, job_description, max_projects=args.max_projects, headline=args.headline, summary=args.summary)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(tailored, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {args.output}")

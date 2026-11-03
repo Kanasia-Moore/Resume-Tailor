@@ -402,7 +402,7 @@ def build_application_package(job_file: Path, include_research: bool = True) -> 
 - Required and repeated skills to reflect honestly: {keyword_text}
 - Best profile angles: operations analytics, workforce/people analytics, process improvement, data accuracy, workflow systems, reporting, stakeholder communication.
 - Education handling: Western Governors University; Bachelor of Science in Data Analytics; Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
-- Layout and positioning: follow `config/ats-tailoring-rules.md` and the internship baseline in `data/master_resume.json`; for entry-level roles, adapt section order and emphasize practical capabilities and professional contributions.
+- Layout and positioning: follow `config/ats-tailoring-rules.md` and the current general resume baseline in `data/master_resume.json`; for every role, select at least three distinct relevant projects and order projects, technical skills, experience, education. Tailor confident headline and summary wording from the current master baseline.
 
 ## Resume Draft Workspace
 
@@ -585,7 +585,7 @@ Use this package to create polished application materials.
 7. List Western Governors University, Bachelor of Science in Data Analytics, Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
 8. Emphasize operations analytics, workforce analytics, people analytics, process improvement, systems-building, SQL, Tableau, reporting, and workflow improvement when they match the job.
 9. For the resume, prioritize ATS/job-screening match first: exact role language, required skills, tools, and top-third alignment.
-10. Preserve existing styling and compact bullet density. Follow `config/ats-tailoring-rules.md`: internships use skills, projects, experience, education/certifications after the headline and summary; entry-level order adapts to job relevance with education/certifications last. Use the internship baseline from `data/master_resume.json` and present a developing analyst with established operational experience; tailor entry-level summaries to practical capabilities and contributions.
+10. Preserve existing styling and compact bullet density. Follow `config/ats-tailoring-rules.md`: every resume uses projects, technical skills, experience, education after the header and summary, with at least three distinct relevant projects. Use the current general resume baseline from `data/master_resume.json` and present a developing analyst with established operational experience; tailor entry-level summaries to practical capabilities and contributions.
 11. Tailor by editing existing wording first. Add new lines only for high-priority requirements that cannot fit into existing bullets.
 12. For the cover letter and application answers, preserve more of Kanasia's voice while still using important role keywords.
 13. Avoid obviously AI-generated language in all final materials.
@@ -1164,9 +1164,17 @@ def tailor_resume_json(
     master: Path = typer.Option(MASTER_RESUME_JSON, help="Master resume JSON."),
     job: Path = typer.Option(JOB_DESCRIPTION_TXT, help="Job description text file."),
     output: Path = typer.Option(TAILORED_RESUME_JSON, help="Output tailored resume JSON."),
+    headline: str | None = typer.Option(None, help="Reviewed job-target headline."),
+    summary: str | None = typer.Option(None, help="Reviewed job-target summary supported by verified facts."),
+    max_projects: int = typer.Option(3, min=3, help="Number of distinct relevant projects to select (minimum 3)."),
 ) -> None:
     """Create tailored resume JSON without changing fixed identity/contact URLs."""
-    run_script("tailor_resume.py", "--master", str(master), "--job", str(job), "--output", str(output))
+    args = ["--master", str(master), "--job", str(job), "--output", str(output), "--max-projects", str(max_projects)]
+    if headline:
+        args.extend(["--headline", headline])
+    if summary:
+        args.extend(["--summary", summary])
+    run_script("tailor_resume.py", *args)
 
 
 @app.command("validate-resume-json")

@@ -18,6 +18,7 @@ DEFAULT_REPORT = OUTPUT_DIR / "hyperlink_report.json"
 
 DISALLOWED_CONTACT_KEYS = {"ph" + "one", "tele" + "ph" + "one", "mobile", "cell"}
 REQUIRED_SKILL_CATEGORIES = ["Strengths", "Tools/Languages", "Data Management", "Software/Platforms"]
+REQUIRED_SECTION_ORDER = ["featured_projects", "skills", "professional_experience", "education"]
 
 
 def read_json(path: Path) -> dict:
@@ -111,6 +112,7 @@ def hyperlink_report(master: dict, tailored: dict, html_path: Path | None = None
 def write_hyperlink_report(master_path: Path, tailored_path: Path, report_path: Path, html_path: Path | None = None) -> dict:
     master = read_json(master_path)
     tailored = read_json(tailored_path)
+
     report = hyperlink_report(master, tailored, html_path)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -135,6 +137,16 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
     master = read_json(master_path)
     tailored = read_json(tailored_path)
 
+    projects = [p for p in tailored.get("featured_projects", []) if p.get("included") is not False]
+    identities = [p.get("canonical_id") or p.get("project_url") or p.get("title", "").strip().casefold() for p in projects]
+    if len(set(identities)) < 3 or len(set(identities)) != len(projects):
+        errors.append("Resume must include at least three distinct verified projects, without duplicates.")
+    if any(p.get("selection_eligible") is False for p in projects):
+        errors.append("Resume includes a superseded project entry that is not eligible for selection.")
+    if tailored.get("section_order", REQUIRED_SECTION_ORDER) != REQUIRED_SECTION_ORDER:
+        errors.append("Section order must be featured_projects, skills, professional_experience, education.")
+    if "aspiring" in tailored.get("headline", "").casefold():
+        errors.append("Use a confident, accurate job-target headline rather than Aspiring positioning.")
     for field in ["name", "email", "location", "professional_summary", "featured_projects", "professional_experience", "skills"]:
         if not tailored.get(field):
             errors.append(f"Missing required field: {field}")
@@ -178,6 +190,10 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
 
     if html_path and html_path.exists():
         html = html_path.read_text(encoding="utf-8")
+        headings = ["Featured Projects", "Technical Skills", "Professional Experience", "Education"]
+        positions = [html.find(f"<h2>{heading}</h2>") for heading in headings]
+        if -1 in positions or positions != sorted(positions):
+            errors.append("Rendered sections must be Featured Projects, Technical Skills, Professional Experience, Education.")
         missing_from_html = report["missing_links"]["missing_from_html"]
         if missing_from_html:
             errors.append("Rendered HTML missing URL(s): " + ", ".join(missing_from_html))
