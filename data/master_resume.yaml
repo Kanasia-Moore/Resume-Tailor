@@ -61,6 +61,8 @@ verified_skills:
   - Excel
   - Google Sheets
   - n8n
+  - Pandas
+  - Power BI
   analytics:
   - Data Cleaning
   - Data Validation
@@ -237,7 +239,7 @@ education:
   status: ''
   date: October 2025
 resume_rules:
-  layout: header, summary, featured_projects, skills, professional_experience, education for every role
+  layout: header, summary, skills, featured_projects, professional_experience, education for every role
   style_reference: templates/resume-visual-style.md
   pdf_exports:
   - final resume
@@ -258,11 +260,11 @@ source_reference:
     in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL,
     Python, Excel, and data visualization through projects focused on operational performance, workforce planning,
     and business decision-making. Ready to contribute analytical and operational skills while continuing to learn
-    in a collaborative environment. FEATURED PROJECTS Amazon Operations Strategy & People Analytics Project [LINK]
-    | Case Study / Pilot Intervention Deck 2026 Tools: Python, Excel, Google Sheets, Research, Presentation Storytelling,
-    GitHub Analyzed public employee feedback from Glassdoor and YouTube to investigate a reported 150%+ annual attrition
-    rate and identify recurring burnout, communication, and workload concerns. Used root-cause analysis to recommend
-    stag'
+    in a collaborative environment. TECHNICAL SKILLS Strengths: Attention To Detail, Communication, Problem Solving,
+    Collaboration, Adaptability Tools/Languages: SQL, BigQuery, Python, Tableau, Excel, Google Sheets, n8n, Pandas
+    Data Management: Data Cleaning, Data Validation, Data Visualization, Operations Analysis, Workforce Analytics,
+    Root-Cause Analysis, KPI Reporting, Process Improvement Software/Platforms: Microsoft 365, Google Workspace,
+    Gmail API FEATURED '
   source_urls:
   - http://www.linkedin.com/in/kanasia-moore
   - https://github.com/Kanasia-Moore
@@ -271,5 +273,435 @@ source_reference:
   - https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis
   - https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing
   positioning_override: 'User-approved general headline: Data Analytics Undergraduate | Operations, People & Workforce
-    Analytics. Reference PDF regenerated with required projects-first order; individual applications retain job-target
+    Analytics. Reference PDF regenerated with required skills-first order; individual applications retain job-target
     headlines.'
+skill_evidence:
+- skill: Attention To Detail
+  category: Strengths
+  terms:
+  - attention to detail
+  - detail-oriented
+  - detail oriented
+  - careful review
+  group: attention to detail
+  level: performing
+- skill: Communication
+  category: Strengths
+  terms:
+  - communication
+  - communicate
+  - communicating
+  - present findings
+  - presenting findings
+  - explain findings
+  - written and verbal
+  group: communication
+  level: performing
+- skill: Collaboration
+  category: Strengths
+  terms:
+  - collaboration
+  - collaborate
+  - collaborating
+  - teamwork
+  - cross-functional
+  - working with partners
+  group: collaboration
+  level: performing
+- skill: Problem Solving
+  category: Strengths
+  terms:
+  - problem solving
+  - problem-solving
+  - solve problems
+  group: problem solving
+  level: performing
+- skill: Adaptability
+  category: Strengths
+  terms:
+  - adaptability
+  - adapt
+  - flexibility
+  - changing priorities
+  group: adaptability
+  level: performing
+- skill: Data Cleaning
+  category: Data Management
+  terms:
+  - data cleaning
+  - data preparation
+  - prepare data
+  - preparing data
+  - clean datasets
+  - cleaning datasets
+  - clean data
+  - cleaning data
+  - clean real-world datasets
+  group: data_preparation
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/0
+- skill: Data Validation
+  category: Data Management
+  terms:
+  - data validation
+  - validate data
+  - validating data
+  - check results
+  - checking results
+  - verify datasets
+  group: data_quality
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/0
+- skill: Data Accuracy
+  category: Data Management
+  terms:
+  - data accuracy
+  - accurate data
+  - record accuracy
+  - records accuracy
+  - accurate records
+  group: data_quality
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/0
+  - /professional_experience/3/bullets/1
+- skill: Record Verification
+  category: Data Management
+  terms:
+  - record verification
+  - verify records
+  - verifying records
+  - information verification
+  - verify information
+  group: data_quality
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/0
+  - /professional_experience/3/bullets/0
+- skill: Quality Assurance
+  category: Data Management
+  terms:
+  - quality assurance
+  - quality checks
+  - data quality
+  group: data_quality
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/0
+  - /professional_experience/0/bullets/2
+- skill: Data Collection
+  category: Data Management
+  terms:
+  - data collection
+  - collect data
+  - collecting data
+  - interviews
+  - survey data
+  group: data_collection
+  level: performing
+  sources:
+  - /professional_experience/3/bullets/0
+- skill: Documentation
+  category: Data Management
+  terms:
+  - documentation
+  - document records
+  - documenting records
+  - maintain records
+  - maintaining records
+  - recordkeeping
+  group: documentation
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/2
+  - /professional_experience/3/bullets/2
+- skill: SOP Adherence
+  category: Data Management
+  terms:
+  - sop
+  - sops
+  - standard operating procedures
+  - follow procedures
+  - following procedures
+  - established procedures
+  group: procedure_adherence
+  level: applying
+  sources:
+  - /tailoring_profile/tsa_sop_scope
+  - /professional_experience/1/bullets/0
+- skill: Procedural Consistency
+  category: Data Management
+  terms:
+  - procedural consistency
+  - standardized procedures
+  - standardised procedures
+  - process consistency
+  group: procedure_adherence
+  level: applying
+  sources:
+  - /professional_experience/0/bullets/3
+  - /professional_experience/1/bullets/0
+- skill: Regulatory Compliance
+  category: Data Management
+  terms:
+  - regulatory compliance
+  - security compliance
+  - policy compliance
+  - compliance requirements
+  - comply with regulations
+  group: compliance
+  level: applying
+  sources:
+  - /professional_experience/1/bullets/0
+  - /professional_experience/0/bullets/0
+- skill: Issue Identification And Escalation
+  category: Data Management
+  terms:
+  - issue identification
+  - issue escalation
+  - escalate issues
+  - escalating issues
+  - data discrepancies
+  - discrepancies
+  - discrepancy identification
+  - flag errors
+  group: issue_escalation
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/1
+  - /professional_experience/0/bullets/2
+- skill: Research
+  category: Data Management
+  terms:
+  - research
+  - policy research
+  - research findings
+  - review reports
+  group: research
+  level: analysis
+  sources:
+  - /featured_projects/0/bullets/0
+- skill: Exploratory Data Analysis
+  category: Data Management
+  terms:
+  - exploratory data analysis
+  - explore datasets
+  - exploring datasets
+  - explore data
+  - data exploration
+  - investigate patterns
+  group: exploration
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/1
+- skill: Dashboard Development
+  category: Data Management
+  terms:
+  - dashboard development
+  - build dashboards
+  - building dashboards
+  - dashboards
+  - dashboarding
+  group: visualization
+  level: development
+  sources:
+  - /featured_projects/1/bullets/1
+- skill: Data Visualization
+  category: Data Management
+  terms:
+  - data visualization
+  - data visualisation
+  - visualization
+  - visualizations
+  - visualisations
+  - visualize findings
+  group: visualization
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/1
+- skill: Analytical Reporting
+  category: Data Management
+  terms:
+  - analytical reporting
+  - reporting
+  - reports
+  - report findings
+  group: reporting
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/0
+  - /professional_experience/1/bullets/2
+- skill: KPI Reporting
+  category: Data Management
+  terms:
+  - kpi reporting
+  - kpis
+  - key performance indicators
+  - performance metrics
+  group: reporting
+  level: analysis
+  sources:
+  - /featured_projects/1/bullets/0
+- skill: Spreadsheet Analysis
+  category: Data Management
+  terms:
+  - spreadsheet analysis
+  - spreadsheet modeling
+  - spreadsheet modelling
+  - spreadsheet models
+  group: spreadsheet_analysis
+  level: analysis
+  sources:
+  - /featured_projects/2/bullets/0
+- skill: Operations Analysis
+  category: Data Management
+  terms:
+  - operations analysis
+  - operational analysis
+  - operational performance
+  - workflow analysis
+  - workflow assessment
+  - bottlenecks
+  - throughput
+  group: operations_analysis
+  level: analysis
+  sources:
+  - /featured_projects/0/bullets/1
+  - /professional_experience/1/bullets/3
+- skill: Workforce Analytics
+  category: Data Management
+  terms:
+  - workforce analytics
+  - workforce planning
+  - capacity planning
+  - staffing analysis
+  - staffing needs
+  - staffing
+  - capacity gaps
+  group: workforce
+  level: analysis
+  sources:
+  - /featured_projects/2/bullets/0
+  - /featured_projects/2/bullets/1
+- skill: People Analytics
+  category: Data Management
+  terms:
+  - people analytics
+  - employee feedback
+  - employee retention
+  - attrition
+  - employee experience
+  group: people
+  level: analysis
+  sources:
+  - /featured_projects/0/bullets/0
+- skill: Root-Cause Analysis
+  category: Data Management
+  terms:
+  - root-cause analysis
+  - root cause analysis
+  - root causes
+  - root cause
+  group: root_cause
+  level: analysis
+  sources:
+  - /featured_projects/0/bullets/1
+- skill: Process Improvement
+  category: Data Management
+  terms:
+  - process improvement
+  - process optimization
+  - process optimisation
+  - improve workflows
+  - improving workflows
+  - workflow improvements
+  - continuous improvement
+  group: process_improvement
+  level: analysis
+  sources:
+  - /professional_experience/0/bullets/1
+  - /professional_experience/1/bullets/3
+- skill: Training And Onboarding
+  category: Strengths
+  terms:
+  - training
+  - onboarding
+  - mentoring
+  - train colleagues
+  group: training
+  level: performing
+  sources:
+  - /professional_experience/0/bullets/3
+  - /professional_experience/1/bullets/2
+- skill: Pandas
+  category: Tools/Languages
+  terms:
+  - pandas
+  - python/pandas
+  group: pandas
+  level: verified
+- skill: Power BI
+  category: Tools/Languages
+  terms:
+  - power bi
+  - powerbi
+  group: powerbi
+  level: recent_familiarity
+- skill: Google Workspace
+  category: Software/Platforms
+  terms:
+  - google workspace
+  group: google_workspace
+  level: verified
+- skill: Confidentiality
+  category: Data Management
+  terms:
+  - confidentiality
+  - confidential records
+  - confidential data
+  group: confidentiality
+  level: unverified
+  sources: []
+- skill: SQL Window Functions
+  category: Tools/Languages
+  terms:
+  - window functions
+  - window function
+  group: sql_window
+  level: unverified
+  sources: []
+- skill: Looker
+  category: Tools/Languages
+  terms:
+  - looker
+  group: looker
+  level: unverified
+  sources: []
+- skill: SOP Development
+  category: Data Management
+  terms:
+  - sop development
+  - develop sops
+  - author sops
+  - design procedures
+  - develop standard operating procedures
+  group: sop_development
+  level: unverified
+  sources: []
+- skill: Compliance Program Management
+  category: Data Management
+  terms:
+  - manage compliance programs
+  - compliance program management
+  group: compliance_management
+  level: unverified
+  sources: []
+tailoring_profile:
+  summary_opening: Data Analytics undergraduate at Western Governors University with professional experience in
+    claims review, public service, and team training.
+  tsa_sop_scope: Read, understood, and followed established TSA SOPs; did not author, design, manage, or develop
+    those procedures.
+  recent_tool_scope: Power BI is recent hands-on familiarity. The distribution project is in progress and plans
+    to use SQL, Python, and Power BI; no completed findings or implementation have been supplied.

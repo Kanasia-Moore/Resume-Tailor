@@ -9,7 +9,7 @@ The assistant can help you:
 - Pull out important job keywords.
 - Draft tailored resumes and cover letters.
 - Create company and interview prep notes.
-- Estimate ATS keyword coverage.
+- Review job requirements against verified evidence and resume wording.
 - Export application resumes from HTML/CSS to PDFs with clickable hyperlinks.
 
 ## Folder Map
@@ -397,7 +397,7 @@ Run an ATS-style review on my draft and suggest improvements.
 
 ## Important Notes
 
-This workspace helps you prepare applications, but you should review every draft before submitting. Real ATS systems vary, so the score from this helper is only an estimate.
+This workspace helps you prepare applications, but you should review every draft before submitting. The helper provides evidence and communication checks rather than a numerical ATS score.
 
 Final resumes should use the JSON -> HTML/CSS -> Playwright PDF pipeline. Research briefs, ATS notes, and agent support files can stay as Markdown.
 
@@ -413,4 +413,12 @@ Hyperlinks are protected data. The tailoring step must copy actual URL values fr
 
 ## Current resume reference and layout
 
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, FEATURED PROJECTS, TECHNICAL SKILLS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `featured_projects`, `skills`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+
+## Contextual skill matching
+
+The existing YAML/JSON -> HTML/CSS -> PDF pipeline now filters skills by job responsibilities rather than repeating the entire master list. Source-backed `skill_evidence` entries define aliases, involvement levels, and equivalence groups; the master facts remain authoritative. Required skills outrank preferred ones, overlapping labels are deduplicated, and unknown requirements are flagged. The default general resume stays unchanged unless explicitly regenerated.
+
+`analyze` and `ats` show evidence-based requirements without an ATS score. `tailor-resume-json` also writes `output/matching_review.json` with selected/omitted skills, evidence pointers, and gaps. Optional reviewed headline/summary overrides remain available. The automatic pass can tailor the headline and summary, rank projects, and reorder original bullets; it does not invent or automatically rewrite accomplishments.
+
+Run `python scripts/test_resume_pipeline.py` for regression checks, then `python scripts/test_resume_pipeline.py --render-samples` to generate three representative job-category samples and a comparison under ignored `output/contextual-validation/`. These are test cases, not job applications. Preserve the confirmed skills-before-projects order and minimum three-project requirement.

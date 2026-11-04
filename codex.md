@@ -64,8 +64,16 @@ Help with:
 
 ## Resume Tailoring Rules
 
+- Contextual selection: use `skill_evidence` and `tailoring_profile` in the synchronized master data. `scripts/tailor_resume.py` separates required/preferred duties, resolves semantic aliases, cites evidence, filters irrelevant skills, and deduplicates equivalent competencies. Inspect `tailoring.matching_review` or the CLI's local `output/matching_review.json` before editing.
+- Let actual responsibilities drive emphasis; a government title does not automatically justify compliance skills, and an analyst title does not automatically justify workforce analytics. Keep all four skill categories in the schema, but do not fill an empty category with irrelevant items.
+- SOP adherence means reading, understanding, and applying procedures, not authoring SOPs or owning compliance programs. Preserve involvement levels, recent tool familiarity, simulation labels, and in-progress status.
+- Context applies to headlines, summaries, project selection, and experience emphasis. The automatic pass reorders original bullets without rewriting claims; review any wording changes against sources. Flag missing skills, advanced proficiency, credentials, and experience-duration requirements instead of inserting keywords.
+
+
+- Tailored headlines use the core job title without parenthetical seniority labels such as `(Entry-Level)`. Keep the full employer title in job/research notes. Preserve the approved default headline on untailored resumes.
+
 - Start from `templates/resume-template.md`.
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, FEATURED PROJECTS, TECHNICAL SKILLS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `featured_projects`, `skills`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
 - For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
 - Summary baseline: use the updated general summary in `data/master_resume.json`, tailoring the contribution to each job while retaining established operational experience and accurately describing analytics education and project work.
 - Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
@@ -148,20 +156,11 @@ For each high- and medium-priority requirement, classify the resume evidence as:
 - Possibly Demonstrates It but Needs Clarification
 - Does Not Currently Demonstrate It
 
-Give an overall Job Fit Score from 0-100 based on actual alignment, not keyword density:
-
-- Core Responsibilities Alignment: 30%
-- Required Skills & Competencies: 25%
-- Experience & Qualification Match: 20%
-- Tools & Technical Requirements: 10%
-- Preferred Qualifications: 5%
-- Resume Communication / ATS Alignment: 10%
-
-Use these ranges: 90-100 Excellent Fit, 80-89 Strong Fit, 70-79 Good / Competitive Fit, 60-69 Moderate Fit, below 60 Weak Fit.
+Use a qualitative evidence-based fit assessment. Compare core responsibilities, required skills, qualifications, tools, and preferred capabilities; distinguish supported, partial, unsupported, and unclear matches. Do not invent or optimize toward an arbitrary ATS or fit score.
 
 Separate resume communication gaps from actual experience gaps. Do not recommend adding skills, qualifications, tools, responsibilities, leadership claims, or project outcomes unless supported by the master resume, verified projects, established background, or direct user updates.
 
-Every ATS review should conclude with: Overall Job Fit Score, Fit Classification, Score Breakdown, Strongest Areas of Alignment, Resume Communication Gaps, Actual Experience Gaps, High-Priority Keywords or Concepts That Should Be Represented More Clearly, Sections or Bullets That Need Stronger Alignment, ATS Formatting or Parsing Issues, and Final Recommendation.
+Every ATS review should conclude with: Evidence-Based Fit Assessment, Requirement Priorities, Evidence Comparison, Strongest Areas of Alignment, Resume Communication Gaps, Actual Experience Gaps, High-Priority Keywords or Concepts That Should Be Represented More Clearly, Sections or Bullets That Need Stronger Alignment, ATS Formatting or Parsing Issues, and Final Recommendation.
 
 Final recommendation must be one of: Strong Apply, Apply, Apply With Tailoring, Stretch Opportunity, Low-Priority Application.
 

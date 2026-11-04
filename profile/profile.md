@@ -193,6 +193,8 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 
 ## Preferences and Dealbreakers
 
+- Criminal justice: expressed interest on November 3, 2026 while pursuing the Recidiviz Data Analyst role. Treat this as a career interest; no direct corrections-analysis experience has been claimed.
+
 - Work environment: Open to remote, hybrid, or on-site.
 - Values: Making practical change, helping people, problem solving, systems-building, process improvement, useful analysis, and practical impact.
 - Industries or tasks to avoid: To confirm.
@@ -207,3 +209,14 @@ Answer these when ready so the agent can tailor stronger materials:
 - Do you have numbers for the n8n project, such as time saved, number of steps removed, or number of submissions handled?
 - Do you want to emphasize operations analytics, workforce analytics, or people analytics first when a job could fit more than one category?
 
+
+## User-confirmed application details ? November 3, 2026
+
+- Has used Python, Pandas, and SQL functions; comfortable with live SQL and Python/Pandas interviews. Specific SQL window-function use was not explicitly confirmed.
+- Reports over a year of cleaning and analyzing datasets through projects and internships. Subsequently estimated over six months of combined full-time-equivalent effort: one project roughly three months at about five hours per day, plus other projects around 20 hours per week or more. Exact days per week, date ranges, and total hours are not recorded; this is a user estimate, not an independently calculated total.
+- Comfortable with Recidiviz?s fixed $85,000 salary and occasional U.S. travel, including prisons and parole offices.
+- Particularly interested in juvenile justice and helping young people get on their feet; this is motivation, not a claim of juvenile-justice work experience.
+
+- Power BI: user confirmed recent hands-on familiarity on November 3, 2026. May be listed as a tool; do not imply advanced proficiency, long-term experience, or a specific Power BI project without supporting details.
+
+- Distribution project: currently in progress, confirmed by the user November 3, 2026. Planned tools are SQL, Python, and Power BI. Dataset, scope, completed analyses, and findings have not yet been provided; do not imply completed results or tool implementation.

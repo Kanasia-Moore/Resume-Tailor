@@ -35,6 +35,8 @@ def anchor(link: dict | None) -> str:
 
 
 TITLE_CASE_EXCEPTIONS = {
+    "sop": "SOP",
+    "sops": "SOPs",
     "api": "API",
     "ats": "ATS",
     "bigquery": "BigQuery",
@@ -247,12 +249,12 @@ def render_html(data: dict, template_path: Path, css_path: Path) -> str:
     skills = render_skills(data.get("skills", {}))
     education = render_education(data)
     section_blocks = {
-        "featured_projects": section("Featured Projects", projects),
         "skills": section("Technical Skills", f'<div class="skills">\n{skills}\n        </div>'),
+        "featured_projects": section("Featured Projects", projects),
         "professional_experience": section("Professional Experience", experience),
         "education": section("Education", f'<div class="education">\n{education}\n        </div>'),
     }
-    # The user requires projects before skills and experience for every role.
+    # The user requires skills directly after the summary, then projects and experience.
     section_order = list(section_blocks)
     sections = "\n".join(section_blocks[key] for key in section_order if key in section_blocks and section_blocks[key])
     replacements = {

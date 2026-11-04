@@ -1,4 +1,4 @@
-<!-- Required order for every role: header, summary, projects, technical skills, experience, education. Dynamically select at least three distinct verified projects. Preserve professional links and approved contact visibility. -->
+<!-- Required order for every role: header, summary, technical skills, projects, experience, education. Dynamically select at least three distinct verified projects. Preserve professional links and approved contact visibility. -->
 
 # [Existing name, unchanged]
 
@@ -7,6 +7,16 @@
 [Existing dynamically generated job-targeted headline; exactly one headline]
 
 [One job-tailored professional summary directly beneath the headline. Use the current general baseline in data/master_resume.json and tailor practical capabilities and contributions to the target role.]
+
+## TECHNICAL SKILLS
+
+Strengths: [Verified professional competencies.]
+
+Tools/Languages: [Verified technical tools and languages.]
+
+Data Management: [Verified analytical and process capabilities.]
+
+Software/Platforms: [Verified software suites and applications.]
 
 ## FEATURED PROJECTS
 
@@ -27,16 +37,6 @@
 - [Verified project bullet.]
 - [Verified project bullet.]
 - [Verified project bullet.]
-
-## TECHNICAL SKILLS
-
-Strengths: [Verified professional competencies.]
-
-Tools/Languages: [Verified technical tools and languages.]
-
-Data Management: [Verified analytical and process capabilities.]
-
-Software/Platforms: [Verified software suites and applications.]
 
 ## PROFESSIONAL EXPERIENCE
 

@@ -18,7 +18,7 @@ DEFAULT_REPORT = OUTPUT_DIR / "hyperlink_report.json"
 
 DISALLOWED_CONTACT_KEYS = {"ph" + "one", "tele" + "ph" + "one", "mobile", "cell"}
 REQUIRED_SKILL_CATEGORIES = ["Strengths", "Tools/Languages", "Data Management", "Software/Platforms"]
-REQUIRED_SECTION_ORDER = ["featured_projects", "skills", "professional_experience", "education"]
+REQUIRED_SECTION_ORDER = ["skills", "featured_projects", "professional_experience", "education"]
 
 
 def read_json(path: Path) -> dict:
@@ -144,7 +144,7 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
     if any(p.get("selection_eligible") is False for p in projects):
         errors.append("Resume includes a superseded project entry that is not eligible for selection.")
     if tailored.get("section_order", REQUIRED_SECTION_ORDER) != REQUIRED_SECTION_ORDER:
-        errors.append("Section order must be featured_projects, skills, professional_experience, education.")
+        errors.append("Section order must be skills, featured_projects, professional_experience, education.")
     if "aspiring" in tailored.get("headline", "").casefold():
         errors.append("Use a confident, accurate job-target headline rather than Aspiring positioning.")
     for field in ["name", "email", "location", "professional_summary", "featured_projects", "professional_experience", "skills"]:
@@ -158,6 +158,14 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
             + ", ".join(REQUIRED_SKILL_CATEGORIES)
             + f". Found: {', '.join(skill_categories) if skill_categories else 'none'}"
         )
+
+    if tailored.get("tailoring", {}).get("matching_review"):
+        from tailor_resume import skill_catalog
+        supported = {entry["skill"] for entry in skill_catalog(master) if entry["evidence"]}
+        for values in tailored.get("skills", {}).values():
+            for label in values:
+                if label not in supported:
+                    errors.append(f"Selected skill has no resolvable master evidence: {label}")
 
     for key, value in tailored.get("links", {}).items():
         if value and not valid_url(value.get("url", "")):
@@ -190,10 +198,10 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
 
     if html_path and html_path.exists():
         html = html_path.read_text(encoding="utf-8")
-        headings = ["Featured Projects", "Technical Skills", "Professional Experience", "Education"]
+        headings = ["Technical Skills", "Featured Projects", "Professional Experience", "Education"]
         positions = [html.find(f"<h2>{heading}</h2>") for heading in headings]
         if -1 in positions or positions != sorted(positions):
-            errors.append("Rendered sections must be Featured Projects, Technical Skills, Professional Experience, Education.")
+            errors.append("Rendered sections must be Technical Skills, Featured Projects, Professional Experience, Education.")
         missing_from_html = report["missing_links"]["missing_from_html"]
         if missing_from_html:
             errors.append("Rendered HTML missing URL(s): " + ", ".join(missing_from_html))

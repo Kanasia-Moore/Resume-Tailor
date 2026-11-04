@@ -215,7 +215,7 @@ def build_master_resume(source_pdf: Path, yaml_file: Path, existing_master: dict
         },
         "name": candidate.get("name", "Kanasia Moore"),
         "headline": candidate.get("headline", "Data Analyst"),
-        "section_order": ["featured_projects", "skills", "professional_experience", "education"],
+        "section_order": ["skills", "featured_projects", "professional_experience", "education"],
         "email": candidate.get("email", "moorek526@gmail.com"),
         "location": candidate.get("location", "New York, NY"),
         "render_contact": existing_master.get("render_contact", {"email": False, "location": False}),
@@ -225,6 +225,8 @@ def build_master_resume(source_pdf: Path, yaml_file: Path, existing_master: dict
             "tableau": link_object("Tableau", tableau_url),
         },
         "professional_summary": yaml_data.get("summary", {}).get("baseline", ""),
+        "skill_evidence": yaml_data.get("skill_evidence", existing_master.get("skill_evidence", [])),
+        "tailoring_profile": yaml_data.get("tailoring_profile", existing_master.get("tailoring_profile", {})),
         "featured_projects": merge_project_library(existing_projects, parsed_projects),
         "professional_experience": [experience_from_yaml(item) for item in yaml_data.get("experience", [])],
         "skills": {

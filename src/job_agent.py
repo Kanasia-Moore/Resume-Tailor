@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import subprocess
 import sys
@@ -44,6 +45,8 @@ OUTPUT_RESUME_HTML = OUTPUT_DIR / "tailored_resume.html"
 OUTPUT_RESUME_PDF = OUTPUT_DIR / "tailored_resume.pdf"
 OUTPUT_HYPERLINK_REPORT = OUTPUT_DIR / "hyperlink_report.json"
 SCRIPT_DIR = ROOT / "scripts"
+sys.path.insert(0, str(SCRIPT_DIR))
+from tailor_resume import tailor as tailor_for_job, skill_catalog, analyze_job, matches_term
 
 STOPWORDS = {
     "about", "above", "after", "again", "against", "also", "and", "any", "are",
@@ -386,6 +389,9 @@ def build_application_package(job_file: Path, include_research: bool = True) -> 
     package_dir.mkdir(exist_ok=True)
     agent_dir = package_dir / "_agent"
     agent_dir.mkdir(exist_ok=True)
+    contextual = tailor_for_job(json.loads(read_file(MASTER_RESUME_JSON)), job_text)
+    write_file(agent_dir / "matching-review.json", json.dumps(contextual["tailoring"].get("matching_review", {}), indent=2, ensure_ascii=False))
+    matched_skills = ", ".join(skill for values in contextual["skills"].values() for skill in values)
     keywords = extract_keywords(job_text, 35)
     keyword_text = ", ".join(keyword for keyword, _ in keywords[:20])
 
@@ -399,10 +405,10 @@ def build_application_package(job_file: Path, include_research: bool = True) -> 
 
 ## Role Priorities
 
-- Required and repeated skills to reflect honestly: {keyword_text}
-- Best profile angles: operations analytics, workforce/people analytics, process improvement, data accuracy, workflow systems, reporting, stakeholder communication.
+- Supported job-specific skills to prioritize: {matched_skills}
+- Use `_agent/matching-review.json` for required/preferred distinctions, evidence citations, involvement levels, and gaps. Keyword counts are only a secondary reference.
 - Education handling: Western Governors University; Bachelor of Science in Data Analytics; Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
-- Layout and positioning: follow `config/ats-tailoring-rules.md` and the current general resume baseline in `data/master_resume.json`; for every role, select at least three distinct relevant projects and order projects, technical skills, experience, education. Tailor confident headline and summary wording from the current master baseline.
+- Layout and positioning: follow `config/ats-tailoring-rules.md` and the current general resume baseline in `data/master_resume.json`; for every role, select at least three distinct relevant projects and order technical skills, projects, experience, education. Tailor confident headline and summary wording from the current master baseline.
 
 ## Resume Draft Workspace
 
@@ -443,7 +449,7 @@ Use only 1-2 strong examples. Show what Kanasia noticed, what she did, how she t
         "",
         "## Job Description Parsing",
         "",
-        "Before scoring the resume, parse the entire job description. Do not begin with simple keyword comparison.",
+        "Parse the entire job description and review matching-review.json. Do not begin with keyword frequency or an arbitrary ATS score.",
         "",
         "### Core Responsibilities",
         "",
@@ -479,18 +485,15 @@ Use only 1-2 strong examples. Show what Kanasia noticed, what she did, how she t
         "| Priority | Requirement | Evidence Classification | Resume Evidence | Notes |",
         "| --- | --- | --- | --- | --- |",
         "",
-        "## Overall Job Fit Score",
+        "## Evidence-Based Fit Assessment",
         "",
-        "**Overall Fit Score: __/100 - [Excellent Fit / Strong Fit / Good / Competitive Fit / Moderate Fit / Weak Fit]**",
+        "Describe supported strengths, partial matches, and unresolved requirements. Do not invent an ATS score.",
         "",
-        "### Score Breakdown",
+        "### Priority and Evidence Review",
         "",
-        "- Core Responsibilities: __/30",
-        "- Required Skills & Competencies: __/25",
-        "- Experience & Qualifications: __/20",
-        "- Tools & Technical Requirements: __/10",
-        "- Preferred Qualifications: __/5",
-        "- Resume Communication / ATS Alignment: __/10",
+        "- Required responsibilities and skills: supported / partial / not demonstrated / needs clarification.",
+        "- Preferred qualifications: distinguish from essentials.",
+        "- Involvement levels: familiarity, applying, performing, analyzing, developing, managing.",
         "",
         "## Strongest Areas of Alignment",
         "",
@@ -524,7 +527,7 @@ Use only 1-2 strong examples. Show what Kanasia noticed, what she did, how she t
         "",
         "## Keyword Reference",
         "",
-        "Use keywords as supporting evidence only. Do not inflate the fit score based on keyword density.",
+        "Use exact terminology only when supported by evidence. Do not optimize toward a numerical ATS score.",
         "",
     ]
     for keyword, count in keywords:
@@ -585,7 +588,7 @@ Use this package to create polished application materials.
 7. List Western Governors University, Bachelor of Science in Data Analytics, Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
 8. Emphasize operations analytics, workforce analytics, people analytics, process improvement, systems-building, SQL, Tableau, reporting, and workflow improvement when they match the job.
 9. For the resume, prioritize ATS/job-screening match first: exact role language, required skills, tools, and top-third alignment.
-10. Preserve existing styling and compact bullet density. Follow `config/ats-tailoring-rules.md`: every resume uses projects, technical skills, experience, education after the header and summary, with at least three distinct relevant projects. Use the current general resume baseline from `data/master_resume.json` and present a developing analyst with established operational experience; tailor entry-level summaries to practical capabilities and contributions.
+10. Preserve existing styling and compact bullet density. Follow `config/ats-tailoring-rules.md`: every resume uses technical skills, projects, experience, education after the header and summary, with at least three distinct relevant projects. Use the current general resume baseline from `data/master_resume.json` and present a developing analyst with established operational experience; tailor entry-level summaries to practical capabilities and contributions.
 11. Tailor by editing existing wording first. Add new lines only for high-priority requirements that cannot fit into existing bullets.
 12. For the cover letter and application answers, preserve more of Kanasia's voice while still using important role keywords.
 13. Avoid obviously AI-generated language in all final materials.
@@ -835,15 +838,19 @@ Saved: {date.today().isoformat()}
 
 @app.command()
 def analyze(job_file: Path, limit: int = 30) -> None:
-    """Extract likely keywords from a saved job file."""
-    text = read_file(job_file)
-    keywords = extract_keywords(text, limit)
-    table = Table(title=f"Keywords from {job_file.name}")
-    table.add_column("Keyword")
-    table.add_column("Count", justify="right")
-    for keyword, count in keywords:
-        table.add_row(keyword, str(count))
+    """Analyze role requirements against verified skills and transferable evidence."""
+    result = tailor_for_job(json.loads(read_file(MASTER_RESUME_JSON)), read_file(job_file))
+    review = result["tailoring"].get("matching_review", {})
+    write_file(OUTPUT_DIR / "matching_review.json", json.dumps(review, indent=2, ensure_ascii=False))
+    table = Table(title=f"Contextual requirements: {job_file.name}")
+    table.add_column("Priority")
+    table.add_column("Requirement")
+    table.add_column("Evidence matches")
+    for requirement in review.get("job_analysis", {}).get("requirements", [])[:limit]:
+        matches = "; ".join(m["skill"] + ": " + m["status"] for m in requirement["matches"]) or "Needs human evidence review"
+        table.add_row(requirement["priority"], requirement["text"], matches)
     console.print(table)
+    console.print("Evidence, omissions, and gaps saved to output/matching_review.json; no ATS score assigned.")
 
 
 @app.command()
@@ -927,6 +934,9 @@ Tailoring rule: keep this close to Kanasia's original resume. Make targeted word
 """
     draft_dir = APPLICATIONS_DIR / base
     agent_dir = draft_dir / "_agent"
+    contextual = tailor_for_job(json.loads(read_file(MASTER_RESUME_JSON)), job_text)
+    write_file(agent_dir / "matching-review.json", json.dumps(contextual["tailoring"].get("matching_review", {}), indent=2, ensure_ascii=False))
+    resume += "\n\n## Contextual starting point\n\n" + contextual["professional_summary"] + "\n\nUse matching-review.json for selected skills, evidence, and gaps; do not copy the entire master skills list.\n"
     write_file(agent_dir / "resume-draft.md", resume)
     write_file(agent_dir / "cover-letter-draft.md", cover)
     write_file(draft_dir / "research-brief.md", brief)
@@ -1099,27 +1109,28 @@ def track(
 
 @app.command()
 def ats(job_file: Path, resume_file: Path, limit: int = 30) -> None:
-    """Show keyword coverage as one input to a full ATS fit review."""
+    """Review evidence-backed requirement communication without an ATS score."""
     job_text = read_file(job_file)
-    resume_text = read_file(resume_file).lower()
-    keywords = extract_keywords(job_text, limit)
-    covered = []
-    missing = []
-    for keyword, count in keywords:
-        if keyword.lower() in resume_text:
-            covered.append((keyword, count))
-        else:
-            missing.append((keyword, count))
-
-    coverage = round((len(covered) / max(len(keywords), 1)) * 100)
-    console.print(f"[bold]Keyword coverage reference:[/bold] {coverage}%")
-    console.print("[green]Covered:[/green] " + ", ".join(k for k, _ in covered[:20]))
-    console.print("[yellow]Missing:[/yellow] " + ", ".join(k for k, _ in missing[:20]))
-    console.print(
-        "\nUse this only as a keyword reference. The ATS reviewer should parse the full job description first, "
-        "rank high/medium/low priorities, compare verified resume evidence, separate communication gaps from "
-        "actual experience gaps, and then score fit using the 30/25/20/10/5/10 model in config/ats-tailoring-rules.md."
-    )
+    if resume_file.suffix.lower() == ".pdf":
+        from pypdf import PdfReader
+        resume_text = "\n".join(page.extract_text() or "" for page in PdfReader(resume_file).pages)
+    else:
+        resume_text = read_file(resume_file)
+    catalog = skill_catalog(json.loads(read_file(MASTER_RESUME_JSON)))
+    analysis = analyze_job(job_text, catalog)
+    table = Table(title="Evidence and resume communication — no numerical ATS score")
+    table.add_column("Priority")
+    table.add_column("Requirement")
+    table.add_column("Assessment")
+    for requirement in [r for r in analysis["requirements"] if r["weight"] > 0][:limit]:
+        supported = [m for m in requirement["matches"] if m["status"] == "supported"]
+        communicated = [m for m in supported if any(matches_term(resume_text, term) for e in catalog if e["skill"] == m["skill"] for term in e.get("terms", [e["skill"]]))]
+        status = "Supported evidence is communicated" if communicated else "Supported evidence needs clearer wording" if supported else "Gap or clarification needed"
+        if any(m["status"] != "supported" for m in requirement["matches"]):
+            status += "; additional partial/unsupported elements need review"
+        table.add_row(requirement["priority"], requirement["text"], status)
+    console.print(table)
+    console.print("Terminology presence is not proof of full proficiency. Review involvement levels and every required qualification.")
 
 
 @app.command("export-pdf")

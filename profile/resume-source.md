@@ -2,7 +2,7 @@
 
 Authoritative reference: `data/original_resume.pdf` (provided as `Kanasia-resume(4).pdf`, reviewed November 3, 2026; regenerated with the user-approved default headline).
 
-Explicit user overrides: default headline `Data Analytics Undergraduate | Operations, People & Workforce Analytics`; projects before Technical Skills and Professional Experience; at least three distinct relevant projects on every resume.
+Explicit user overrides: default headline `Data Analytics Undergraduate | Operations, People & Workforce Analytics`; Technical Skills directly after the summary, followed by Featured Projects and Professional Experience; at least three distinct relevant projects on every resume.
 
 ## Summary
 

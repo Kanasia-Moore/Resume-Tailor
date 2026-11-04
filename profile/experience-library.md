@@ -302,3 +302,7 @@ Location: New York, NY
 - What was the pace or daily case load?
 - What communication challenges came up?
 - What confidentiality rules did you follow?
+
+## Verified SOP scope clarification
+
+TSA work involved reading, understanding, and following established SOPs. Kanasia did not author, design, manage, or develop those procedures or manage a compliance program. Use adherence/application language. This clarification was supplied in the contextual matching request on November 3, 2026.

@@ -4,10 +4,10 @@ Use these rules when creating resumes and application materials.
 
 ## Resume Strategy
 
-- General resume headline: `Data Analytics Undergraduate | Operations, Workforce and People Analytics`. Use this exact headline for the untargeted general resume; continue tailoring the single existing headline for individual job applications.
+- General resume headline: `Data Analytics Undergraduate | Operations, People & Workforce Analytics`. Use this exact headline for the untargeted general resume; continue tailoring the single existing headline for individual job applications.
 - General resume summary baseline (adapt to the opportunity): "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Ready to contribute analytical and operational skills while continuing to learn in a collaborative environment."
 - Use a hybrid chronological structure for career transition roles.
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, FEATURED PROJECTS, TECHNICAL SKILLS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `featured_projects`, `skills`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
 - For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
 - Summary baseline: use the updated general summary in `data/master_resume.json`, tailoring the contribution to each job while retaining established operational experience and accurately describing analytics education and project work.
 - Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
@@ -41,6 +41,8 @@ Use these rules when creating resumes and application materials.
 - Treat projects as evidence of applied professional capability while clearly distinguishing project work from paid professional experience.
 
 ## Keyword Strategy
+
+- Keep tailored headlines concise: use the job's core title (for example, `Data Analyst`), omitting parenthetical seniority labels such as `(Entry-Level)`. Keep the full employer posting title in job notes. Preserve the approved general headline for untailored resumes.
 
 - Use exact terms from the job posting when truthful.
 - Put high-priority terms in the summary, skills, projects, and relevant bullets.
@@ -88,38 +90,9 @@ For each high- and medium-priority requirement, classify the resume evidence as:
 
 When the resume demonstrates a requirement using different terminology, recognize the legitimate match rather than marking it missing. Treat that as a resume communication gap, not an actual experience gap.
 
-### Fit Score
+### Evidence-based fit assessment
 
-Provide an overall Job Fit Score from 0-100. The score should reflect actual alignment between verified background and the role, not keyword density.
-
-Use this weighting:
-
-- Core Responsibilities Alignment: 30%
-- Required Skills & Competencies: 25%
-- Experience & Qualification Match: 20%
-- Tools & Technical Requirements: 10%
-- Preferred Qualifications: 5%
-- Resume Communication / ATS Alignment: 10%
-
-The score must account for both actual candidate fit and resume communication fit. Do not heavily penalize genuine capabilities that are present but use different wording. Do not inflate scores because of keyword density.
-
-Use these score ranges:
-
-- 90-100: Excellent Fit
-- 80-89: Strong Fit
-- 70-79: Good / Competitive Fit
-- 60-69: Moderate Fit
-- Below 60: Weak Fit
-
-Always include a score breakdown, such as:
-
-- Overall Fit Score: 84/100 - Strong Fit
-- Core Responsibilities: 27/30
-- Required Skills & Competencies: 21/25
-- Experience & Qualifications: 16/20
-- Tools & Technical Requirements: 8/10
-- Preferred Qualifications: 4/5
-- Resume Communication / ATS Alignment: 8/10
+Do not invent or optimize toward a numerical ATS or job-fit score. Compare responsibilities, required skills, preferred capabilities, and exact qualifications using source-backed evidence. Label unsupported claims and unclear involvement levels explicitly. Repeated keywords are not proof of importance or proficiency.
 
 ### Gap Analysis
 
@@ -134,9 +107,9 @@ Never treat an actual experience gap as something to fix by inserting a keyword.
 
 Every ATS review should conclude with:
 
-1. Overall Job Fit Score
-2. Fit Classification
-3. Score Breakdown
+1. Evidence-Based Fit Assessment
+2. Required and Preferred Priorities
+3. Source-Backed Evidence Comparison
 4. Strongest Areas of Alignment
 5. Resume Communication Gaps
 6. Actual Experience Gaps
@@ -168,3 +141,11 @@ The goal is not to maximize keyword density. The goal is to determine how well K
 - Mark unfinished projects as in progress.
 - If a role requires a missing skill, name it as a gap or learning target instead of claiming it.
 - Keep cover letters and application answers human; make resumes ATS-first.
+
+## Contextual matching implementation
+
+`skill_evidence` in the synchronized YAML/JSON master defines verified capabilities, literal semantic aliases, source pointers, involvement levels, and equivalence groups. Default master skills remain available, but tailored resumes display only supported job-relevant selections. Required requirements outrank preferred mentions; repeated text does not inflate relevance indefinitely. Equivalent labels are represented once, and empty categories are not padded.
+
+Use the matching review to inspect selected and excluded skills, evidence, partial matches, and unknown requirements. The matcher is deliberately conservative: it does not infer regulatory expertise from a government job title or infer SOP authorship from adherence. Confidentiality, specific techniques, ownership, advanced proficiency, and experience durations require their own evidence. Recent Power BI familiarity does not establish advanced Power BI experience or a completed distribution project.
+
+Project ranking uses prioritized requirements and supported capabilities. Keep at least three distinct verified projects, but identify lower-relevance selections when the library has limited domain-specific evidence. Preserve the latest confirmed layout: summary, Technical Skills, Featured Projects, Professional Experience, Education. Tailor summaries to actual matched skills, and reorder original experience/project bullets before considering sourced wording changes.
