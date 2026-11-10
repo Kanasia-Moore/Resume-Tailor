@@ -220,3 +220,8 @@ Answer these when ready so the agent can tailor stronger materials:
 - Power BI: user confirmed recent hands-on familiarity on November 3, 2026. May be listed as a tool; do not imply advanced proficiency, long-term experience, or a specific Power BI project without supporting details.
 
 - Distribution project: currently in progress, confirmed by the user November 3, 2026. Planned tools are SQL, Python, and Power BI. Dataset, scope, completed analyses, and findings have not yet been provided; do not imply completed results or tool implementation.
+
+## WGU application confirmation ? November 9, 2026
+
+- Confirmed good academic standing at WGU.
+- Comfortable with up to 20% travel for the Learning Experience Design internship.

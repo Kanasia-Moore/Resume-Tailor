@@ -6,7 +6,7 @@ Amazon Operations Strategy & People Analytics Project
 
 ## Links
 
-- GitHub:
+- GitHub: https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf
 - LinkedIn:
 - Tableau:
 - Portfolio:
