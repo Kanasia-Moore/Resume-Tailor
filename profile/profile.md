@@ -225,3 +225,15 @@ Answer these when ready so the agent can tailor stronger materials:
 
 - Confirmed good academic standing at WGU.
 - Comfortable with up to 20% travel for the Learning Experience Design internship.
+
+## NMI application clarification ? November 9, 2026
+
+- Expected graduation remains December 2027. Candidate requests consideration for the Business Strategy internship with the 2027 cohort mismatch disclosed.
+- Candidate confirms no financial modeling beyond Superstore analysis. Do not infer forecasting, valuation, or advanced financial modeling from that project or the simulated staffing model.
+
+## Palantir application confirmation ? November 9, 2026
+
+- Comfortable with 25?50% travel and hybrid/customer-site work.
+- Willing to pursue Top Secret clearance as required for the role. No active clearance or clearance eligibility has been inferred or confirmed.
+
+- Favorite project: Amazon Operations Strategy and People Analytics case study. Kanasia explicitly identified it as her genuine favorite and a project she is particularly proud of on November 9, 2026.

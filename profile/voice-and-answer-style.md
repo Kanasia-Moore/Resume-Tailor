@@ -13,18 +13,15 @@ Voice matters most in cover letters, application answers, and interview prep. Fo
 
 ## Cover Letter Standard
 
-- Use `templates/cover-letter-template.md` as the required baseline.
-- Target 300-400 words, 3-4 short readable paragraphs, and never exceed one page.
-- Open with a specific, grounded reason the role or company caught Kanasia's attention, or a short insight that connects the opportunity to how she approaches work.
-- Do not use generic openings such as "I am excited to apply," "I would bring strong...," or a list of qualifications. Do not use a standalone opener like "I am applying for the [Role Title] position with [Company]" unless it is immediately followed by a meaningful because-clause.
-- Choose only 1-2 of the strongest relevant examples. Do not mention everything on the resume or walk through experience job by job.
-- For each example, show what Kanasia noticed, what she did, how she thought about the problem, and why that matters for the target role.
-- Prioritize measurable results, analytical work, operational decisions, problem-solving, process improvements, careful documentation, reporting, and relevant projects when they fit the position.
-- Clearly distinguish portfolio or simulated project work from professional experience.
-- Do not merely say experience "aligns" with the role; use evidence to show the connection.
-- Position transferable experience as an advantage while being honest about areas where Kanasia is still developing.
-- End by tying the opportunity back to what genuinely interests Kanasia about the role or company and what she hopes to contribute and learn.
-- The letter should answer: "How does Kanasia think, why does this opportunity make sense for her, and what evidence suggests she could succeed here?"
+- Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
+- Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
+- Begin with exactly: "I am writing to express my interest in the [Position Title] position at [Company Name]." Replace only the title and company. Follow with 2-3 natural sentences establishing relevant background and practical contribution; avoid philosophical or dramatic openings.
+- Target 250-350 words across four paragraphs: introduction/value, first accomplishment, second accomplishment, and contribution-focused closing. Adjust structure for readability, and keep the PDF to one page.
+- Use 1-2 verified professional accomplishments that best match the employer's needs; use established project/education evidence where it is the strongest relevant support, with accurate labels. Explain the situation, personal action, supported outcome, and employer connection naturally. Attribute shared outcomes accurately and vary examples by job relevance.
+- Center the letter on how Kanasia can help the employer meet its needs, rather than reciting the resume or mainly explaining why she wants the role. Present transferable experience as potential contribution, not unearned expertise.
+- Close by reinforcing contribution and expressing interest and appreciation. Use a direct, approachable, confident voice without flattery, buzzwords, or inflated claims. Preserve all factual, privacy, and in-progress-project safeguards.
+- When asked for a cover letter, provide only the completed application-ready letter; do not include the internal ranked needs, explanations, or drafting notes in the letter. These opening rules apply to cover letters, not short application-question responses.
+
 
 ## Voice Principles
 

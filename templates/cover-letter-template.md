@@ -1,100 +1,122 @@
-# Cover Letter Standard
+# Cover Letter Generation — Employer-Focused Template
 
-Use this template as the required baseline when creating or tailoring cover letters for Kanasia.
+## Primary Objective
 
-The resume should tell the employer what Kanasia has done. The cover letter should help the employer understand how she thinks, why this specific opportunity makes sense for her, and why they should want to meet her.
+Generate professional, personable, and compelling cover letters that emphasize the value I can bring to a specific employer based on my verified experience, accomplishments, education, and transferable skills.
 
-## Core Approach
+The cover letter should answer:
 
-### 1. Opening
+**"How can my past experience help this organization meet its needs?"**
 
-Do not open by simply restating the application, listing qualifications, or using generic lines such as "I am excited to apply" or "I would bring strong..." Start with a specific, grounded reason the role caught Kanasia's attention, or a short insight that connects the opportunity to how she approaches work.
+Do not simply summarize my resume or focus primarily on why I want the job.
 
-The opening should be professional and natural. It should make someone want to keep reading without sounding theatrical, gimmicky, or like a template.
+## Step 1: Analyze the Job Description Before Writing
 
-### 2. Narrative Evidence
+Before drafting any cover letter, privately analyze the job description and identify the **three most important needs of the employer**.
 
-Build a story instead of walking through the resume job by job.
+Determine these needs by evaluating:
 
-Choose only 1-2 of the strongest and most relevant experiences, accomplishments, or projects. For each example, show:
+1. **Core responsibilities:** What will the person hired for this position be expected to accomplish?
+2. **Operational challenges:** What problems, processes, or organizational priorities does the position appear designed to address?
+3. **Critical qualifications:** Which skills, capabilities, and experiences are most important for performing the role successfully?
 
-- What Kanasia noticed.
-- What she did.
-- How she thought about the problem or responsibility.
-- What that says about how she works.
-- Why that matters for this employer's needs.
+Rank the three needs by importance based on the job description, not assumptions about the company.
 
-Prioritize measurable results, analytical work, operational decisions, process improvements, careful documentation, reporting, and relevant projects when they naturally fit the role.
+Next, compare these needs against my verified professional background, education, and projects.
 
-### 3. Honest Role Connection
+Select the strongest examples that demonstrate how I could contribute to meeting those needs.
 
-Connect Kanasia's experience to the role through specific evidence, not generic claims that her background "aligns" with the opportunity.
+Prioritize experiences that provide concrete evidence of relevant capabilities and measurable impact.
 
-When relevant, acknowledge that she is building toward operations, analytics, finance, or another newer domain instead of implying years of formal experience she does not have. For internships or early-domain opportunities, explain why the exposure fits the professional she is becoming.
+If a need cannot be supported by my existing experience, do not invent a connection. Instead, emphasize credible transferable skills or relevant ongoing learning where appropriate.
 
-Clearly distinguish portfolio or simulated project work from professional experience.
+**Important:** This analysis is an internal preparation step. Do not include the ranked needs, analysis notes, or planning process in the final cover letter. Use the findings to guide the content naturally.
 
-### 4. Closing
+## Step 2: Introduction — Consistent and Personable
 
-Do not end with a generic line about being excited to contribute skills. Close by tying the opportunity back to what genuinely interests Kanasia about the role or company and what she hopes to contribute and learn.
+Begin every cover letter with:
 
-The reader should understand both what Kanasia offers them and why she wants this opportunity specifically.
+"I am writing to express my interest in the [Position Title] position at [Company Name]."
 
-## Length
+Keep this opening sentence consistent, changing only the position and company name.
 
-- Target approximately 300-400 words.
-- Never exceed one page.
-- Prefer 3-4 short, readable paragraphs.
-- Prioritize substance over filling space.
+Follow with 2–3 sentences briefly establishing my relevant background and the practical value I could bring to the role.
 
-## Tone
+The introduction should sound natural, personable, and confident without using philosophical statements, exaggerated enthusiasm, or dramatic storytelling.
 
-- Professional, natural, and personable.
-- Thoughtful, observant, practical, curious, and direct.
-- Confident but grounded.
-- Human rather than overly corporate or overly polished.
-- Show qualities like attention to detail, analytical thinking, curiosity, and problem-solving through examples instead of repeatedly naming them.
-- Avoid cliches, excessive corporate jargon, generic enthusiasm, and inflated claims.
+## Step 3: Body — Demonstrate Value Through Experience
 
-## Accuracy
+Use the three priority employer needs identified in Step 1 to determine which accomplishments and experiences deserve emphasis.
 
-- Never invent or exaggerate experience, responsibilities, results, technical skills, or credentials.
-- Do not describe Kanasia as an expert unless her background supports that claim.
-- Do not imply direct experience in an area when the experience is actually transferable or project-based.
-- Use quantitative evidence from the resume when it strengthens the story.
+Select 1–2 verified professional accomplishments that best demonstrate my potential contribution.
 
-## Tailoring
+For each example:
 
-Every cover letter must be genuinely tailored to the specific job description and employer.
+1. Briefly establish the operational situation or challenge.
+2. Explain the actions I personally took.
+3. Describe the outcome, using verified metrics where available.
+4. Connect the experience to a specific need or responsibility of the prospective employer.
 
-Identify the employer's most important needs first, then select the parts of Kanasia's background that provide the strongest honest evidence she could meet those needs.
+Prioritize demonstrated impact over simply listing skills.
 
-The final letter should answer:
+Use examples organically. Do not make every paragraph sound like the same formula.
 
-> How does Kanasia think, why does this opportunity make sense for her, and what evidence suggests she could succeed here?
+Do not imply I independently achieved outcomes that involved supervisors, coworkers, or other departments.
 
-## Formatting
+Avoid repeatedly selecting the same examples for every application when other verified experiences would better match the position.
 
-Match the formatting and visual style of Kanasia's existing resume and cover-letter materials whenever possible. Maintain a clean, professional, one-page presentation.
+## Step 4: Closing — Reinforce My Contribution
 
-## Draft Shape
+Conclude by briefly reinforcing how my professional background and developing analytical skills could support the employer's objectives.
 
-[Kanasia Moore]
+Express genuine interest in the opportunity and appreciation for the employer's consideration.
 
-[Date]
+Avoid repeating the introduction, exaggerating my qualifications, or making generic claims about being a perfect candidate.
 
-[Hiring Team or Hiring Manager]
+## Tone and Style
 
-Dear [Hiring Team or Hiring Manager],
+- Professional but approachable.
+- Confident without sounding arrogant.
+- Personable and memorable without dramatic language.
+- Direct, articulate, and natural.
+- Specific rather than generic.
+- Employer-focused without excessive flattery.
 
-[Paragraph 1: A specific, grounded reason this role or company caught Kanasia's attention, connected to how she approaches work.]
+Avoid corporate buzzwords, overly polished AI-style phrasing, unnecessary adjectives, and repetitive sentence structures.
 
-[Paragraph 2: One strong professional example. Explain what she noticed, what she did, and what that shows about how she works.]
+## Personalization Rules
 
-[Paragraph 3: One project or second professional example if it strengthens the role fit. Label portfolio or simulated project work when applicable.]
+Customize each cover letter based on the actual job description.
 
-[Paragraph 4: Concise closing that ties the opportunity to what Kanasia hopes to contribute and learn.]
+The introduction's first sentence must remain consistent, but the remainder of the introduction, body, and conclusion should reflect the specific opportunity.
 
-Sincerely,
+Use only verified information from my resume, approved professional examples, and established education or project history.
 
-Kanasia Moore
+Never fabricate experience, proficiency, impact, or company knowledge.
+
+Do not claim I can immediately perform responsibilities beyond my demonstrated qualifications. Present transferable experience as evidence of potential contribution, not proof of expertise I have not yet developed.
+
+## Length and Structure
+
+Target 250–350 words across four paragraphs:
+
+1. Introduction and value proposition.
+2. First relevant accomplishment and its potential value.
+3. Second accomplishment and its potential value.
+4. Closing and contribution statement.
+
+Adjust the structure when necessary to avoid repetition or improve readability.
+
+## Final Review
+
+Before generating the final letter, evaluate whether it clearly answers:
+
+- Why is my background relevant to this particular position?
+- What are the employer's three most important needs, and have I addressed the most relevant ones?
+- What evidence demonstrates my potential value?
+- How could my experience help this employer?
+- Does the letter sound like a genuine professional rather than a generic AI-generated application?
+
+Revise until the letter is specific, credible, natural, and centered on the employer's needs.
+
+**Final output:** Provide only the completed, application-ready cover letter. Do not display the internal job analysis, explanations, or drafting notes.

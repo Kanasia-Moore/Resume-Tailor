@@ -429,7 +429,7 @@ Important resume tailoring rule: keep Kanasia's resume compact and visually clos
 
 ## Target Angle
 
-Use the job description, resume, profile, experience library, and project evidence to find a specific, grounded reason this opportunity makes sense for Kanasia. The cover letter should show how she thinks and why this role or company interests her, not turn the resume into paragraphs or reuse a default identity statement.
+Use the job description, resume, profile, experience library, and project evidence to privately rank the employer's three main needs and select 1-2 verified examples of Kanasia's potential contribution. Follow templates/cover-letter-template.md: begin exactly with "I am writing to express my interest in the [Position Title] position at [Company Name]." using the actual title and company, then emphasize employer value in 250-350 words across four paragraphs. Keep analysis and planning out of the completed letter; do not summarize the resume or lead with philosophical storytelling.
 
 Use only 1-2 strong examples. Show what Kanasia noticed, what she did, how she thought about the problem or responsibility, and why that matters for this employer. Clearly distinguish professional experience from portfolio or simulated project work. Avoid generic openings such as "I am excited to apply," "I would bring strong...," or qualification lists.
 
