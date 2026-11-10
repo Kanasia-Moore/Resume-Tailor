@@ -28,7 +28,18 @@ Data Analytics undergraduate at Western Governors University with professional e
 
 ## Skills
 
+### Gallagher application confirmation — November 10, 2026
+
+- Available full-time June 7–August 6, 2027.
+- Confirms unrestricted U.S. work authorization.
+- Has used Microsoft PowerPoint; specific proficiency level and use cases have not been supplied.
+- Has not used Microsoft Access. SQL/BigQuery experience remains verified separately.
+- Office preferences are undecided pending the application location options.
+
 ### Tools and Software
+
+- Microsoft Outlook and Microsoft Teams: use confirmed November 10, 2026; proficiency level and specific role of use not specified.
+- No help-desk ticket or equipment follow-up experience (confirmed November 10, 2026). Employee access-request experience remains unconfirmed. User describes herself as a fast learner and technically comfortable.
 
 - Excel
 - Google Sheets
@@ -42,6 +53,7 @@ Data Analytics undergraduate at Western Governors University with professional e
 - Python
 - n8n
 - Microsoft 365
+- PowerPoint
 - Google Workspace
 - Slack
 - Zoom
@@ -69,6 +81,8 @@ Data Analytics undergraduate at Western Governors University with professional e
 - Process documentation
 
 ### Communication and Leadership Skills
+
+- Organization, scheduling coordination, outreach, and reporting at City Year, confirmed November 10, 2026. Emphasize these alongside communication for administrative and coordination applications. Specific tools and report types remain unconfirmed.
 
 - Problem solving
 - Collaboration
@@ -112,6 +126,10 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 
 ### Claims Processor
 
+Section 6 clarification: provided direct hands-on procedural training to new and existing coworkers, demonstrated complex claims and specialized codes, explained system actions and decisions, and troubleshot processing issues. Accepted coworker-referred claims and completed processing when appropriate. Informal peer trainer and experienced resource, with management encouragement; no formal training-program management, supervisory title, or independently authorized reassignment claimed.
+
+Expanded PGBA scope confirmed November 10, 2026: claim entry and processing; research and investigation of unfamiliar codes, inconsistencies, and deferrals; pricing-related processing and calculations; Other Health Insurance (OHI) and coordination of benefits; cross-referencing patient/insurance records; self-review under SOPs before quality assessments; decisions to resolve, refer, or escalate within assigned authority. Supported newer employees informally with workflow explanations and troubleshooting, with management encouragement. No formal trainer/management role, pricing-methodology design, policy ownership, or invented software/metrics. Source: `profile/pgba-experience-reference.md`.
+
 - Organization: PGBA, Blue Cross Blue Shield
 - Location: Remote
 - Dates: September 2025 - January 2026
@@ -121,6 +139,8 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 - Contributed to operational efficiency by maintaining structured workflows, consistent documentation, and process reliability.
 
 ### Transportation Security Officer
+
+Expanded TSA scope confirmed November 10, 2026: checkpoint lane/staffing rotation coordination, including taking responsibility for rotations when designated personnel were unavailable; hands-on employee training under established SOPs; trainee observation, feedback, progress records and reports; coordination with the training department; practical-instruction and assessment scheduling around operational needs; supervisory readiness review and required approvals. This confirms training-specific scheduling despite the earlier broad onboarding clarification. It does not imply HR onboarding administration, formal management, independent certification, or SOP authorship. Full source: `profile/tsa-experience-reference.md`.
 
 - Organization: Department of Homeland Security
 - Location: New York, NY
@@ -132,6 +152,10 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 - Documented incidents and irregularities through detailed reporting to support investigations and operational follow-up.
 
 ### AmeriCorps Member
+
+Verified event example: initiated a teachers-versus-students sporting event, then redesigned it as a virtual school community movie night for teachers, students, and parents when COVID restrictions prevented the original plan. Coordinated planning, scheduling, and logistics; delegated flyer creation, event-information distribution, and movie selection; collaborated on communication and preparation. Attendance and outcomes are unverified; do not claim success, positive feedback, or engagement gains. Latest clarification: November 10, 2026.
+
+Expanded scope confirmed November 10, 2026: coordinated instructional rotations with corps members; planned daily instruction with an assigned teacher; independently developed and organized events; coordinated logistics, timelines and responsibilities; delegated event tasks to participating team members; communicated updates and adapted activities to classroom needs. This supports event planning, task delegation, instructional planning, organization and scheduling without implying formal managerial authority. See `profile/experience-library.md` for full context and remaining detail prompts.
 
 - Organization: City Year
 - Location: New York, NY
@@ -145,6 +169,8 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 - Monitored 6th grade absentee list to identify at-risk students, supporting early intervention and improved engagement.
 
 ### Enumerator
+
+Expanded scope confirmed November 10, 2026: independent residential field visits; Census interviews and authorized proxy interviews; confidential PII and household-response entry on a government-issued mobile device; explanations of Census participation and community relevance; handling reluctant or difficult interactions; case observations and field-safety flags for subsequent visits. This was data collection and respondent engagement, not formal analysis, survey design, management, or supervision. Source: `profile/census-experience-reference.md`. Counts, response rates, exact software and geographic scope are unverified.
 
 - Organization: U.S. Census Bureau
 - Location: New York, NY
@@ -192,6 +218,16 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 - Result: Reinforced compliance, accuracy, readiness, and consistency.
 
 ## Preferences and Dealbreakers
+
+- Background expansions are for future tailoring only. Do not regenerate or revise existing application resumes or cover letters unless explicitly requested (confirmed November 10, 2026).
+
+### CareerSwift clarification — November 10, 2026
+
+- Onboarding experience is specifically training new colleagues, not scheduling employee onboarding. Interested in learning onboarding scheduling. Previously confirmed City Year activity/event scheduling remains valid.
+- Has handled confidential records under specific procedures. Record types, employer and procedures were not specified; do not infer HIPAA expertise or HR employee-record ownership.
+- Has not personally handled HR paperwork. HRIS and employee offboarding experience remain unconfirmed.
+
+- Every job application package should always include a tailored cover letter as well as a tailored resume (confirmed November 10, 2026).
 
 - Criminal justice: expressed interest on November 3, 2026 while pursuing the Recidiviz Data Analyst role. Treat this as a career interest; no direct corrections-analysis experience has been claimed.
 

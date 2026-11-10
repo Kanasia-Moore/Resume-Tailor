@@ -63,6 +63,7 @@ verified_skills:
   - n8n
   - Pandas
   - Power BI
+  - PowerPoint
   analytics:
   - Data Cleaning
   - Data Validation
@@ -73,6 +74,8 @@ verified_skills:
   - KPI Reporting
   - Process Improvement
   software_platforms:
+  - Microsoft Outlook
+  - Microsoft Teams
   - Microsoft 365
   - Google Workspace
   - Gmail API
@@ -194,6 +197,14 @@ experience:
     and follow-up.
   - Guided new colleagues through standardized claims procedures during onboarding, reinforcing accuracy and process
     consistency.
+  - Researched claim deferrals, unfamiliar processing codes, and information discrepancies in internal systems, resolving issues within assigned authority or referring them for additional review.
+  - Handled pricing-related claims processing and performed required calculations under established guidelines for pricing and deferral scenarios.
+  - Researched Other Health Insurance (OHI) and coordination-of-benefits issues, cross-referencing patient and insurance information and verifying calculations before processing.
+  - Reviewed completed claims for accuracy and SOP adherence, conducting self-checks before recurring quality assessments.
+  - Provided hands-on procedural training to new and existing coworkers, demonstrating complex claims and specialized codes and explaining system actions and processing decisions step by step.
+  - Sought clarification and additional instruction from managers on unfamiliar requirements, expanding procedural knowledge into pricing-related processing and OHI coordination.
+  - Served as an informal claims processing resource, troubleshooting unfamiliar scenarios with coworkers and sharing procedural knowledge with management encouragement.
+  - Accepted claims referred by coworkers who could not resolve them independently and completed appropriate processing within assigned responsibilities.
 - role: Transportation Security Officer
   organization: Department of Homeland Security
   location: New York, NY
@@ -207,6 +218,11 @@ experience:
   - Mentored and evaluated new officers, preparing performance reports to assess readiness against operational standards.
   - Recommended and coordinated staff moves to an available screening lane during equipment disruptions, helping
     maintain throughput and limit passenger delays.
+  - Coordinated checkpoint staffing rotations with supervisors and leads, taking responsibility for lane rotations when designated personnel were unavailable.
+  - Demonstrated approved procedures under established SOPs, provided hands-on trainee instruction and feedback, and identified areas requiring additional practice.
+  - Maintained individual trainee progress records and communicated performance reports and documentation to training personnel.
+  - Coordinated practical instruction and assessment schedules around operational requirements and personnel availability.
+  - Communicated trainee readiness to supervisors and coordinated required documentation and supervisory approvals before training or certification completion.
 - role: AmeriCorps Member
   organization: City Year
   location: New York, NY
@@ -218,6 +234,17 @@ experience:
   - Led math instruction for a 6th grade classroom, adapting lessons to student performance and engagement.
   - Developed weekly Kahoot-based assessments to measure retention and identify gaps in student understanding.
   - Coordinated daily program activities and team communication to keep student support aligned with program goals.
+  - Reached out to others and coordinated activities around their schedules, supporting program organization and communication.
+  - Prepared reports and supported scheduling as part of City Year program coordination.
+  - Coordinated schedules for daily activities, team responsibilities, and collaborative events, adapting plans around participants' availability and changing priorities.
+  - Collaborated with colleagues on event logistics and timelines, communicating plans, changes, and expectations to participants and stakeholders.
+  - Helped identify responsibilities and coordinate tasks among team members and volunteers, prioritizing activities and following up on upcoming deadlines.
+  - Coordinated instructional rotations and daily activities with fellow corps members, adjusting responsibilities to classroom needs.
+  - Collaborated with an assigned teacher to plan instructional activities and prioritize what could be accomplished during the school day.
+  - Independently developed and organized events and collaborative activities, coordinating timelines, scheduling, logistics, and team responsibilities.
+  - Delegated event preparation and execution tasks to participating team members and communicated plans, updates, and expectations.
+  - Initiated a teachers-versus-students sporting event and redesigned it as a virtual school community movie night for teachers, students, and parents in response to COVID restrictions.
+  - Coordinated revised event planning, scheduling, and logistics; delegated flyer creation, event-information distribution, and movie selection while collaborating on communications and preparation.
 - role: Enumerator
   organization: U.S. Census Bureau
   location: New York, NY
@@ -228,6 +255,10 @@ experience:
   - Identified and resolved missing or inconsistent responses to improve the completeness and accuracy of collected
     data.
   - Maintained structured documentation to support reliable reporting and data aggregation.
+  - Independently visited assigned residential addresses and recorded household responses and confidential PII using a government-issued mobile device under established Census procedures.
+  - Explained Census participation and its relevance to public funding and community planning, addressing residents' concerns and adapting communication during difficult interactions.
+  - Conducted authorized proxy interviews with eligible alternative respondents when household information was unavailable or incomplete, documenting responses according to Census procedures.
+  - Documented field observations and flagged potentially unsafe or hostile situations in the collection system to inform subsequent visits by other enumerators.
 education:
 - institution: Western Governors University
   credential: Bachelor of Science in Data Analytics
@@ -276,6 +307,24 @@ source_reference:
     Analytics. Reference PDF regenerated with required skills-first order; individual applications retain job-target
     headlines.'
 skill_evidence:
+- skill: Organization
+  category: Strengths
+  terms: [Organization]
+  group: organization
+  level: performing
+  sources: [/professional_experience/2/bullets/4]
+- skill: Scheduling Coordination
+  category: Data Management
+  terms: [Scheduling Coordination]
+  group: scheduling coordination
+  level: performing
+  sources: [/professional_experience/2/bullets/4]
+- skill: Reporting
+  category: Data Management
+  terms: [Reporting]
+  group: reporting
+  level: performing
+  sources: [/professional_experience/2/bullets/5]
 - skill: Attention To Detail
   category: Strengths
   terms:
@@ -662,8 +711,9 @@ skill_evidence:
   - confidential records
   - confidential data
   group: confidentiality
-  level: unverified
-  sources: []
+  level: performing
+  sources:
+  - /tailoring_profile/confidentiality_scope
 - skill: SQL Window Functions
   category: Tools/Languages
   terms:
@@ -699,6 +749,7 @@ skill_evidence:
   level: unverified
   sources: []
 tailoring_profile:
+  confidentiality_scope: "User confirmed November 10, 2026: handled confidential records under specific procedures. Employer, record type and specific procedures not stated; do not infer HR-record administration or regulatory expertise."
   summary_opening: Data Analytics undergraduate at Western Governors University with professional experience in
     claims review, public service, and team training.
   tsa_sop_scope: Read, understood, and followed established TSA SOPs; did not author, design, manage, or develop

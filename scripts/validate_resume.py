@@ -139,8 +139,10 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
 
     projects = [p for p in tailored.get("featured_projects", []) if p.get("included") is not False]
     identities = [p.get("canonical_id") or p.get("project_url") or p.get("title", "").strip().casefold() for p in projects]
-    if len(set(identities)) < 3 or len(set(identities)) != len(projects):
-        errors.append("Resume must include at least three distinct verified projects, without duplicates.")
+    project_override = tailored.get("tailoring", {}).get("user_project_count_override", {})
+    minimum_projects = 2 if project_override.get("count") == 2 and project_override.get("reason") else 3
+    if len(set(identities)) < minimum_projects or len(set(identities)) != len(projects):
+        errors.append(f"Resume must include at least {minimum_projects} distinct verified projects, without duplicates.")
     if any(p.get("selection_eligible") is False for p in projects):
         errors.append("Resume includes a superseded project entry that is not eligible for selection.")
     if tailored.get("section_order", REQUIRED_SECTION_ORDER) != REQUIRED_SECTION_ORDER:

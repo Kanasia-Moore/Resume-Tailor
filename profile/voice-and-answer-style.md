@@ -123,10 +123,10 @@ Non-analytics version:
 
 ### City Year Event Pivot
 
-- Situation: A planned students-vs-teachers event was canceled shortly before launch during COVID.
-- Action: Shifted the event into a virtual Zoom movie night and helped create promotional materials.
-- Result: Turnout was not huge, but attendees enjoyed it; learned adaptability and calm problem-solving.
-- Themes: adaptability, project coordination, community, communication, resilience.
+- Situation: Kanasia initiated a teachers-versus-students sporting event intended to encourage school-community engagement. COVID restrictions prevented the in-person event.
+- Action: Redesigned it as a virtual school community movie night for teachers, students, and parents; coordinated planning, scheduling, and logistics; delegated flyer creation, event-information distribution, and movie selection; collaborated on communications and preparation.
+- Result: Attendance and outcomes are unverified. The November 10, 2026 clarification supersedes earlier turnout/enjoyment claims. Describe the adaptation and coordination without claiming success or measurable engagement gains.
+- Themes: initiative, event planning, scheduling, task delegation, cross-group communication, contingency planning, adaptability, creative problem-solving, and collaboration.
 
 ### PGBA Deferred Claims Pattern
 

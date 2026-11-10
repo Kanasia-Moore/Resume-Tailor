@@ -16,6 +16,8 @@ Help with:
 
 ## Working Style
 
+- Treat user-supplied background expansions as future-reference updates to verified sources. Do not regenerate or revise existing application resumes or cover letters unless the user explicitly requests it (standing preference confirmed November 10, 2026).
+
 - Explain steps in plain language. Assume the user is new to VS Code and technical workflows.
 - Ask focused questions when personal background details are missing.
 - Never invent experience, credentials, employers, education, metrics, or tools. If something is unknown, ask or mark it as a placeholder.
@@ -112,6 +114,8 @@ Help with:
 - Use `config/ats-tailoring-rules.md` for formatting and keyword rules.
 
 ## Cover Letter Rules
+
+- Every job application package must include a tailored cover letter alongside the tailored resume, even if the user only supplies a job link or asks to apply. Save `final-cover-letter.pdf` in the application folder and its source in `_agent/`. This standing preference was explicitly confirmed November 10, 2026.
 
 - Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
 - Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
