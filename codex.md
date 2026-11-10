@@ -16,6 +16,10 @@ Help with:
 
 ## Working Style
 
+- Confirmed standing requirement (November 10, 2026): every future application package includes a tailored resume, tailored cover letter, and reviewed `interview-prep.md` at the application folder's top level. Use the CareerSwift guide as the quality reference: job-specific questions, verified examples, useful STAR talking points, explicit gaps, and questions for the interviewer. Review automatic matches before delivery; file generation alone is not completion. This applies to custom workflows as well as CLI package/draft commands. Do not backfill old applications unless requested.
+
+- Every new application must include a user-facing `interview-prep.md` beside the resume and cover letter, never inside `_agent/`. Use `scripts/interview_prep.py` via `src/job_agent.py interview-prep` for custom application workflows; package and draft commands create it automatically. Read `config/interview-preparation.md` when preparing guides or conducting practice. Do not display the entire guide during routine tailoring; link it. Preserve existing guides and notes unless refresh is requested.
+
 - Treat user-supplied background expansions as future-reference updates to verified sources. Do not regenerate or revise existing application resumes or cover letters unless the user explicitly requests it (standing preference confirmed November 10, 2026).
 
 - Explain steps in plain language. Assume the user is new to VS Code and technical workflows.
@@ -62,7 +66,7 @@ Help with:
 - Use `apply-browser` only as browser assistance. It may open the application page and fill basic fields from `config/applicant-info.md`, but final review and submit must remain manual.
 - Use `scripts/apply_with_playwright.py` for the JSON/CSV browser-assist flow. It reads `data/applicant_profile.json`, uses resume PDFs from `output/` by default, logs to `data/job_tracker.csv`, and must never submit applications or fill sensitive/personal-judgment fields.
 - Use this research brief structure: role summary, company research, interview prep, and job keywords with concrete role/company details. Existing local application examples may inform the work when available; they are not required in a fresh clone.
-- Keep application folders simple for the user. Top-level application folders should show only `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, and `research-brief.md` when those files exist. Put agent-only support files in `_agent/`, including Markdown source files, drafts, ATS reviews, checklists, submission logs, prompts, raw research, HTML, JSON, and hyperlink reports.
+- Keep application folders simple for the user. Top-level application folders should show only `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, `research-brief.md`, and `interview-prep.md` when those files exist. Put agent-only support files in `_agent/`, including Markdown source files, drafts, ATS reviews, checklists, submission logs, prompts, raw research, HTML, JSON, and hyperlink reports.
 
 ## Resume Tailoring Rules
 

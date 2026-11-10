@@ -1,0 +1,42 @@
+# Verified preparation notes, not scripted answers. Keep aligned with full source references.
+stories:
+  - name: City Year virtual school community movie night
+    terms: event scheduling logistics adaptability communication COVID delegation
+    source: profile/experience-library.md
+    situation: COVID restrictions prevented the teachers-versus-students sporting event Kanasia had initiated.
+    task: Adapt the school-community activity and coordinate planning with collaborators.
+    action: Redesigned it as a virtual movie night for teachers, students and parents; coordinated schedules and logistics and delegated flyer creation, information distribution and movie selection.
+    result: Outcome and attendance not yet documented. Do not claim success or positive feedback.
+    gaps: Event timeline, exact tools and attendance/outcome need confirmation.
+  - name: PGBA recurring claims deferral
+    terms: claims recurring issue escalation accuracy problem research improvement
+    source: profile/experience-library.md
+    situation: A recurring deferral code appeared on otherwise valid healthcare claims.
+    task: Identify the processing concern and raise it within the limits of assigned authority.
+    action: Noticed the pattern and escalated it to management for investigation.
+    result: The manager investigated and found a system issue; the subsequent correction reduced deferred claims by about 20%. This was a shared outcome, not an independent system fix.
+    gaps: Confirm the timeframe and measurement details before expanding on the approximate reduction.
+  - name: TSA trainee instruction and readiness
+    terms: training onboarding instruction schedules assessment readiness documentation procedures
+    source: profile/tsa-experience-reference.md
+    situation: Trainees learned approved screening procedures while checkpoint operations continued.
+    task: Provide instruction, observe development and coordinate documentation and assessments within supervisory approval requirements.
+    action: Demonstrated procedures, gave feedback, recorded progress, coordinated practical instruction and assessment schedules, and communicated readiness to supervisors and training personnel.
+    result: No specific trainee outcome or completion metric documented. Final authorization required supervisory approval.
+    gaps: Choose one trainee episode; add observed progress only if remembered and verified. Avoid security-sensitive procedural details.
+  - name: Global Superstore profitability project
+    terms: SQL BigQuery Tableau dashboard data analysis validation profitability recommendations
+    source: projects/global-superstore-discount-strategy-profitability-analysis.md
+    situation: A portfolio dataset allowed investigation of sales that did not translate into sustainable profit.
+    task: Prepare and compare sales, profit, discount and return information to identify performance concerns.
+    action: Validated and joined Orders, Returns and People tables using SQL/BigQuery and built a Tableau dashboard to compare performance measures.
+    result: Found greater profit losses at discounts of 30% or higher, especially Tables; recommended reviewing discount policies. No implemented business improvement claimed.
+    gaps: Prepare exact join choices, validation checks and dashboard design decisions from the project.
+  - name: Census resident engagement and confidential data collection
+    terms: residents communication confidential information records independent field safety concerns
+    source: profile/census-experience-reference.md
+    situation: Assigned residential visits involved unavailable or reluctant respondents and incomplete household information.
+    task: Collect and document information under Census confidentiality and field-safety procedures.
+    action: Explained participation, adapted communication, used authorized proxy interviews where appropriate, entered information on the government-issued device, and flagged safety concerns.
+    result: No response-rate or household-volume outcome documented. Do not claim formal data analysis or supervisory authority.
+    gaps: Select one anonymized interaction and describe its observed outcome without disclosing respondent data.

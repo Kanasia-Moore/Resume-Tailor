@@ -47,6 +47,7 @@ OUTPUT_HYPERLINK_REPORT = OUTPUT_DIR / "hyperlink_report.json"
 SCRIPT_DIR = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPT_DIR))
 from tailor_resume import tailor as tailor_for_job, skill_catalog, analyze_job, matches_term
+from interview_prep import write_guide
 
 STOPWORDS = {
     "about", "above", "after", "again", "against", "also", "and", "any", "are",
@@ -596,7 +597,7 @@ Use this package to create polished application materials.
 
 ## Output Files To Create
 
-- Top level: `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, `research-brief.md`.
+- Top level: `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, `research-brief.md`, `interview-prep.md`.
 - Agent folder: Markdown source files, drafts, ATS reviews, checklists, submission logs, prompts, raw research, HTML, JSON, and hyperlink reports.
 """
 
@@ -605,6 +606,7 @@ Use this package to create polished application materials.
     write_file(agent_dir / "ats-review.md", "\n".join(ats_lines))
     write_file(package_dir / "research-brief.md", brief)
     write_file(agent_dir / "codex-task-prompt.md", task_prompt)
+    write_guide(job_text, company, role, package_dir)
 
     if include_research:
         research_text = research_company_text(company, role)
@@ -934,13 +936,38 @@ Tailoring rule: keep this close to Kanasia's original resume. Make targeted word
 """
     draft_dir = APPLICATIONS_DIR / base
     agent_dir = draft_dir / "_agent"
+    agent_dir.mkdir(parents=True, exist_ok=True)
     contextual = tailor_for_job(json.loads(read_file(MASTER_RESUME_JSON)), job_text)
     write_file(agent_dir / "matching-review.json", json.dumps(contextual["tailoring"].get("matching_review", {}), indent=2, ensure_ascii=False))
     resume += "\n\n## Contextual starting point\n\n" + contextual["professional_summary"] + "\n\nUse matching-review.json for selected skills, evidence, and gaps; do not copy the entire master skills list.\n"
     write_file(agent_dir / "resume-draft.md", resume)
     write_file(agent_dir / "cover-letter-draft.md", cover)
     write_file(draft_dir / "research-brief.md", brief)
+    write_guide(job_text, company, role, draft_dir)
     console.print(f"[green]Drafts created in:[/green] {draft_dir}")
+
+
+@app.command("interview-prep")
+def interview_prep_command(
+    job_file: Path,
+    application_dir: Path = typer.Option(..., help="Application folder containing the resume and cover letter."),
+    company: str = typer.Option(..., help="Employer name."),
+    role: str = typer.Option(..., help="Position title."),
+    refresh: bool = typer.Option(False, help="Regenerate guide, backing up existing notes first."),
+) -> None:
+    """Prepare interview questions without modifying resumes or cover letters."""
+    path = write_guide(read_file(job_file), company, role, application_dir, refresh=refresh)
+    console.print(f"Interview guide: {path}")
+
+
+@app.command("interview-practice")
+def interview_practice(application_dir: Path) -> None:
+    """Retrieve the saved guide for agent-led conversational practice."""
+    path = application_dir / "interview-prep.md"
+    if not path.exists():
+        raise typer.BadParameter("No saved guide. Run interview-prep for this application first.")
+    console.print(read_file(path), markup=False)
+    console.print("Practice with the assistant: ask one question, wait, assess relevance/clarity/specificity/completeness, then follow up. No scripted answers unless requested.")
 
 
 @app.command("research-company")

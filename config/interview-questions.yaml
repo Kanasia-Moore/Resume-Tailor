@@ -1,0 +1,32 @@
+# Reusable practice prompts, not evidence of any employer's interview process.
+categories:
+  General introductory questions:
+    - ["Tell me about yourself and how your background relates to this role.", "background experience"]
+    - ["What interests you about this position and employer?", "motivation"]
+  Behavioral and competency-based questions:
+    - ["Tell me about a time you took initiative to improve how work was done.", "initiative improvement"]
+    - ["Describe a responsibility you handled independently.", "independent responsibility"]
+  Situational and problem-solving questions:
+    - ["How would you approach an unfamiliar issue and decide when to escalate it?", "unfamiliar issue escalation"]
+    - ["What would you do if required information were incomplete?", "missing information"]
+  Communication and collaboration:
+    - ["Tell me about a time you explained a complicated process to someone.", "communication instruction procedures"]
+    - ["How have you kept several people informed when plans changed?", "communication schedules changes"]
+  Time management and prioritization:
+    - ["How do you prioritize competing tasks and deadlines?", "prioritizing tasks deadlines"]
+    - ["Describe how you coordinated schedules around other people's availability.", "schedules availability"]
+  Conflict resolution and adaptability:
+    - ["Tell me about a time an unexpected constraint forced you to change a plan.", "event COVID adapted"]
+    - ["How have you handled a reluctant or frustrated person?", "residents passengers concerns"]
+  Training, onboarding, and leadership:
+    - ["How have you helped a new colleague learn an unfamiliar procedure?", "training colleagues procedures"]
+    - ["How did you assess readiness while respecting the limits of your authority?", "trainee readiness supervisors"]
+  Operational processes, quality assurance, and compliance:
+    - ["How do you check your work for accuracy and follow established procedures?", "accuracy SOP claims"]
+    - ["Tell me about a recurring issue you identified and escalated.", "deferral code escalated"]
+  Analytical thinking and technical skills:
+    - ["Walk me through a project where you turned data into a recommendation.", "analysis project recommendations"]
+    - ["How would you validate data before presenting findings?", "data validation reporting"]
+  Career transitions and transferable experience:
+    - ["How does your previous experience prepare you for work you have not done before?", "transferable experience learning"]
+    - ["Which skills are you still developing and how would you learn the tools needed here?", "learning tools"]
