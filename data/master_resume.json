@@ -24,7 +24,7 @@
     "education"
   ],
   "email": "moorek526@gmail.com",
-  "location": "New York, NY",
+  "location": "Myrtle Beach, SC",
   "render_contact": {
     "email": false,
     "location": false
@@ -56,7 +56,8 @@
       "bullets": [
         "Analyzed public employee feedback from Glassdoor and YouTube to investigate a reported 150%+ annual attrition rate and identify recurring burnout, communication, and workload concerns.",
         "Used root-cause analysis to recommend staggered 5-10 minute recovery periods while maintaining workflow coverage.",
-        "Designed a pilot intervention and 5-slide stakeholder presentation outlining implementation and evaluation of potential workforce and operational impact."
+        "Designed a pilot intervention and 5-slide stakeholder presentation outlining implementation and evaluation of potential workforce and operational impact.",
+        "Used Claude to identify common themes and generate a summary report from supplied data for the Amazon operations strategy case study."
       ],
       "tools": [
         "Python",
@@ -64,7 +65,8 @@
         "Google Sheets",
         "Research",
         "Presentation Storytelling",
-        "GitHub"
+        "GitHub",
+        "Claude"
       ],
       "themes": [
         "workforce analytics",
@@ -308,7 +310,8 @@
       "Google Sheets",
       "n8n",
       "Pandas",
-      "Power BI"
+      "Power BI",
+      "Claude"
     ],
     "Data Management": [
       "Data Cleaning",

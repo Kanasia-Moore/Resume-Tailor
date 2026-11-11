@@ -1,122 +1,48 @@
-# Cover Letter Generation — Employer-Focused Template
+# Cover Letter Writing Guide
 
-## Primary Objective
+Introduce the person behind the qualifications: who Kanasia is, what motivates her, what she can contribute, and why this opportunity interests her. Complement the resume rather than repeat it in paragraph form.
 
-Generate professional, personable, and compelling cover letters that emphasize the value I can bring to a specific employer based on my verified experience, accomplishments, education, and transferable skills.
+## Prepare from evidence
 
-The cover letter should answer:
+Read the job description, professional profile, voice preferences, experience references, and relevant project evidence. Identify the employer's main needs and select one or two examples connecting those needs to documented interests and professional direction. Keep this analysis out of the letter.
 
-**"How can my past experience help this organization meet its needs?"**
+Allocate space by the strength and relevance of the evidence, not by whether it comes from employment or a project. Give projects greater emphasis when they best demonstrate the required skills, workplace experience greater emphasis when it is stronger, and combine them when their connection strengthens the narrative. Do not require equal attention or one example from each category.
 
-Do not simply summarize my resume or focus primarily on why I want the job.
+Before drafting, consider which examples most directly support the qualifications, whether a specific project would be stronger than a workplace example, whether combining them adds value, which details establish credibility, and what can remain in the resume without weakening the letter.
 
-## Step 1: Analyze the Job Description Before Writing
+Use only verified responsibilities, education, projects, and accomplishments. Never invent personal stories, motivations, employer admiration, metrics, or outcomes. Distinguish recommendations and simulations from implemented results, and shared contributions from independent achievements. When motivation is undocumented, connect the role to established professional interests without inventing a personal reason.
 
-Before drafting any cover letter, privately analyze the job description and identify the **three most important needs of the employer**.
+## Write a flexible narrative
 
-Determine these needs by evaluating:
+Use four distinct, cohesive paragraphs for every cover letter:
 
-1. **Core responsibilities:** What will the person hired for this position be expected to accomplish?
-2. **Operational challenges:** What problems, processes, or organizational priorities does the position appear designed to address?
-3. **Critical qualifications:** Which skills, capabilities, and experiences are most important for performing the role successfully?
+1. **Why I am reaching out:** Begin with "I am writing to express my interest in the [Position Title] position at [Company Name]." Substitute the actual position and company. Follow with a personable connection to documented curiosity, professional motivation, or career direction. The traditional expression of interest is standard; the following sentences should be engaging and specific. When asked to add this sentence to an approved introduction, retain that introduction in full rather than shortening or rewriting it.
+2. **Who I am:** Introduce the person behind the resume through documented mindset, values, and approach to unfamiliar challenges. Draw on curiosity, initiative, persistence, willingness to learn, and helping others where supported. Keep this paragraph about personality, professional motivations, and approach to work. Reserve all job and project examples for paragraph three. User-endorsed themes include asking questions, seeing the bigger picture, collaboration and exchanging ideas, independent initiative, and understanding why something matters as well as how to do it. Use reflective prose rather than generic soft-skill lists, repeated qualifications, or unsupported personality claims. Do not repeat the opening's motivation.
+3. **What shaped me:** Weave the strongest professional and project evidence into one cohesive narrative connected to paragraph two. Adapt emphasis to relevance rather than giving employment and projects equal space. Preserve useful methods, findings, and personal contributions without step-by-step reporting or separate STAR responses.
+4. **Why this opportunity makes sense:** Bring the story back to the employer, the work, and the contribution Kanasia hopes to make. Retain a natural, confident, personable tone. End with appreciation and interest in further discussion; avoid a closing that could apply to any role.
 
-Rank the three needs by importance based on the job description, not assumptions about the company.
+When it strengthens the story, frame the transition toward operations and data analytics as a natural progression: prior experience with operational processes, workforce coordination, training, research, quality assurance, and problem-solving provides a foundation that education and analytical projects build upon. Select only the relevant, documented connections. Do not treat the transition as something requiring justification or force it into every letter.
 
-Next, compare these needs against my verified professional background, education, and projects.
+Use metrics selectively: include a verified number when it demonstrates a meaningful contribution, adds credibility, or strengthens the connection to the position. Otherwise, emphasize the significance of the experience, the documented motivation behind the approach, or the capability it demonstrates. For a particularly relevant project, preserve enough detail about the question investigated, methods, tools, and specific findings or outcomes to demonstrate capability. Leave excess detail in the resume, but do not make evidence vague or remove meaningful detail solely for brevity. Do not invent lessons or motivations to replace statistics.
 
-Select the strongest examples that demonstrate how I could contribute to meeting those needs.
+Connect paragraphs into one cohesive narrative: who Kanasia is and what motivates her, how experience has shaped her interests, what she can contribute, and why this role is a meaningful next step. Avoid disconnected paragraphs of qualifications or forcing these connections where the evidence does not support them.
 
-Prioritize experiences that provide concrete evidence of relevant capabilities and measurable impact.
+When supported, connect practical operational experience with analytical projects through a shared approach to problems, such as observing workflow disruptions, investigating patterns, questioning assumptions, and developing recommendations. Treat this as a possible narrative connection, not a fixed TSA-to-projects template. Preserve personality alongside technical evidence.
 
-If a need cannot be supported by my existing experience, do not invent a connection. Instead, emphasize credible transferable skills or relevant ongoing learning where appropriate.
+Use four body paragraphs excluding salutation and signature, with no fixed word-count target. Prefer one page, but allow more when meaningful content genuinely warrants it. Do not add filler to lengthen a letter or remove necessary context to meet a count. Let the flow be a genuine introduction: why I am reaching out, who I am, what shaped me, and why this opportunity matters. Adapt detail to the role and avoid repetition or inventories of tools and metrics.
 
-**Important:** This analysis is an internal preparation step. Do not include the ranked needs, analysis notes, or planning process in the final cover letter. Use the findings to guide the content naturally.
+## Voice
 
-## Step 2: Introduction — Consistent and Personable
+Personable but professional; confident without exaggeration; thoughtful, articulate, curious, and motivated; warm without becoming informal or overly emotional. Follow established voice preferences. Avoid corporate cliches, buzzwords, exaggerated enthusiasm, generic claims of passion or hard work, and overly polished or robotic phrasing.
 
-Begin every cover letter with:
+The user specifically approved the introduction and conclusion of the November 10, 2026 WebstaurantStore letter (`Applications/webstaurantstore-logistics-data-analyst-intern/_agent/cover-letter-draft.md`). Use their personable curiosity and connected, contribution-focused closing as tone references, not wording to repeat. The middle should continue that professional story with meaningful transitions connecting experience, interests, development, and the opportunity. Avoid separate STAR interview responses or expanded resume bullets; retain specific evidence that adds credibility and avoid repeating resume details without adding context or significance.
 
-"I am writing to express my interest in the [Position Title] position at [Company Name]."
+## Review
 
-Keep this opening sentence consistent, changing only the position and company name.
+Confirm the letter shows both capabilities and personality, gives a meaningful reason for this opportunity, and uses one or two memorable examples. Verify factual claims against the profile and evidence. Do not imply expertise beyond documented experience.
 
-Follow with 2–3 sentences briefly establishing my relevant background and the practical value I could bring to the role.
+Check that the opening is authentic, the middle flows naturally, the strongest evidence receives appropriate emphasis, details support rather than overwhelm the story, motivations are grounded, and the conclusion connects confidently to the whole letter. If the middle resembles technical reports or behavioral interview answers, revise its narrative flow without removing important evidence.
 
-The introduction should sound natural, personable, and confident without using philosophical statements, exaggerated enthusiasm, or dramatic storytelling.
+Check the four-paragraph sequence explicitly: interest before personal connection; professional identity before accomplishments; connected and appropriately weighted evidence; a relevant, confident conclusion. Each paragraph must contribute something distinct. Preserve the latest WebstaurantStore letter's personable tone, but do not reuse its wording mechanically. For structural revisions, rebuild the narrative rather than substituting synonyms or adding transition sentences.
 
-## Step 3: Body — Demonstrate Value Through Experience
-
-Use the three priority employer needs identified in Step 1 to determine which accomplishments and experiences deserve emphasis.
-
-Select 1–2 verified professional accomplishments that best demonstrate my potential contribution.
-
-For each example:
-
-1. Briefly establish the operational situation or challenge.
-2. Explain the actions I personally took.
-3. Describe the outcome, using verified metrics where available.
-4. Connect the experience to a specific need or responsibility of the prospective employer.
-
-Prioritize demonstrated impact over simply listing skills.
-
-Use examples organically. Do not make every paragraph sound like the same formula.
-
-Do not imply I independently achieved outcomes that involved supervisors, coworkers, or other departments.
-
-Avoid repeatedly selecting the same examples for every application when other verified experiences would better match the position.
-
-## Step 4: Closing — Reinforce My Contribution
-
-Conclude by briefly reinforcing how my professional background and developing analytical skills could support the employer's objectives.
-
-Express genuine interest in the opportunity and appreciation for the employer's consideration.
-
-Avoid repeating the introduction, exaggerating my qualifications, or making generic claims about being a perfect candidate.
-
-## Tone and Style
-
-- Professional but approachable.
-- Confident without sounding arrogant.
-- Personable and memorable without dramatic language.
-- Direct, articulate, and natural.
-- Specific rather than generic.
-- Employer-focused without excessive flattery.
-
-Avoid corporate buzzwords, overly polished AI-style phrasing, unnecessary adjectives, and repetitive sentence structures.
-
-## Personalization Rules
-
-Customize each cover letter based on the actual job description.
-
-The introduction's first sentence must remain consistent, but the remainder of the introduction, body, and conclusion should reflect the specific opportunity.
-
-Use only verified information from my resume, approved professional examples, and established education or project history.
-
-Never fabricate experience, proficiency, impact, or company knowledge.
-
-Do not claim I can immediately perform responsibilities beyond my demonstrated qualifications. Present transferable experience as evidence of potential contribution, not proof of expertise I have not yet developed.
-
-## Length and Structure
-
-Target 250–350 words across four paragraphs:
-
-1. Introduction and value proposition.
-2. First relevant accomplishment and its potential value.
-3. Second accomplishment and its potential value.
-4. Closing and contribution statement.
-
-Adjust the structure when necessary to avoid repetition or improve readability.
-
-## Final Review
-
-Before generating the final letter, evaluate whether it clearly answers:
-
-- Why is my background relevant to this particular position?
-- What are the employer's three most important needs, and have I addressed the most relevant ones?
-- What evidence demonstrates my potential value?
-- How could my experience help this employer?
-- Does the letter sound like a genuine professional rather than a generic AI-generated application?
-
-Revise until the letter is specific, credible, natural, and centered on the employer's needs.
-
-**Final output:** Provide only the completed, application-ready cover letter. Do not display the internal job analysis, explanations, or drafting notes.
+Produce the application-ready letter without planning notes. Apply this style by default to future cover letters. Preserve existing resume-tailoring and interview-preparation workflows.

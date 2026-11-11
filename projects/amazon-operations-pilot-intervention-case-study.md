@@ -72,6 +72,8 @@ What happened, or what would improve if implemented?
 
 ## Tools and Skills
 
+User clarification, November 10, 2026: used Claude to identify common themes and generate a summary/report from supplied data for this case study. This supports AI-assisted research and thematic synthesis. Specific prompts, verification steps and time savings remain undocumented; do not invent them or imply Claude independently established factual findings.
+
 - SQL: Optional / not the main focus
 - Python: Yes
 - Excel/Sheets: Yes

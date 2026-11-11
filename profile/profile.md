@@ -4,6 +4,11 @@ Primary resume reference: `data/original_resume.pdf`, supplied as `Kanasia-resum
 
 ## Target Roles
 
+### Current residence and search geography — November 10, 2026
+
+- User clarified current residence is Myrtle Beach, South Carolina; New York remains a frequent job-search location rather than current residence. Specific relocation destinations remain to be confirmed. Keep historical job locations unchanged and preserve approved contact visibility on resumes.
+- Used Claude for research, especially the Amazon operations strategy project: supplied data and asked Claude to identify common themes and generate a summary/report. Also uses AI for research/report support. Validation steps, prompting details and efficiency metrics have not been documented; do not imply unsupervised deployment or independently verified AI output.
+
 - Primary role titles: Data Analyst, Operations Analyst, Workforce Analytics Analyst, People Analytics Analyst, Business Analyst, Process Improvement Analyst.
 - Related role titles: Junior Data Analyst, Reporting Analyst, Healthcare Data Analyst, HR/People Operations Analyst, Operations Coordinator with analytics responsibilities, Workflow Automation Specialist.
 - Industries to explore: operations, logistics, healthcare operations, people analytics, workforce planning, public sector, education, business operations.
@@ -273,3 +278,8 @@ Answer these when ready so the agent can tailor stronger materials:
 - Willing to pursue Top Secret clearance as required for the role. No active clearance or clearance eligibility has been inferred or confirmed.
 
 - Favorite project: Amazon Operations Strategy and People Analytics case study. Kanasia explicitly identified it as her genuine favorite and a project she is particularly proud of on November 9, 2026.
+
+## Projects in progress - November 10, 2026
+
+- User confirms currently working on a distribution analysis project and a transportation dashboard. Both may be mentioned as work in progress in relevant applications.
+- Distribution project planned tools remain SQL, Python, and Power BI, as previously documented; implementation has not been confirmed. Transportation dashboard tools, dataset, scope, findings, and completion date have not been provided. Do not infer completed deliverables, metrics, results, or that these are the same project.
