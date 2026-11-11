@@ -424,14 +424,15 @@ The existing YAML/JSON -> HTML/CSS -> PDF pipeline now filters skills by job res
 Run `python scripts/test_resume_pipeline.py` for regression checks, then `python scripts/test_resume_pipeline.py --render-samples` to generate three representative job-category samples and a comparison under ignored `output/contextual-validation/`. These are test cases, not job applications. Preserve the confirmed skills-before-projects order and minimum three-project requirement.
 # Interview preparation
 
+Each anticipated question now includes a first-person **Suggested Interview Answer**, between STAR notes and details to prepare. Reviewed examples use the professional profile and role references; missing facts remain clearly bracketed. Existing sections, personal notes, and edited answers are preserved. Run `python scripts/interview_answers.py --all` to add missing answers to existing guides (with backups). This upgrade does not modify resumes or cover letters. Automatic drafts still receive question-by-question review before delivery.
+
 New `package` and `draft` workflows also create `interview-prep.md` in the application folder beside the resume and cover letter. Guides contain common and job-specific predicted questions, source-linked experience, STAR prompts, priorities, interviewer questions and missing details. They are preparation aids, not verified employer interview questions. Existing guides are preserved.
 
 For an application prepared through a custom workflow:
 
 ```powershell
 .\.venv\Scripts\python.exe src/job_agent.py interview-prep jobs/example.md --application-dir Applications/example --company "Example" --role "Coordinator"
-.\.venv\Scripts\python.exe src/job_agent.py interview-practice Applications/example
 ```
 
-Ask the assistant to practice that application for a one-question-at-a-time mock interview with feedback. The CLI retrieves the guide; the assistant conducts the conversation. Use `--refresh` only to regenerate intentionally; prior notes are backed up. See `config/interview-preparation.md` and `config/interview-questions.yaml` for the workflow and reusable question library.
+Interview preparation generates documents only: no interactive mock interview, coaching, quizzes, answer scoring or progress tracking. Open the Markdown file to review, personalize and rehearse independently. See `config/interview-preparation.md` and `config/interview-questions.yaml` for the workflow and reusable question library.
 

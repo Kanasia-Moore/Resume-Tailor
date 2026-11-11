@@ -953,21 +953,11 @@ def interview_prep_command(
     application_dir: Path = typer.Option(..., help="Application folder containing the resume and cover letter."),
     company: str = typer.Option(..., help="Employer name."),
     role: str = typer.Option(..., help="Position title."),
-    refresh: bool = typer.Option(False, help="Regenerate guide, backing up existing notes first."),
+    refresh: bool = typer.Option(False, help="Generate a separate review proposal; preserve the active guide and personal edits."),
 ) -> None:
     """Prepare interview questions without modifying resumes or cover letters."""
     path = write_guide(read_file(job_file), company, role, application_dir, refresh=refresh)
     console.print(f"Interview guide: {path}")
-
-
-@app.command("interview-practice")
-def interview_practice(application_dir: Path) -> None:
-    """Retrieve the saved guide for agent-led conversational practice."""
-    path = application_dir / "interview-prep.md"
-    if not path.exists():
-        raise typer.BadParameter("No saved guide. Run interview-prep for this application first.")
-    console.print(read_file(path), markup=False)
-    console.print("Practice with the assistant: ask one question, wait, assess relevance/clarity/specificity/completeness, then follow up. No scripted answers unless requested.")
 
 
 @app.command("research-company")

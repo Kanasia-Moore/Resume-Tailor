@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 import yaml
 from tailor_resume import analyze_job, skill_catalog
+from interview_answers import add_answers, upgrade_file
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set('the and with for from that this your you have how what work role experience support about would could into'.split())
@@ -174,14 +175,15 @@ def build_guide(job_text, company, role, *, root=ROOT):
                   '**Details to prepare:** Confirm the specific episode, tools, collaborators, personal actions and outcome; add metrics only if verified.', '']
         gaps.append(f'- Q{i}: '+(story['gaps'] if story else 'Provide a relevant example; none matched confidently.' if not matches else 'Confirm episode and outcome before turning responsibilities into a STAR story.'))
     lines += ['## Questions to ask the interviewer', '', '- What would successful performance look like in the first 90 days?', '- Which responsibilities need the most immediate attention?', '- Which tools and procedures would I learn, and what training is available?', '- How does this role coordinate with other teams and escalate issues?', '- How do you evaluate quality and progress in this role?', '', '## Readiness and documentation gaps', '']+gaps
-    lines += ['', '## Practice mode', '', 'Ask to practice this application. Use this guide and `profile/voice-and-answer-style.md`. Ask one question at a time and wait for the answer. Assess relevance, clarity, specificity and completeness; point out unsupported claims and missing STAR details. Give concise feedback and one focused follow-up or invite a retry. Do not supply scripted answers unless requested. Preserve natural wording and never invent outcomes.', '', '## Sources and maintenance', '', 'Personal examples come from `profile/experience-library.md`, `profile/profile.md`, project evidence and `data/master_resume.json`. Source matches are preparation candidates, not proof of every requirement. Read the full source and its authority limits before practice. Preserve user notes; this guide is not automatically overwritten.']
-    return '\n'.join(lines)+'\n'
+    lines += ['', '## Independent review', '', 'Review and personalize the suggested answers, resolve bracketed details where possible, and rehearse independently. The document is prepared for your use; no interactive interview, scoring, or progress tracking is required.', '', '## Sources and maintenance', '', 'Personal examples come from `profile/experience-library.md`, `profile/profile.md`, project evidence and `data/master_resume.json`. Source matches are preparation candidates, not proof of every requirement. Read the full source and its authority limits. Preserve personal notes and edits when updating this guide.']
+    return add_answers('\n'.join(lines)+'\n', company, role, root=root)
 
 
 def write_guide(job_text, company, role, application_dir, *, root=ROOT, refresh=False):
     application_dir = Path(application_dir)
     path = application_dir/'interview-prep.md'
     if path.exists() and not refresh:
+        upgrade_file(path, root=root, company=company, role=role)
         return path
     content = build_guide(job_text, company, role, root=root)
     application_dir.mkdir(parents=True, exist_ok=True)
@@ -192,5 +194,9 @@ def write_guide(job_text, company, role, application_dir, *, root=ROOT, refresh=
         while (backup/f'interview-prep-before-refresh-{n}.md').exists():
             n += 1
         (backup/f'interview-prep-before-refresh-{n}.md').write_bytes(path.read_bytes())
+        # Preserve active personal edits; make regenerated content available for comparison.
+        (backup/f'interview-prep-refresh-proposal-{n}.md').write_text(content, encoding='utf-8')
+        upgrade_file(path, root=root, company=company, role=role)
+        return path
     path.write_text(content, encoding='utf-8')
     return path

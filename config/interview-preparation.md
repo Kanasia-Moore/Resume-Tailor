@@ -1,4 +1,14 @@
-# Interview preparation and practice
+# Interview preparation documents
+
+## Suggested answers — required by default
+
+Every anticipated question includes **Suggested Interview Answer** after STAR notes and before details to prepare. Write first-person, conversational examples grounded in the profile and experience references, usually around 100–180 words (approximately 45–90 seconds, depending on speaking pace). Combine roles when useful and connect the example to the assessed competency. Use natural STAR flow for behavioral questions and an appropriate narrative for introductions/motivation. Mark unknown outcomes or personal reasons with brackets. If evidence is insufficient, label a draft requiring personal details; never invent an achievement or imply a hypothetical action already happened.
+
+`scripts/interview_answers.py` provides reviewed, source-linked example drafts from `profile/interview-answer-examples.yaml`, selected by question topic. Unmatched questions get explicitly incomplete drafts. This offline first pass is not an unrestricted language model: the assistant must review each answer against the actual question, full sources and voice guide, adapt it to the employer, and replace an unsuitable match before delivery. Add new verified examples as the library grows.
+
+The normal generator includes answers. Existing guides receive missing answer blocks additively, preserving all existing content and answers; a byte-for-byte backup is created before any update. Run `python scripts/interview_answers.py --all` to upgrade existing guides without changing resumes or cover letters. User-edited answers are never overwritten. `--refresh` preserves the active guide and writes regenerated content as a separate review proposal under `_agent/`; it does not replace personal edits. The user-facing guide remains at the application folder's top level.
+
+Written answer examples are required by default. Generate the complete document without requiring the user to answer first. Treat bracketed text as details for independent personalization, not words to read aloud.
 
 Standing requirement confirmed November 10, 2026: include a reviewed interview guide in every future application package, alongside the tailored resume and cover letter. The reviewed CareerSwift guide demonstrates the expected quality. Check relevance, natural question wording, evidence accuracy and useful STAR detail before delivery; do not treat an unreviewed automatic output as finished. Existing applications need not be backfilled unless requested.
 
@@ -8,8 +18,8 @@ Before finalizing, review generated matches against the full profile, experience
 
 For each question, check competency, relevance, experience, talking points, STAR where useful, priority and missing details. Retain authority limits, shared outcomes, simulation labels and proposals. In particular, City Year movie-night outcomes are unverified; TSA final certification required supervisor approval; PGBA training was informal; Census work was collection rather than formal analysis. The generator deliberately leaves episode-specific tasks/results open unless supported; the assistant should fill only facts demonstrably belonging to that same episode.
 
-## Practice when requested
+## Document-only workflow
 
-Retrieve the existing application guide and read `profile/voice-and-answer-style.md`; do not restart company research by default. Ask one question and wait. Let the user formulate their own answer. Evaluate relevance, clarity, specificity and completeness in concise feedback, citing what worked and the most useful improvement. Identify unsupported claims and missing Situation/Task/Action/Result details without inventing them. Ask one follow-up or invite a retry before proceeding. Avoid polished scripts unless explicitly requested. Keep the user's natural voice. Ask before saving personal practice notes; never silently replace a guide.
+Read the job, profile, experience references and voice preferences; produce the Markdown document alongside the tailored resume and cover letter. The user reviews, personalizes and rehearses independently. Do not create or initiate an interactive mock interview, quiz, coaching interface, practice mode, answer-scoring system or practice-progress tracker. Preserve existing preparation sections and personal edits. A missing fact should become a clearly marked placeholder, not a mandatory question that blocks document generation.
 
-The `interview-practice` CLI retrieves preparation for an assistant-led conversation; it is not an automatic speech evaluator. `interview-prep --refresh` backs up an existing guide under `_agent/` before replacing it. Normal generation preserves existing guides. Background updates do not automatically alter old application materials.
+The `interview-prep` CLI generates documents only. Background updates do not automatically alter old resumes or cover letters. Updating a guide adds missing answers while preserving existing notes and edited answers.

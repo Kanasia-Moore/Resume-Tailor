@@ -56,6 +56,8 @@ class InterviewPrepTests(unittest.TestCase):
             self.assertEqual(p.read_text(),'My practice notes')
             write_guide('Different job','Example','Role',folder,refresh=True)
             self.assertEqual((folder/'_agent/interview-prep-before-refresh-1.md').read_text(),'My practice notes')
+            self.assertEqual(p.read_text(),'My practice notes')
+            self.assertTrue((folder/'_agent/interview-prep-refresh-proposal-1.md').exists())
             self.assertEqual(resume.read_bytes(),b'unchanged')
 
     def test_package_and_draft_integration(self):
