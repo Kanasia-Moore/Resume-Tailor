@@ -96,6 +96,8 @@ projects:
     data for the Amazon operations strategy case study.
   tools:
   - Python
+  - Pandas
+  - NLTK
   - Excel
   - Google Sheets
   - Research

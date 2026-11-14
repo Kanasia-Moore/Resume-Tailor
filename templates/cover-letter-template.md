@@ -4,6 +4,8 @@ Introduce the person behind the qualifications: who Kanasia is, what motivates h
 
 ## Prepare from evidence
 
+Do not include candidate work availability, start dates, weekly hours, relocation willingness, or ability to work at a particular location in cover letters unless the user specifically requests an exception. Keep those logistics in application answers and interview preparation for later discussion. This does not prevent discussing the employer's work or the role itself.
+
 Read the job description, professional profile, voice preferences, experience references, and relevant project evidence. Identify the employer's main needs and select one or two examples connecting those needs to documented interests and professional direction. Keep this analysis out of the letter.
 
 Use the resume's employer-needs analysis to distinguish explicitly stated objectives from reasonable interpretations of the responsibilities. If the posting does not identify a specific business problem, do not invent one. Connect supported experience, projects, and strengths to how Kanasia could contribute to the stated work. Inferences belong in preparation notes with clear labels; the letter should acknowledge the role's demands naturally without asserting inside knowledge, diagnosing company failures, prescribing a solution, or guaranteeing results. Preserve the approved personal voice, curiosity, learning mindset, collaboration, and integrated narrative flow. Make purposeful changes where the contribution could be clearer, and retain effective language elsewhere.

@@ -15,6 +15,10 @@ Amazon Operations Strategy & People Analytics Project
 
 ## Project Type
 
+### Tool confirmation — November 14, 2026
+
+The user explicitly confirmed using Python in this Amazon operations strategy project, in addition to the previously confirmed Claude-assisted research. Python may be listed as a project tool. The user additionally confirmed using Pandas and NLTK as Python libraries in this project. Specific tasks, techniques, and outputs have not yet been described; do not infer sentiment analysis, tokenization, statistical modeling, automation, or particular data-processing steps. This confirmation does not establish advanced proficiency. The master resume already lists Python for this project.
+
 - Case study / pilot intervention slide / operations strategy project
 - Best for: operations analytics, workforce analytics, people analytics, support operations, process improvement, and stakeholder-facing analyst roles
 

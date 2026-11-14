@@ -13,15 +13,19 @@ Voice matters most in cover letters, application answers, and interview prep. Fo
 
 ## Resume Summary Voice
 
+Keep the opening light: use one or two well-chosen strengths, never a three-trait introduction. For example, "Detail-oriented problem-solver" is enough; show communication or other qualities through the experience rather than adding another descriptor.
+
 When relevant to the role, explicitly connect the in-progress B.S. in Data Analytics with actively developing independent analytical projects, showing practical application beyond coursework. Preserve the strengths-focused opening and professional experience connection. Adapt the named projects, tools, and business questions to verified evidence and the job description rather than repeating a fixed tool list. Keep project status accurate and distinguish independent work from guided projects or externships; avoid repeating the same information within the summary.
 
 Use natural, direct, confident language throughout resume summaries and bullets. Preserve the strengths-led, evidence-based approach, but prioritize clarity, readability, and authenticity over elaborate or corporate phrasing. Prefer a simple sentence that explains what Kanasia does and how it helps; avoid abstract constructions such as "Brings careful data validation and practical operational judgment to evaluating performance." A clearer alternative is "Checks data for accuracy and uses analysis to identify problems and recommend improvements," when supported by the evidence. Tailor the substance to employer needs without making the resume sound like a corporate report about a candidate. Retain concise resume-style phrasing and leave existing wording unchanged when it already reads naturally and effectively. This applies to future tailoring, not an automatic rewrite of existing documents.
 
 Consult `profile/profile.md` when selecting qualities and describing capability levels. Treat it as background evidence for judgment, not copy-ready resume language. Distinguish demonstrated project work from developing Python/Excel skills and introductory knowledge; ask before introducing unsupported claims.
 
-Lead tailored summaries with two or three relevant, demonstrated professional qualities woven into actual experience rather than a list of adjectives. Select strengths from the employer's needs each time; attention to detail and problem-solving, for example, suit accuracy and investigation, while communication, collaboration, and adaptability may suit cross-team coordination. Keep professional background, relevant analytical capabilities, and contribution visible. Be concise, confident, and natural without implying an analyst title or proficiency beyond the evidence. Apply this within the existing layout.
+Lead tailored summaries with one or two relevant, demonstrated professional qualities woven into actual experience rather than a list of adjectives. Select strengths from the employer's needs each time; attention to detail and problem-solving, for example, suit accuracy and investigation, while communication, collaboration, and adaptability may suit cross-team coordination. Keep professional background, relevant analytical capabilities, and contribution visible. Be concise, confident, and natural without implying an analyst title or proficiency beyond the evidence. Apply this within the existing layout.
 
 ## Cover Letter Standard
+
+- Omit availability and work-location logistics from cover letters: start dates, hours, in-person availability, and relocation arrangements belong in application answers or interviews unless explicitly requested in the letter. Keep the focus on motivation, evidence, and contribution.
 
 - Preferred sign-off: "Thank you for your consideration," followed by Kanasia Moore. Replace "Sincerely" and move any duplicate body thank-you into this sign-off; preserve a natural final sentence inviting further discussion.
 

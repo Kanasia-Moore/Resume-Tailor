@@ -108,6 +108,8 @@ Project evidence can also be expanded in `profile/projects/`. Use those files to
 
 ### Amazon Operations Strategy and People Analytics Case Study
 
+- Tool confirmation (November 14, 2026): used Python in this project, in addition to Claude-assisted research. Used the Python libraries Pandas and NLTK, as directly confirmed by the user. Specific analysis steps remain unspecified; do not infer particular NLP techniques, models, or advanced proficiency.
+
 - Type: Internship
 - Date: April 2026
 - Focus: Operations strategy, people analytics, fulfillment workflows, workforce structure, root-cause analysis.
@@ -329,6 +331,11 @@ Operations analytics, process improvement, performance reporting, workforce anal
 
 ### Tailoring use
 
-Select strengths based on the employer's explicit needs and carefully labeled inferences. Use two or three relevant qualities in the summary, grounded in actual experience and analytical capabilities. Prioritize accomplishments that demonstrate those qualities. Accuracy-oriented work may favor attention to detail and analytical problem-solving; coordination may favor adaptability, communication, and initiative. Do not reuse a fixed descriptor list.
+Select strengths based on the employer's explicit needs and carefully labeled inferences. Use one or two relevant qualities in the summary, grounded in actual experience and analytical capabilities. Prioritize accomplishments that demonstrate those qualities. Accuracy-oriented work may favor attention to detail and analytical problem-solving; coordination may favor adaptability, communication, and initiative. Do not reuse a fixed descriptor list.
 
 Distinguish demonstrated work, developing skills, and introductory knowledge. Preserve employment, project, simulation, and proposed-outcome boundaries. Ask for evidence or clarification before using an unsupported claim; do not turn this background context into exaggerated achievements. This reference applies going forward and does not authorize changes to previously created resumes.
+
+## MSCI application confirmations ? November 14, 2026
+
+- Can work in person in New York for 15?20 hours weekly over six months; available to start as soon as possible. This does not change current residence or imply relocation arrangements are complete.
+- Has used Excel pivot tables, lookup formulas, and charts; has not used Power Query. Staffing-model experience supports spreadsheet modeling in Google Sheets, not Excel Data Model/Power Pivot expertise. Specific lookup functions and proficiency depth remain unprovided.

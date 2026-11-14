@@ -74,7 +74,7 @@ Help with:
 
 ## Resume Tailoring Rules
 
-- Tailored summaries should lead with two or three demonstrated strengths most relevant to the employer's needs, connected naturally to experience, technical capabilities, and potential contribution. Follow the evidence-based summary guidance in `config/ats-tailoring-rules.md`; avoid adjective lists and a fixed set of strengths across roles. Preserve the existing layout and other sections when only a summary adjustment is requested.
+- Tailored summaries should lead with one or two demonstrated strengths most relevant to the employer's needs, connected naturally to experience, technical capabilities, and potential contribution. Follow the evidence-based summary guidance in `config/ats-tailoring-rules.md`; avoid adjective lists and a fixed set of strengths across roles. Preserve the existing layout and other sections when only a summary adjustment is requested.
 
 - Contextual selection: use `skill_evidence` and `tailoring_profile` in the synchronized master data. `scripts/tailor_resume.py` separates required/preferred duties, resolves semantic aliases, cites evidence, filters irrelevant skills, and deduplicates equivalent competencies. Inspect `tailoring.matching_review` or the CLI's local `output/matching_review.json` before editing.
 - Let actual responsibilities drive emphasis; a government title does not automatically justify compliance skills, and an analyst title does not automatically justify workforce analytics. Keep all four skill categories in the schema, but do not fill an empty category with irrelevant items.
