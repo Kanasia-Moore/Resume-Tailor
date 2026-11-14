@@ -58,3 +58,9 @@ Current preference:
 - Keep important content out of headers/footers.
 - Preserve exactly one existing dynamically generated role-applied-to headline, with the professional summary directly beneath it. Do not add a subtitle or position label, or alter the existing header or contact fields.
 - Render skill phrases in title case for readability.
+# Section heading size
+
+Use 11 pt for both the position headline and section headings. Keep the position headline in title case and section headings in ALL CAPS (TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION). This is the user-approved default for future resumes; preserve the remaining layout and typography.
+
+
+Approved visual and wording reference: `templates/approved-reference/resume.pdf` and its editable `resume.json`. This is a role-specific example, not the master factual source or a fixed summary to reuse. Continue selecting evidence and strengths for each employer.

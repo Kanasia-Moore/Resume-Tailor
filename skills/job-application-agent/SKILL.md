@@ -27,7 +27,7 @@ Use this skill to help a user move from job discovery to polished application ma
 2. Read `data/master_resume.json` as the structured source of truth when tailoring resumes. Keep `data/master_resume.yaml` synchronized with the current reference; the parser regenerates JSON from these verified facts.
 3. Read `config/ats-tailoring-rules.md` for resume formatting and keyword strategy.
 4. Read `profile/voice-and-answer-style.md` when drafting narrative materials or application answers.
-5. Read `profile/experience-library.md` and relevant `projects/` files when role details or project evidence could strengthen the application.
+5. Read `profile/experience-library.md` and relevant `profile/projects/` files when role details or project evidence could strengthen the application.
 6. If the user wants job discovery, use `config/job-searches.md` and `src/job_agent.py search-plan` to generate leads.
 7. Read the target job posting from `jobs/` or from the user's pasted text/URL.
 8. Extract:
@@ -52,7 +52,7 @@ Use this skill to help a user move from job discovery to polished application ma
 
 ## Project Evidence Guidance
 
-- Use `projects/project-evidence-template.md` as the structure for new project files.
+- Use `profile/projects/project-evidence-template.md` as the structure for new project files.
 - Convert project evidence into resume bullets, cover-letter examples, application answers, and interview stories.
 - For unfinished projects, label them as in progress and avoid claiming final results.
 - For portfolio-supported projects, include GitHub, LinkedIn, Tableau, or slide links when relevant.
@@ -107,8 +107,8 @@ Use this skill to help a user move from job discovery to polished application ma
 
 - Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
 - Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
-- Begin with "I am writing to express my interest in the [Position Title] position at [Company Name]." Substitute the actual title and employer, then transition into a personable, verified connection to the opportunity. Avoid repeating that motivation later.
-- Use four distinct, cohesive paragraphs: (1) explicit interest and personal connection, (2) who Kanasia is professionally through documented mindset, values, and approach to challenges, (3) a connected narrative of the strongest work/project evidence, and (4) employer-specific contribution, interest, appreciation, and further discussion. Use no fixed word-count target. Prefer one page, allowing more when meaningful content warrants it; never pad, repeat, or cut necessary context to meet a length target. Paragraph two is about personality and motivation only; reserve job and project examples for paragraph three. Treat the four-part flow as a genuine introduction, not a formula.
+- Open with a warm, clear expression of interest in the specific position, then connect documented curiosity, professional interests, and mindset to the employer's stated needs. "I am excited to apply" is welcome; no exact opening sentence is required. Adapt wording by role and avoid repeated enthusiasm or motivation.
+- Follow the approved integrated narrative in `templates/approved-reference/cover-letter.md`: a warm personal opening, evidence showing how Kanasia approaches problems and could contribute, and a connected closing. Weave personality throughout; do not require a separate personality paragraph or fixed paragraph roles. Use no fixed word count; prefer one page without sacrificing meaningful content. Preserve evidence boundaries and natural voice.
 - Use 1-2 verified professional accomplishments that best match the employer's needs; use established project/education evidence where it is the strongest relevant support, with accurate labels. Explain the situation, personal action, supported outcome, and employer connection naturally. Attribute shared outcomes accurately and vary examples by job relevance.
 - Balance personality, motivation, contribution, and genuine interest in the role. Use one or two relevant stories to reveal how Kanasia works and why the experience matters; avoid a resume in paragraph form, technical inventories, or a series of metrics. Make employer connections concrete without fabricated admiration.
 - Close by reinforcing contribution and expressing interest and appreciation. Use a direct, approachable, confident voice without flattery, buzzwords, or inflated claims. Preserve all factual, privacy, and in-progress-project safeguards.

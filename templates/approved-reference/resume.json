@@ -1,0 +1,2850 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "original_resume": "data/original_resume.pdf",
+    "provided_filename": "Kanasia-resume(4).pdf",
+    "reviewed_date": "2026-11-03",
+    "parsed_text_preview": "Kanasia Moore LinkedIn | GitHub | Tableau Data Analytics Undergraduate | Operations, People & Workforce Analytics Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Ready to contribute analytical and operational skills while continuing to learn in a collaborative environment. TECHNICAL SKILLS Strengths: Attention To Detail, Communication, Problem Solving, Collaboration, Adaptability Tools/Languages: SQL, BigQuery, Python, Tableau, Excel, Google Sheets, n8n, Pandas Data Management: Data Cleaning, Data Validation, Data Visualization, Operations Analysis, Workforce Analytics, Root-Cause Analysis, KPI Reporting, Process Improvement Software/Platforms: Microsoft 365, Google Workspace, Gmail API FEATURED ",
+    "source_urls": [
+      "http://www.linkedin.com/in/kanasia-moore",
+      "https://github.com/Kanasia-Moore",
+      "https://public.tableau.com/app/profile/kanasia.moore/vizzes",
+      "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf",
+      "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
+      "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing"
+    ],
+    "positioning_override": "User-approved general headline: Data Analytics Undergraduate | Operations, People & Workforce Analytics. Reference PDF regenerated with required skills-first order; individual applications retain job-target headlines."
+  },
+  "name": "Kanasia Moore",
+  "headline": "Logistics Data Analyst Intern",
+  "section_order": [
+    "skills",
+    "featured_projects",
+    "professional_experience",
+    "education"
+  ],
+  "email": "moorek526@gmail.com",
+  "location": "Myrtle Beach, SC",
+  "render_contact": {
+    "email": false,
+    "location": false
+  },
+  "links": {
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "http://www.linkedin.com/in/kanasia-moore"
+    },
+    "portfolio": {
+      "label": "GitHub",
+      "url": "https://github.com/Kanasia-Moore"
+    },
+    "tableau": {
+      "label": "Tableau",
+      "url": "https://public.tableau.com/app/profile/kanasia.moore/vizzes"
+    }
+  },
+  "professional_summary": "Detail-oriented problem-solver with experience investigating healthcare claims discrepancies and coordinating transportation screening operations. Currently pursuing a B.S. in Data Analytics while independently developing analytical projects using SQL, BigQuery, Tableau, and spreadsheet modeling to evaluate profitability and staffing needs. Checks data for accuracy, explains findings clearly, and recommends practical ways to improve processes.",
+  "featured_projects": [
+    {
+      "title": "Global Superstore Discount Strategy & Profitability Analysis",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis"
+      },
+      "context": "GitHub Project",
+      "date": "2026",
+      "bullets": [
+        "Investigated where sales were not translating into profit, using SQL and BigQuery to validate and join Orders, Returns, and People data for analysis.",
+        "Built a Tableau dashboard comparing sales, profit, margin, returns, and discounts; identified greater losses at discounts of 30% or higher, particularly in the Tables sub-category.",
+        "Recommended reviewing discount policies and evaluating profitability measures alongside revenue to guide further business investigation."
+      ],
+      "tools": [
+        "SQL",
+        "BigQuery",
+        "Tableau",
+        "GitHub"
+      ],
+      "themes": [
+        "profitability analysis",
+        "discount strategy",
+        "KPI reporting",
+        "data validation",
+        "data visualization",
+        "business recommendations"
+      ],
+      "project_url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
+      "github_url": "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
+      "dashboard_url": null,
+      "included": true,
+      "reference_source": "data/original_resume.pdf"
+    },
+    {
+      "title": "Staffing Model Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing"
+      },
+      "context": "Spreadsheet Model",
+      "date": "2026",
+      "bullets": [
+        "Built a simulated Google Sheets staffing model using nearly 5,000 orders across 65 operating hours, translating order demand and average handle time into workload and staffing requirements.",
+        "Compared required staffing with a five-person baseline, identifying capacity gaps in 52 of 65 modeled hours (80%).",
+        "Developed a demand-responsive staffing scenario illustrating how scheduling could align workforce coverage with fluctuating demand."
+      ],
+      "tools": [
+        "Google Sheets"
+      ],
+      "themes": [
+        "staffing model",
+        "workforce planning",
+        "demand planning",
+        "capacity planning",
+        "spreadsheet modeling",
+        "workforce staffing",
+        "hourly workload",
+        "capacity gaps",
+        "demand-responsive staffing",
+        "optimized scheduling"
+      ],
+      "project_url": "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing",
+      "github_url": null,
+      "dashboard_url": null,
+      "included": true,
+      "reference_source": "data/original_resume.pdf"
+    },
+    {
+      "title": "Amazon Operations Strategy & People Analytics Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf"
+      },
+      "context": "Case Study / Pilot Intervention Deck",
+      "date": "2026",
+      "bullets": [
+        "Researched public employee feedback about workforce concerns, using Claude to identify common themes and generate a summary from supplied data.",
+        "Applied root-cause analysis to recommend staggered 5-10 minute recovery periods while maintaining workflow coverage.",
+        "Designed a proposed pilot and 5-slide stakeholder presentation outlining implementation and evaluation of potential workforce and operational impact."
+      ],
+      "tools": [
+        "Research",
+        "Claude",
+        "Presentation Storytelling",
+        "GitHub"
+      ],
+      "themes": [
+        "workforce analytics",
+        "capacity planning",
+        "operations analysis",
+        "attrition risk",
+        "support systems",
+        "stakeholder communication",
+        "intervention design",
+        "portfolio documentation"
+      ],
+      "project_url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf",
+      "github_url": "https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf",
+      "dashboard_url": null,
+      "included": true,
+      "slides_url": "https://docs.google.com/presentation/d/1dkZtcV6nR7223AF3rZirBFYOQ9dwgW7QV9eP4lKgDUE/edit",
+      "reference_source": "data/original_resume.pdf",
+      "canonical_id": "amazon-operations-people-analytics"
+    },
+    {
+      "title": "Workflow Automation Project",
+      "link": {
+        "label": "[LINK]",
+        "url": "https://www.linkedin.com/posts/kanasia-moore_automation-workflowautomation-n8n-activity-7438310466323410944-N3md?utm_source=share&utm_medium=member_android&rcm=ACoAAC4asDsBBJOEDDTH8IQMUGNZjpEVynJUJpQ"
+      },
+      "context": "Extern guided project",
+      "date": "2026",
+      "bullets": [
+        "Streamlined a repetitive communication process by eliminating manual steps and standardizing output across submissions.",
+        "Designed and implemented an automated workflow that converts form submissions into pre-generated Gmail follow-up drafts.",
+        "Integrated form data processing with Gmail API actions using trigger-based automation, improving response consistency and turnaround speed."
+      ],
+      "tools": [
+        "n8n",
+        "Gmail API"
+      ],
+      "themes": [
+        "workflow automation",
+        "process improvement",
+        "trigger-based automation",
+        "communication workflows"
+      ],
+      "project_url": "https://www.linkedin.com/posts/kanasia-moore_automation-workflowautomation-n8n-activity-7438310466323410944-N3md?utm_source=share&utm_medium=member_android&rcm=ACoAAC4asDsBBJOEDDTH8IQMUGNZjpEVynJUJpQ",
+      "github_url": null,
+      "dashboard_url": null,
+      "included": false
+    },
+    {
+      "title": "Amazon Operations Strategy and People Analytics Case Study",
+      "link": null,
+      "context": "Internship",
+      "date": "04/2026",
+      "bullets": [
+        "Investigated a reported 150%+ annual attrition rate by cleaning and analyzing public employee voice data from current and former Amazon fulfillment center employees on Glassdoor and YouTube, identifying recurring pain points around burnout, management and communication, and operational pressure.",
+        "Conducted root-cause analysis linking recurring employee pain points to limited recovery time within fulfillment center operations, recommending staggered 5-10 minute recovery periods to reduce operational pressure while maintaining workflow coverage.",
+        "Designed a pilot intervention and 5-slide stakeholder presentation to test the proposed recovery-period strategy, outlining implementation, measurement, and evaluation of its potential workforce and operational impact."
+      ],
+      "tools": [],
+      "themes": [
+        "operations strategy",
+        "people analytics",
+        "fulfillment workflows",
+        "workforce structure",
+        "root-cause analysis"
+      ],
+      "project_url": null,
+      "github_url": null,
+      "dashboard_url": null,
+      "included": false,
+      "canonical_id": "amazon-operations-people-analytics",
+      "selection_eligible": false
+    }
+  ],
+  "professional_experience": [
+    {
+      "role": "Claims Processor",
+      "organization": "PGBA, Blue Cross Blue Shield",
+      "location": "Remote",
+      "start": "09/2025",
+      "end": "01/2026",
+      "date": "09/2025 - 01/2026",
+      "bullets": [
+        "Identified and escalated a recurring deferral-code pattern on otherwise valid claims; the subsequent management investigation and system correction reduced deferred claims by about 20%.",
+        "Reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow.",
+        "Investigated processing codes and information discrepancies, verified pricing-related and Other Health Insurance calculations, and resolved issues within assigned authority or escalated for review.",
+        "Provided hands-on procedural guidance to new and existing coworkers, explaining complex claims, system actions, and processing decisions."
+      ]
+    },
+    {
+      "role": "Transportation Security Officer",
+      "organization": "Department of Homeland Security",
+      "location": "New York, NY",
+      "start": "02/2022",
+      "end": "02/2025",
+      "date": "02/2022 - 02/2025",
+      "bullets": [
+        "Recommended and coordinated staff moves to an available screening lane during equipment disruptions, helping maintain passenger flow and limit delays.",
+        "Coordinated checkpoint staffing rotations with supervisors and leads, taking responsibility for lane rotations when designated personnel were unavailable.",
+        "Documented screening anomalies and incidents, making time-sensitive decisions and communicating operational concerns to leadership.",
+        "Trained new officers, maintained progress records, and communicated readiness to supervisors for required review and approvals."
+      ]
+    },
+    {
+      "role": "AmeriCorps Member",
+      "organization": "City Year",
+      "location": "New York, NY",
+      "start": "08/2020",
+      "end": "06/2021",
+      "date": "08/2020 - 06/2021",
+      "bullets": [
+        "Tracked and analyzed academic, behavioral, and attendance data for 35+ students to identify patterns and guide targeted support.",
+        "Coordinated instructional rotations with corps members and planned daily activities with an assigned teacher, adjusting priorities to classroom needs.",
+        "Independently developed events, organized logistics and timelines, and delegated tasks while communicating updates to collaborators.",
+        "Led sixth-grade math instruction and developed weekly Kahoot assessments to identify gaps in student understanding."
+      ]
+    },
+    {
+      "role": "Enumerator",
+      "organization": "U.S. Census Bureau",
+      "location": "New York, NY",
+      "start": "06/2020",
+      "end": "08/2020",
+      "date": "06/2020 - 08/2020",
+      "bullets": [
+        "Collected and verified household information through resident and authorized proxy interviews, following established Census procedures.",
+        "Resolved missing or inconsistent information and maintained structured documentation to support accurate records.",
+        "Explained Census participation to residents and adapted communication to address concerns while handling confidential information appropriately."
+      ]
+    }
+  ],
+  "skills": {
+    "Strengths": [
+      "Problem Solving",
+      "Attention To Detail",
+      "Communication",
+      "Collaboration",
+      "Adaptability"
+    ],
+    "Tools/Languages": [
+      "SQL",
+      "BigQuery",
+      "Tableau",
+      "Python",
+      "Excel",
+      "Google Sheets",
+      "Claude"
+    ],
+    "Data Management": [
+      "Data Validation",
+      "KPI Reporting",
+      "Operations Analysis",
+      "Process Improvement"
+    ],
+    "Software/Platforms": [
+      "Microsoft 365",
+      "Google Workspace",
+      "Microsoft Teams"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Western Governors University",
+      "credential": "Bachelor of Science in Data Analytics",
+      "status": "",
+      "date": "Expected Graduation: December 2027",
+      "start_date": "09/01/2026"
+    }
+  ],
+  "certifications": [
+    {
+      "institution": "Coursera",
+      "credential": "Google Data Analytics Professional Certificate",
+      "status": "",
+      "date": "October 2025"
+    }
+  ],
+  "skill_evidence": [
+    {
+      "skill": "Attention To Detail",
+      "category": "Strengths",
+      "terms": [
+        "attention to detail",
+        "detail-oriented",
+        "detail oriented",
+        "careful review"
+      ],
+      "group": "attention to detail",
+      "level": "performing"
+    },
+    {
+      "skill": "Communication",
+      "category": "Strengths",
+      "terms": [
+        "communication",
+        "communicate",
+        "communicating",
+        "present findings",
+        "presenting findings",
+        "explain findings",
+        "written and verbal"
+      ],
+      "group": "communication",
+      "level": "performing"
+    },
+    {
+      "skill": "Collaboration",
+      "category": "Strengths",
+      "terms": [
+        "collaboration",
+        "collaborate",
+        "collaborating",
+        "teamwork",
+        "cross-functional",
+        "working with partners"
+      ],
+      "group": "collaboration",
+      "level": "performing"
+    },
+    {
+      "skill": "Problem Solving",
+      "category": "Strengths",
+      "terms": [
+        "problem solving",
+        "problem-solving",
+        "solve problems"
+      ],
+      "group": "problem solving",
+      "level": "performing"
+    },
+    {
+      "skill": "Adaptability",
+      "category": "Strengths",
+      "terms": [
+        "adaptability",
+        "adapt",
+        "flexibility",
+        "changing priorities"
+      ],
+      "group": "adaptability",
+      "level": "performing"
+    },
+    {
+      "skill": "Data Cleaning",
+      "category": "Data Management",
+      "terms": [
+        "data cleaning",
+        "data preparation",
+        "prepare data",
+        "preparing data",
+        "clean datasets",
+        "cleaning datasets",
+        "clean data",
+        "cleaning data",
+        "clean real-world datasets"
+      ],
+      "group": "data_preparation",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/0"
+      ]
+    },
+    {
+      "skill": "Data Validation",
+      "category": "Data Management",
+      "terms": [
+        "data validation",
+        "validate data",
+        "validating data",
+        "check results",
+        "checking results",
+        "verify datasets"
+      ],
+      "group": "data_quality",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/0"
+      ]
+    },
+    {
+      "skill": "Data Accuracy",
+      "category": "Data Management",
+      "terms": [
+        "data accuracy",
+        "accurate data",
+        "record accuracy",
+        "records accuracy",
+        "accurate records"
+      ],
+      "group": "data_quality",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/0",
+        "/professional_experience/3/bullets/1"
+      ]
+    },
+    {
+      "skill": "Record Verification",
+      "category": "Data Management",
+      "terms": [
+        "record verification",
+        "verify records",
+        "verifying records",
+        "information verification",
+        "verify information"
+      ],
+      "group": "data_quality",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/0",
+        "/professional_experience/3/bullets/0"
+      ]
+    },
+    {
+      "skill": "Quality Assurance",
+      "category": "Data Management",
+      "terms": [
+        "quality assurance",
+        "quality checks",
+        "data quality"
+      ],
+      "group": "data_quality",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/0",
+        "/professional_experience/0/bullets/2"
+      ]
+    },
+    {
+      "skill": "Data Collection",
+      "category": "Data Management",
+      "terms": [
+        "data collection",
+        "collect data",
+        "collecting data",
+        "interviews",
+        "survey data"
+      ],
+      "group": "data_collection",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/3/bullets/0"
+      ]
+    },
+    {
+      "skill": "Documentation",
+      "category": "Data Management",
+      "terms": [
+        "documentation",
+        "document records",
+        "documenting records",
+        "maintain records",
+        "maintaining records",
+        "recordkeeping"
+      ],
+      "group": "documentation",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/2",
+        "/professional_experience/3/bullets/2"
+      ]
+    },
+    {
+      "skill": "SOP Adherence",
+      "category": "Data Management",
+      "terms": [
+        "sop",
+        "sops",
+        "standard operating procedures",
+        "follow procedures",
+        "following procedures",
+        "established procedures"
+      ],
+      "group": "procedure_adherence",
+      "level": "applying",
+      "sources": [
+        "/tailoring_profile/tsa_sop_scope",
+        "/professional_experience/1/bullets/0"
+      ]
+    },
+    {
+      "skill": "Procedural Consistency",
+      "category": "Data Management",
+      "terms": [
+        "procedural consistency",
+        "standardized procedures",
+        "standardised procedures",
+        "process consistency"
+      ],
+      "group": "procedure_adherence",
+      "level": "applying",
+      "sources": [
+        "/professional_experience/0/bullets/3",
+        "/professional_experience/1/bullets/0"
+      ]
+    },
+    {
+      "skill": "Regulatory Compliance",
+      "category": "Data Management",
+      "terms": [
+        "regulatory compliance",
+        "security compliance",
+        "policy compliance",
+        "compliance requirements",
+        "comply with regulations"
+      ],
+      "group": "compliance",
+      "level": "applying",
+      "sources": [
+        "/professional_experience/1/bullets/0",
+        "/professional_experience/0/bullets/0"
+      ]
+    },
+    {
+      "skill": "Issue Identification And Escalation",
+      "category": "Data Management",
+      "terms": [
+        "issue identification",
+        "issue escalation",
+        "escalate issues",
+        "escalating issues",
+        "data discrepancies",
+        "discrepancies",
+        "discrepancy identification",
+        "flag errors"
+      ],
+      "group": "issue_escalation",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/1",
+        "/professional_experience/0/bullets/2"
+      ]
+    },
+    {
+      "skill": "Research",
+      "category": "Data Management",
+      "terms": [
+        "research",
+        "policy research",
+        "research findings",
+        "review reports"
+      ],
+      "group": "research",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/0/bullets/0"
+      ]
+    },
+    {
+      "skill": "Exploratory Data Analysis",
+      "category": "Data Management",
+      "terms": [
+        "exploratory data analysis",
+        "explore datasets",
+        "exploring datasets",
+        "explore data",
+        "data exploration",
+        "investigate patterns"
+      ],
+      "group": "exploration",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/1"
+      ]
+    },
+    {
+      "skill": "Dashboard Development",
+      "category": "Data Management",
+      "terms": [
+        "dashboard development",
+        "build dashboards",
+        "building dashboards",
+        "dashboards",
+        "dashboarding"
+      ],
+      "group": "visualization",
+      "level": "development",
+      "sources": [
+        "/featured_projects/1/bullets/1"
+      ]
+    },
+    {
+      "skill": "Data Visualization",
+      "category": "Data Management",
+      "terms": [
+        "data visualization",
+        "data visualisation",
+        "visualization",
+        "visualizations",
+        "visualisations",
+        "visualize findings"
+      ],
+      "group": "visualization",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/1"
+      ]
+    },
+    {
+      "skill": "Analytical Reporting",
+      "category": "Data Management",
+      "terms": [
+        "analytical reporting",
+        "reporting",
+        "reports",
+        "report findings"
+      ],
+      "group": "reporting",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/0",
+        "/professional_experience/1/bullets/2"
+      ]
+    },
+    {
+      "skill": "KPI Reporting",
+      "category": "Data Management",
+      "terms": [
+        "kpi reporting",
+        "kpis",
+        "key performance indicators",
+        "performance metrics"
+      ],
+      "group": "reporting",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/1/bullets/0"
+      ]
+    },
+    {
+      "skill": "Spreadsheet Analysis",
+      "category": "Data Management",
+      "terms": [
+        "spreadsheet analysis",
+        "spreadsheet modeling",
+        "spreadsheet modelling",
+        "spreadsheet models"
+      ],
+      "group": "spreadsheet_analysis",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/2/bullets/0"
+      ]
+    },
+    {
+      "skill": "Operations Analysis",
+      "category": "Data Management",
+      "terms": [
+        "operations analysis",
+        "operational analysis",
+        "operational performance",
+        "workflow analysis",
+        "workflow assessment",
+        "bottlenecks",
+        "throughput"
+      ],
+      "group": "operations_analysis",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/0/bullets/1",
+        "/professional_experience/1/bullets/3"
+      ]
+    },
+    {
+      "skill": "Workforce Analytics",
+      "category": "Data Management",
+      "terms": [
+        "workforce analytics",
+        "workforce planning",
+        "capacity planning",
+        "staffing analysis",
+        "staffing needs",
+        "staffing",
+        "capacity gaps"
+      ],
+      "group": "workforce",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/2/bullets/0",
+        "/featured_projects/2/bullets/1"
+      ]
+    },
+    {
+      "skill": "People Analytics",
+      "category": "Data Management",
+      "terms": [
+        "people analytics",
+        "employee feedback",
+        "employee retention",
+        "attrition",
+        "employee experience"
+      ],
+      "group": "people",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/0/bullets/0"
+      ]
+    },
+    {
+      "skill": "Root-Cause Analysis",
+      "category": "Data Management",
+      "terms": [
+        "root-cause analysis",
+        "root cause analysis",
+        "root causes",
+        "root cause"
+      ],
+      "group": "root_cause",
+      "level": "analysis",
+      "sources": [
+        "/featured_projects/0/bullets/1"
+      ]
+    },
+    {
+      "skill": "Process Improvement",
+      "category": "Data Management",
+      "terms": [
+        "process improvement",
+        "process optimization",
+        "process optimisation",
+        "improve workflows",
+        "improving workflows",
+        "workflow improvements",
+        "continuous improvement"
+      ],
+      "group": "process_improvement",
+      "level": "analysis",
+      "sources": [
+        "/professional_experience/0/bullets/1",
+        "/professional_experience/1/bullets/3"
+      ]
+    },
+    {
+      "skill": "Training And Onboarding",
+      "category": "Strengths",
+      "terms": [
+        "training",
+        "onboarding",
+        "mentoring",
+        "train colleagues"
+      ],
+      "group": "training",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/0/bullets/3",
+        "/professional_experience/1/bullets/2"
+      ]
+    },
+    {
+      "skill": "Pandas",
+      "category": "Tools/Languages",
+      "terms": [
+        "pandas",
+        "python/pandas"
+      ],
+      "group": "pandas",
+      "level": "verified"
+    },
+    {
+      "skill": "Power BI",
+      "category": "Tools/Languages",
+      "terms": [
+        "power bi",
+        "powerbi"
+      ],
+      "group": "powerbi",
+      "level": "recent_familiarity"
+    },
+    {
+      "skill": "Google Workspace",
+      "category": "Software/Platforms",
+      "terms": [
+        "google workspace"
+      ],
+      "group": "google_workspace",
+      "level": "verified"
+    },
+    {
+      "skill": "Confidentiality",
+      "category": "Data Management",
+      "terms": [
+        "confidentiality",
+        "confidential records",
+        "confidential data"
+      ],
+      "group": "confidentiality",
+      "level": "performing",
+      "sources": [
+        "/tailoring_profile/confidentiality_scope"
+      ]
+    },
+    {
+      "skill": "SQL Window Functions",
+      "category": "Tools/Languages",
+      "terms": [
+        "window functions",
+        "window function"
+      ],
+      "group": "sql_window",
+      "level": "unverified",
+      "sources": []
+    },
+    {
+      "skill": "Looker",
+      "category": "Tools/Languages",
+      "terms": [
+        "looker"
+      ],
+      "group": "looker",
+      "level": "unverified",
+      "sources": []
+    },
+    {
+      "skill": "SOP Development",
+      "category": "Data Management",
+      "terms": [
+        "sop development",
+        "develop sops",
+        "author sops",
+        "design procedures",
+        "develop standard operating procedures"
+      ],
+      "group": "sop_development",
+      "level": "unverified",
+      "sources": []
+    },
+    {
+      "skill": "Compliance Program Management",
+      "category": "Data Management",
+      "terms": [
+        "manage compliance programs",
+        "compliance program management"
+      ],
+      "group": "compliance_management",
+      "level": "unverified",
+      "sources": []
+    },
+    {
+      "skill": "Organization",
+      "category": "Strengths",
+      "terms": [
+        "Organization"
+      ],
+      "group": "organization",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/2/bullets/4"
+      ]
+    },
+    {
+      "skill": "Scheduling Coordination",
+      "category": "Data Management",
+      "terms": [
+        "Scheduling Coordination"
+      ],
+      "group": "scheduling coordination",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/2/bullets/4"
+      ]
+    },
+    {
+      "skill": "Reporting",
+      "category": "Data Management",
+      "terms": [
+        "Reporting"
+      ],
+      "group": "reporting",
+      "level": "performing",
+      "sources": [
+        "/professional_experience/2/bullets/5"
+      ]
+    }
+  ],
+  "tailoring_profile": {
+    "summary_opening": "Data Analytics undergraduate at Western Governors University with professional experience in claims review, public service, and team training.",
+    "tsa_sop_scope": "Read, understood, and followed established TSA SOPs; did not author, design, manage, or develop those procedures.",
+    "recent_tool_scope": "Power BI is recent hands-on familiarity. The distribution project is in progress and plans to use SQL, Python, and Power BI; no completed findings or implementation have been supplied.",
+    "confidentiality_scope": "User confirmed November 10, 2026: handled confidential records under specific procedures. Employer, record type and specific procedures not stated; do not infer HR-record administration or regulatory expertise."
+  },
+  "tailoring": {
+    "source": "data/master_resume.json",
+    "job_description": "data/job_description.txt",
+    "notes": [
+      "Identity/contact fields and URL fields are copied from the master resume.",
+      "Skills are filtered using requirement priority, semantic aliases, cited evidence, and deduplication.",
+      "Experience and project bullets may be reordered, but no factual text is automatically rewritten.",
+      "The full master project library is preserved; excluded projects are kept with included=false."
+    ],
+    "max_included_projects": 3,
+    "matching_review": {
+      "job_analysis": {
+        "purpose_and_duties": [
+          "Job Summary",
+          "Who we are:",
+          "The WebstaurantStore is the leading e-commerce website to meet the purchasing needs of the food service industry worldwide."
+        ],
+        "requirements": [
+          {
+            "text": "Job Summary",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Who we are:",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "The WebstaurantStore is the leading e-commerce website to meet the purchasing needs of the food service industry worldwide.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "WebstaurantStore, a Clark Associates company, is looking for proactive, detail-oriented candidates to join our growing company as a Logistics Data Analyst Intern for the Summer of 2027.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Attention To Detail",
+                "terms": [
+                  "detail-oriented"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "This role focuses on problem-solving and process improvement and is a key part of growing our business.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Problem Solving",
+                "terms": [
+                  "problem-solving"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Process Improvement",
+                "terms": [
+                  "process improvement"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "The Outbound Transportation Team, a subdivision of our Logistics Department, focuses on strengthening the outbound transportation link in the supply chain through cost optimization, efficient processes, and a focus on the customer experience.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "The Data Analytics team within Outbound Transportation serves to drive decision-making throughout the department and company by an effective use of both data and business analysis.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "The team fosters collaboration and aims to also empower our stakeholders through focused reporting and by promoting continuous education.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Collaboration",
+                "terms": [
+                  "collaboration"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Analytical Reporting",
+                "terms": [
+                  "reporting"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Reporting",
+                "terms": [
+                  "Reporting"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Our goal is to optimize processes and empower others to make data-driven decisions.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "The team focuses on innovating through creative solutions, transparent and quality data in a timely manner that outpaces the needs of the business.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Job Location",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Remote:",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Legal residents of one of the following states: AK, AL, AR, AZ, CT, DE, FL, GA, IA, ID, IN, KS, KY, LA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NM, NV, OH, OK, PA, SC, SD, TN, TX, UT, VA, VT, WI, WV, or WY",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "We only accept W-2 candidates, H-1B sponsorship is not available.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "As a Logistics Data Intern, you will:",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Establish new systems and processes as needed for the tracking, measurement, reporting, and analysis of outbound transportation and operational practices",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Analytical Reporting",
+                "terms": [
+                  "reporting"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Reporting",
+                "terms": [
+                  "Reporting"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Identify areas for potential financial savings within our supply chain via analysis of available data and implement strategies to realize cost reduction",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Design and run reports to provide valuable insights to the company",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Analytical Reporting",
+                "terms": [
+                  "reports"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Collaborate with other teams to complete cross-departmental projects",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Collaboration",
+                "terms": [
+                  "collaborate"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Complete other special projects as assigned",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Complete a presentation outlining your projects, contributions, and feedback at the end of the program",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Physical Requirements",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Work is performed while sitting/standing and interfacing with a personal computer.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Requires the ability to communicate effectively using speech, vision, and hearing.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Communication",
+                "terms": [
+                  "communicate"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Requires the regular use of hands for simple grasping and fine manipulations.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Requires occasional bending, squatting, crawling, climbing, and reaching.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Requires the ability to occasionally lift, carry, push, or pull medium weights, up to 50lbs.",
+            "priority": "responsibility",
+            "weight": 4,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Experience",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Tableau",
+                "terms": [
+                  "Tableau"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Power BI",
+                "terms": [
+                  "power bi"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Data Visualization",
+                "terms": [
+                  "data visualization",
+                  "visualization",
+                  "visualizations"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Dashboard Development",
+                "terms": [
+                  "dashboards"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Analytical Reporting",
+                "terms": [
+                  "reports"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Experience using SQL, Python, R, Snowflake, or similar analytical tools and technologies to manipulate and analyze data.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "SQL",
+                "terms": [
+                  "SQL"
+                ],
+                "status": "supported",
+                "note": ""
+              },
+              {
+                "skill": "Python",
+                "terms": [
+                  "Python"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Demonstrated curiosity and willingness to leverage AI-enabled tools to improve workflows, automate tasks, and enhance analysis.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Process Improvement",
+                "terms": [
+                  "improve workflows"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Ability to use data and analysis to identify opportunities and support business recommendations.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Ability to connect data insights to real-world operational processes and business outcomes (Look behind the numbers).",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Currently enrolled in an undergraduate or graduate degree program - Any major welcome",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "Check the exact duration, credential, and completion status against verified facts; matching a skill does not establish this qualification.",
+            "matches": []
+          },
+          {
+            "text": "Education",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "This role does not require a degree.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "Check the exact duration, credential, and completion status against verified facts; matching a skill does not establish this qualification.",
+            "matches": []
+          },
+          {
+            "text": "We value relevant skills and experience and alignment with our core values above all else.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Desired Traits & Skills",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "We are looking for driven, motivated candidates who are:",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Willing to independently take initiative and ownership of problems to find solutions",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Able to flourish in a fast-paced, changing environment",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Able to communicate effectively to a variety of audiences",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Communication",
+                "terms": [
+                  "communicate"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "A team player who wants to contribute to a thriving culture",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Able to provide feedback on team/company processes and projects",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Able to prioritize and balance multiple responsibilities",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Desire to learn and contribute through both independent and collaborative work",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Hiring Process",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Our team is dedicated to building a diverse and inclusive team.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "We encourage applications from candidates of all backgrounds and experiences.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "If you\u2019re ready for a challenge and have the ambition to succeed in a fast-paced, growing industry, we\u2019d love to discuss the Logistics Intern position with you!",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "To apply, submit your resume online today.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "A cover letter is required and can highlight your skillset and how it aligns with the requirements of the role, relevant examples from previous work, future career goals after graduation, etc.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          },
+          {
+            "text": "Qualified applicants will be contacted for a phone interview and then may continue to 1 or 2 rounds of in-person (virtual) interviews.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": [
+              {
+                "skill": "Data Collection",
+                "terms": [
+                  "interviews"
+                ],
+                "status": "supported",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "text": "Applicants will receive a point of contact and email confirmation of the next steps at each stage of the interview process.",
+            "priority": "required",
+            "weight": 6,
+            "manual_review": "",
+            "matches": []
+          }
+        ],
+        "method": "Section-aware literal/alias matching against verified evidence; weights are relevance ranks, not ATS scores."
+      },
+      "skill_decisions": [
+        {
+          "skill": "Attention To Detail",
+          "category": "Strengths",
+          "group": "attention to detail",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/skills/Strengths/0",
+              "text": "Attention To Detail"
+            }
+          ],
+          "requirements": [
+            "WebstaurantStore, a Clark Associates company, is looking for proactive, detail-oriented candidates to join our growing company as a Logistics Data Analyst Intern for the Summer of 2027."
+          ],
+          "rank": 4,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Communication",
+          "category": "Strengths",
+          "group": "communication",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/skills/Strengths/1",
+              "text": "Communication"
+            }
+          ],
+          "requirements": [
+            "Requires the ability to communicate effectively using speech, vision, and hearing.",
+            "Able to communicate effectively to a variety of audiences"
+          ],
+          "rank": 6,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Featured Projects",
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Problem Solving",
+          "category": "Strengths",
+          "group": "problem solving",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/skills/Strengths/2",
+              "text": "Problem Solving"
+            }
+          ],
+          "requirements": [
+            "This role focuses on problem-solving and process improvement and is a key part of growing our business."
+          ],
+          "rank": 4,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Collaboration",
+          "category": "Strengths",
+          "group": "collaboration",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/skills/Strengths/3",
+              "text": "Collaboration"
+            }
+          ],
+          "requirements": [
+            "The team fosters collaboration and aims to also empower our stakeholders through focused reporting and by promoting continuous education.",
+            "Collaborate with other teams to complete cross-departmental projects"
+          ],
+          "rank": 5,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Adaptability",
+          "category": "Strengths",
+          "group": "adaptability",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/skills/Strengths/4",
+              "text": "Adaptability"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "SQL",
+          "category": "Tools/Languages",
+          "group": "sql",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/0",
+              "text": "SQL"
+            }
+          ],
+          "requirements": [
+            "Experience using SQL, Python, R, Snowflake, or similar analytical tools and technologies to manipulate and analyze data."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "BigQuery",
+          "category": "Tools/Languages",
+          "group": "bigquery",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/1",
+              "text": "BigQuery"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Python",
+          "category": "Tools/Languages",
+          "group": "python",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/2",
+              "text": "Python"
+            }
+          ],
+          "requirements": [
+            "Experience using SQL, Python, R, Snowflake, or similar analytical tools and technologies to manipulate and analyze data."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Tableau",
+          "category": "Tools/Languages",
+          "group": "tableau",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/3",
+              "text": "Tableau"
+            }
+          ],
+          "requirements": [
+            "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Excel",
+          "category": "Tools/Languages",
+          "group": "excel",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/4",
+              "text": "Excel"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "PowerPoint",
+          "category": "Tools/Languages",
+          "group": "powerpoint",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/5",
+              "text": "PowerPoint"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Google Sheets",
+          "category": "Tools/Languages",
+          "group": "google sheets",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/6",
+              "text": "Google Sheets"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "n8n",
+          "category": "Tools/Languages",
+          "group": "n8n",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/7",
+              "text": "n8n"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Pandas",
+          "category": "Tools/Languages",
+          "group": "pandas",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/8",
+              "text": "Pandas"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Power BI",
+          "category": "Tools/Languages",
+          "group": "powerbi",
+          "scope_note": "",
+          "level": "recent_familiarity",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/9",
+              "text": "Power BI"
+            }
+          ],
+          "requirements": [
+            "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Claude",
+          "category": "Tools/Languages",
+          "group": "claude",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Tools~1Languages/10",
+              "text": "Claude"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Data Cleaning",
+          "category": "Data Management",
+          "group": "data_preparation",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/0",
+              "text": "Used SQL and BigQuery to validate, join, and transform Orders, Returns, and People tables into an analysis-ready structure for KPI reporting."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Data Validation",
+          "category": "Data Management",
+          "group": "data_quality",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/0",
+              "text": "Used SQL and BigQuery to validate, join, and transform Orders, Returns, and People tables into an analysis-ready structure for KPI reporting."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Data Visualization",
+          "category": "Data Management",
+          "group": "visualization",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/1",
+              "text": "Built a Tableau dashboard comparing sales, profit, margin, returns, and discount levels to surface low-margin categories and performance risks."
+            }
+          ],
+          "requirements": [
+            "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Operations Analysis",
+          "category": "Data Management",
+          "group": "operations_analysis",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/0/bullets/1",
+              "text": "Used root-cause analysis to recommend staggered 5-10 minute recovery periods while maintaining workflow coverage."
+            },
+            {
+              "source": "/professional_experience/1/bullets/3",
+              "text": "Recommended and coordinated staff moves to an available screening lane during equipment disruptions, helping maintain throughput and limit passenger delays."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Workforce Analytics",
+          "category": "Data Management",
+          "group": "workforce",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/2/bullets/0",
+              "text": "Built a simulated staffing model using nearly 5,000 orders across 65 operating hours to calculate hourly workload and staffing needs."
+            },
+            {
+              "source": "/featured_projects/2/bullets/1",
+              "text": "Compared staffing needs with a five-person baseline, identifying capacity gaps in 52 of 65 modeled hours (80%)."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Root-Cause Analysis",
+          "category": "Data Management",
+          "group": "root_cause",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/0/bullets/1",
+              "text": "Used root-cause analysis to recommend staggered 5-10 minute recovery periods while maintaining workflow coverage."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "KPI Reporting",
+          "category": "Data Management",
+          "group": "reporting",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/0",
+              "text": "Used SQL and BigQuery to validate, join, and transform Orders, Returns, and People tables into an analysis-ready structure for KPI reporting."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Process Improvement",
+          "category": "Data Management",
+          "group": "process_improvement",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/1",
+              "text": "Identified and escalated a recurring deferral code on otherwise valid claims; the subsequent system correction reduced deferred claims by about 20%."
+            },
+            {
+              "source": "/professional_experience/1/bullets/3",
+              "text": "Recommended and coordinated staff moves to an available screening lane during equipment disruptions, helping maintain throughput and limit passenger delays."
+            }
+          ],
+          "requirements": [
+            "This role focuses on problem-solving and process improvement and is a key part of growing our business.",
+            "Demonstrated curiosity and willingness to leverage AI-enabled tools to improve workflows, automate tasks, and enhance analysis."
+          ],
+          "rank": 7,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Microsoft 365",
+          "category": "Software/Platforms",
+          "group": "microsoft 365",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Software~1Platforms/0",
+              "text": "Microsoft 365"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Google Workspace",
+          "category": "Software/Platforms",
+          "group": "google_workspace",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Software~1Platforms/1",
+              "text": "Google Workspace"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Gmail API",
+          "category": "Software/Platforms",
+          "group": "gmail api",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Software~1Platforms/2",
+              "text": "Gmail API"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Microsoft Outlook",
+          "category": "Software/Platforms",
+          "group": "microsoft outlook",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Software~1Platforms/3",
+              "text": "Microsoft Outlook"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Microsoft Teams",
+          "category": "Software/Platforms",
+          "group": "microsoft teams",
+          "scope_note": "",
+          "level": "verified",
+          "evidence": [
+            {
+              "source": "/skills/Software~1Platforms/4",
+              "text": "Microsoft Teams"
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Data Accuracy",
+          "category": "Data Management",
+          "group": "data_quality",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/0",
+              "text": "Processed and reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow."
+            },
+            {
+              "source": "/professional_experience/3/bullets/1",
+              "text": "Identified and resolved missing or inconsistent responses to improve the completeness and accuracy of collected data."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Record Verification",
+          "category": "Data Management",
+          "group": "data_quality",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/0",
+              "text": "Processed and reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow."
+            },
+            {
+              "source": "/professional_experience/3/bullets/0",
+              "text": "Conducted interviews with diverse community members to collect and verify population data."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Quality Assurance",
+          "category": "Data Management",
+          "group": "data_quality",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/0",
+              "text": "Processed and reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow."
+            },
+            {
+              "source": "/professional_experience/0/bullets/2",
+              "text": "Addressed missing or inconsistent claim data and maintained structured documentation to support accurate processing and follow-up."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Data Collection",
+          "category": "Data Management",
+          "group": "data_collection",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/3/bullets/0",
+              "text": "Conducted interviews with diverse community members to collect and verify population data."
+            }
+          ],
+          "requirements": [
+            "Qualified applicants will be contacted for a phone interview and then may continue to 1 or 2 rounds of in-person (virtual) interviews."
+          ],
+          "rank": 6,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Documentation",
+          "category": "Data Management",
+          "group": "documentation",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/2",
+              "text": "Addressed missing or inconsistent claim data and maintained structured documentation to support accurate processing and follow-up."
+            },
+            {
+              "source": "/professional_experience/3/bullets/2",
+              "text": "Maintained structured documentation to support reliable reporting and data aggregation."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "SOP Adherence",
+          "category": "Data Management",
+          "group": "procedure_adherence",
+          "scope_note": "",
+          "level": "applying",
+          "evidence": [
+            {
+              "source": "/tailoring_profile/tsa_sop_scope",
+              "text": "Read, understood, and followed established TSA SOPs; did not author, design, manage, or develop those procedures."
+            },
+            {
+              "source": "/professional_experience/1/bullets/0",
+              "text": "Oversaw screening lane operations, coordinating team workflows and applying security procedures to maintain safe, efficient passenger flow."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Procedural Consistency",
+          "category": "Data Management",
+          "group": "procedure_adherence",
+          "scope_note": "",
+          "level": "applying",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/3",
+              "text": "Guided new colleagues through standardized claims procedures during onboarding, reinforcing accuracy and process consistency."
+            },
+            {
+              "source": "/professional_experience/1/bullets/0",
+              "text": "Oversaw screening lane operations, coordinating team workflows and applying security procedures to maintain safe, efficient passenger flow."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Regulatory Compliance",
+          "category": "Data Management",
+          "group": "compliance",
+          "scope_note": "",
+          "level": "applying",
+          "evidence": [
+            {
+              "source": "/professional_experience/1/bullets/0",
+              "text": "Oversaw screening lane operations, coordinating team workflows and applying security procedures to maintain safe, efficient passenger flow."
+            },
+            {
+              "source": "/professional_experience/0/bullets/0",
+              "text": "Processed and reviewed 200+ healthcare claims daily, validating eligibility, claim information, and policy compliance in a high-volume remote workflow."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Issue Identification And Escalation",
+          "category": "Data Management",
+          "group": "issue_escalation",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/1",
+              "text": "Identified and escalated a recurring deferral code on otherwise valid claims; the subsequent system correction reduced deferred claims by about 20%."
+            },
+            {
+              "source": "/professional_experience/0/bullets/2",
+              "text": "Addressed missing or inconsistent claim data and maintained structured documentation to support accurate processing and follow-up."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Research",
+          "category": "Data Management",
+          "group": "research",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/0/bullets/0",
+              "text": "Analyzed public employee feedback from Glassdoor and YouTube to investigate a reported 150%+ annual attrition rate and identify recurring burnout, communication, and workload concerns."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Exploratory Data Analysis",
+          "category": "Data Management",
+          "group": "exploration",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/1",
+              "text": "Built a Tableau dashboard comparing sales, profit, margin, returns, and discount levels to surface low-margin categories and performance risks."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Dashboard Development",
+          "category": "Data Management",
+          "group": "visualization",
+          "scope_note": "",
+          "level": "development",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/1",
+              "text": "Built a Tableau dashboard comparing sales, profit, margin, returns, and discount levels to surface low-margin categories and performance risks."
+            }
+          ],
+          "requirements": [
+            "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools."
+          ],
+          "rank": 6,
+          "selected": false,
+          "reason": "Equivalent competency is already represented by a stronger or more exact match.",
+          "represented_in": []
+        },
+        {
+          "skill": "Analytical Reporting",
+          "category": "Data Management",
+          "group": "reporting",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/1/bullets/0",
+              "text": "Used SQL and BigQuery to validate, join, and transform Orders, Returns, and People tables into an analysis-ready structure for KPI reporting."
+            },
+            {
+              "source": "/professional_experience/1/bullets/2",
+              "text": "Mentored and evaluated new officers, preparing performance reports to assess readiness against operational standards."
+            }
+          ],
+          "requirements": [
+            "The team fosters collaboration and aims to also empower our stakeholders through focused reporting and by promoting continuous education.",
+            "Establish new systems and processes as needed for the tracking, measurement, reporting, and analysis of outbound transportation and operational practices",
+            "Design and run reports to provide valuable insights to the company",
+            "Experience creating reports, dashboards, or visualizations using Power BI, Tableau, or similar data visualization tools."
+          ],
+          "rank": 6,
+          "selected": true,
+          "reason": "Supported by cited master evidence and a prioritized job requirement.",
+          "represented_in": [
+            "Featured Projects",
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Spreadsheet Analysis",
+          "category": "Data Management",
+          "group": "spreadsheet_analysis",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/2/bullets/0",
+              "text": "Built a simulated staffing model using nearly 5,000 orders across 65 operating hours to calculate hourly workload and staffing needs."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "People Analytics",
+          "category": "Data Management",
+          "group": "people",
+          "scope_note": "",
+          "level": "analysis",
+          "evidence": [
+            {
+              "source": "/featured_projects/0/bullets/0",
+              "text": "Analyzed public employee feedback from Glassdoor and YouTube to investigate a reported 150%+ annual attrition rate and identify recurring burnout, communication, and workload concerns."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Featured Projects"
+          ]
+        },
+        {
+          "skill": "Training And Onboarding",
+          "category": "Strengths",
+          "group": "training",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/0/bullets/3",
+              "text": "Guided new colleagues through standardized claims procedures during onboarding, reinforcing accuracy and process consistency."
+            },
+            {
+              "source": "/professional_experience/1/bullets/2",
+              "text": "Mentored and evaluated new officers, preparing performance reports to assess readiness against operational standards."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Confidentiality",
+          "category": "Data Management",
+          "group": "confidentiality",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/tailoring_profile/confidentiality_scope",
+              "text": "User confirmed November 10, 2026: handled confidential records under specific procedures. Employer, record type and specific procedures not stated; do not infer HR-record administration or regulatory expertise."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "SQL Window Functions",
+          "category": "Tools/Languages",
+          "group": "sql_window",
+          "scope_note": "",
+          "level": "unverified",
+          "evidence": [],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Looker",
+          "category": "Tools/Languages",
+          "group": "looker",
+          "scope_note": "",
+          "level": "unverified",
+          "evidence": [],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "SOP Development",
+          "category": "Data Management",
+          "group": "sop_development",
+          "scope_note": "",
+          "level": "unverified",
+          "evidence": [],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Compliance Program Management",
+          "category": "Data Management",
+          "group": "compliance_management",
+          "scope_note": "",
+          "level": "unverified",
+          "evidence": [],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Organization",
+          "category": "Strengths",
+          "group": "organization",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/2/bullets/4",
+              "text": "Reached out to others and coordinated activities around their schedules, supporting program organization and communication."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": [
+            "Professional Experience"
+          ]
+        },
+        {
+          "skill": "Scheduling Coordination",
+          "category": "Data Management",
+          "group": "scheduling coordination",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/2/bullets/4",
+              "text": "Reached out to others and coordinated activities around their schedules, supporting program organization and communication."
+            }
+          ],
+          "requirements": [],
+          "rank": 0,
+          "selected": false,
+          "reason": "No supported job-specific requirement.",
+          "represented_in": []
+        },
+        {
+          "skill": "Reporting",
+          "category": "Data Management",
+          "group": "reporting",
+          "scope_note": "",
+          "level": "performing",
+          "evidence": [
+            {
+              "source": "/professional_experience/2/bullets/5",
+              "text": "Prepared reports and supported scheduling as part of City Year program coordination."
+            }
+          ],
+          "requirements": [
+            "The team fosters collaboration and aims to also empower our stakeholders through focused reporting and by promoting continuous education.",
+            "Establish new systems and processes as needed for the tracking, measurement, reporting, and analysis of outbound transportation and operational practices"
+          ],
+          "rank": 5,
+          "selected": false,
+          "reason": "Equivalent competency is already represented by a stronger or more exact match.",
+          "represented_in": [
+            "Featured Projects",
+            "Professional Experience"
+          ]
+        }
+      ],
+      "gaps_or_clarifications": [
+        {
+          "requirement": "Job Summary",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Who we are:",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "The WebstaurantStore is the leading e-commerce website to meet the purchasing needs of the food service industry worldwide.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "The Outbound Transportation Team, a subdivision of our Logistics Department, focuses on strengthening the outbound transportation link in the supply chain through cost optimization, efficient processes, and a focus on the customer experience.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "The Data Analytics team within Outbound Transportation serves to drive decision-making throughout the department and company by an effective use of both data and business analysis.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Our goal is to optimize processes and empower others to make data-driven decisions.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "The team focuses on innovating through creative solutions, transparent and quality data in a timely manner that outpaces the needs of the business.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Job Location",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Remote:",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Legal residents of one of the following states: AK, AL, AR, AZ, CT, DE, FL, GA, IA, ID, IN, KS, KY, LA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NM, NV, OH, OK, PA, SC, SD, TN, TX, UT, VA, VT, WI, WV, or WY",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "We only accept W-2 candidates, H-1B sponsorship is not available.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "As a Logistics Data Intern, you will:",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Identify areas for potential financial savings within our supply chain via analysis of available data and implement strategies to realize cost reduction",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Complete other special projects as assigned",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Complete a presentation outlining your projects, contributions, and feedback at the end of the program",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Physical Requirements",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Work is performed while sitting/standing and interfacing with a personal computer.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Requires the regular use of hands for simple grasping and fine manipulations.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Requires occasional bending, squatting, crawling, climbing, and reaching.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Requires the ability to occasionally lift, carry, push, or pull medium weights, up to 50lbs.",
+          "priority": "responsibility",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Experience",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Ability to use data and analysis to identify opportunities and support business recommendations.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Ability to connect data insights to real-world operational processes and business outcomes (Look behind the numbers).",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Currently enrolled in an undergraduate or graduate degree program - Any major welcome",
+          "priority": "required",
+          "matches": [],
+          "note": "Check the exact duration, credential, and completion status against verified facts; matching a skill does not establish this qualification."
+        },
+        {
+          "requirement": "Education",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "This role does not require a degree.",
+          "priority": "required",
+          "matches": [],
+          "note": "Check the exact duration, credential, and completion status against verified facts; matching a skill does not establish this qualification."
+        },
+        {
+          "requirement": "We value relevant skills and experience and alignment with our core values above all else.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Desired Traits & Skills",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "We are looking for driven, motivated candidates who are:",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Willing to independently take initiative and ownership of problems to find solutions",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Able to flourish in a fast-paced, changing environment",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "A team player who wants to contribute to a thriving culture",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Able to provide feedback on team/company processes and projects",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Able to prioritize and balance multiple responsibilities",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Desire to learn and contribute through both independent and collaborative work",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Hiring Process",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Our team is dedicated to building a diverse and inclusive team.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "We encourage applications from candidates of all backgrounds and experiences.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "If you\u2019re ready for a challenge and have the ambition to succeed in a fast-paced, growing industry, we\u2019d love to discuss the Logistics Intern position with you!",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "To apply, submit your resume online today.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "A cover letter is required and can highlight your skillset and how it aligns with the requirements of the role, relevant examples from previous work, future career goals after graduation, etc.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        },
+        {
+          "requirement": "Applicants will receive a point of contact and email confirmation of the next steps at each stage of the interview process.",
+          "priority": "required",
+          "matches": [],
+          "note": "Unrecognized requirement needs human evidence review."
+        }
+      ],
+      "project_selection": [
+        {
+          "title": "Global Superstore Discount Strategy & Profitability Analysis",
+          "included": true,
+          "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."
+        },
+        {
+          "title": "Amazon Operations Strategy & People Analytics Project",
+          "included": true,
+          "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."
+        },
+        {
+          "title": "Workflow Automation Project",
+          "included": true,
+          "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."
+        },
+        {
+          "title": "Amazon Operations Strategy and People Analytics Case Study",
+          "included": false,
+          "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."
+        },
+        {
+          "title": "Staffing Model Project",
+          "included": false,
+          "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."
+        }
+      ],
+      "experience_policy": "Reordered original bullets only; SOP adherence is not SOP development, and recent familiarity is not expertise."
+    },
+    "manual_review": "Employer-needs example: evidence-led prioritization of profitability investigation, capacity modeling, data reliability, operational judgment, AI-assisted research, and communication. No freight expertise, realized project savings, or employer-specific performance failure inferred. Existing layout and factual identities preserved."
+  }
+}

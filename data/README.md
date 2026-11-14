@@ -17,7 +17,7 @@ Hyperlink URLs are protected data. Do not rewrite, remove, guess, or hallucinate
 
 `applicant_profile.json` must not include phone numbers, passwords, SSN, date of birth, street address, demographic responses, disability status, veteran status, legal attestations, or other sensitive fields. The application assistant only fills safe repeatable fields and always pauses before submission.
 
-Use this folder as the factual baseline. The agent can tailor wording, reorder emphasis, and translate experience into analyst language, but it should not invent facts outside this source, `profile/`, `projects/`, or the user's explicit updates.
+Use this folder as the factual baseline. The agent can tailor wording, reorder emphasis, and translate experience into analyst language, but it should not invent facts outside this source, `profile/`, `profile/projects/`, or the user's explicit updates.
 
 ## Portable snapshot
 
@@ -32,3 +32,17 @@ The master carries the existing header's `render_contact` visibility settings so
 - Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
 
 `skill_evidence` and `tailoring_profile` hold sourced transferable-skill metadata, aliases, involvement levels, and contextual summary settings. Keep them synchronized in YAML and JSON; the parser preserves them. A missing evidence pointer never authorizes a skill.
+
+## Resume Source: Kanasia Moore
+
+Authoritative reference: `data/original_resume.pdf` (provided as `Kanasia-resume(4).pdf`, reviewed November 3, 2026; regenerated with the user-approved default headline).
+
+Explicit user overrides: default headline `Data Analytics Undergraduate | Operations, People & Workforce Analytics`; Technical Skills directly after the summary, followed by Featured Projects and Professional Experience; at least three distinct relevant projects on every resume.
+
+### Project library
+
+The three reference projects and updated wording are synchronized in `data/master_resume.yaml` and `data/master_resume.json`. Workflow Automation remains a verified additional selection candidate. The duplicate older Amazon entry is retained for provenance but excluded from selection.
+
+### Experience and education
+
+Use master data for exact titles, dates, metrics, education, and certification details. Western Governors University degree is in progress, expected December 2027. Do not substitute older education claims from historical notes.

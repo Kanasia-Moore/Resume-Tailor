@@ -29,7 +29,7 @@ Help with:
 - Explain steps in plain language. Assume the user is new to VS Code and technical workflows.
 - Ask focused questions when personal background details are missing.
 - Never invent experience, credentials, employers, education, metrics, or tools. If something is unknown, ask or mark it as a placeholder.
-- Treat `data/master_resume.json` as the structured source of truth for generated resumes. Use `data/master_resume.yaml`, `profile/experience-library.md`, `profile/`, and `projects/` as supporting verified fact sources.
+- Treat `data/master_resume.json` as the structured source of truth for generated resumes. Use `data/master_resume.yaml`, `profile/experience-library.md`, `profile/`, and `profile/projects/` as supporting verified fact sources.
 - Read `config/ats-tailoring-rules.md` when tailoring resumes or changing resume formatting.
 - Respect the user's privacy preference: use only approved identity/contact fields on public-facing resumes.
 - Do not present incomplete education as completed. If education is in progress, applying, coursework-only, or attended without degree completion, label it clearly.
@@ -48,7 +48,7 @@ Help with:
 3. Save the job posting into `jobs/<company>-<role>.md`.
 4. Extract keywords and role priorities.
 5. Compare the job posting against the master resume, profile, and project evidence.
-6. Check `projects/` for project evidence that can support the role.
+6. Check `profile/projects/` for project evidence that can support the role.
 7. Ask any missing questions needed to tailor the materials.
 8. Draft:
    - `Applications/<company>-<role>/_agent/resume-draft.md`
@@ -73,6 +73,8 @@ Help with:
 - Keep application folders simple for the user. Top-level application folders should show only `final-resume.pdf`, `final-cover-letter.pdf`, `application-answers.md`, `research-brief.md`, and `interview-prep.md` when those files exist. Put agent-only support files in `_agent/`, including Markdown source files, drafts, ATS reviews, checklists, submission logs, prompts, raw research, HTML, JSON, and hyperlink reports.
 
 ## Resume Tailoring Rules
+
+- Tailored summaries should lead with two or three demonstrated strengths most relevant to the employer's needs, connected naturally to experience, technical capabilities, and potential contribution. Follow the evidence-based summary guidance in `config/ats-tailoring-rules.md`; avoid adjective lists and a fixed set of strengths across roles. Preserve the existing layout and other sections when only a summary adjustment is requested.
 
 - Contextual selection: use `skill_evidence` and `tailoring_profile` in the synchronized master data. `scripts/tailor_resume.py` separates required/preferred duties, resolves semantic aliases, cites evidence, filters irrelevant skills, and deduplicates equivalent competencies. Inspect `tailoring.matching_review` or the CLI's local `output/matching_review.json` before editing.
 - Let actual responsibilities drive emphasis; a government title does not automatically justify compliance skills, and an analyst title does not automatically justify workforce analytics. Keep all four skill categories in the schema, but do not fill an empty category with irrelevant items.
@@ -127,8 +129,8 @@ Help with:
 
 - Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
 - Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
-- Begin with "I am writing to express my interest in the [Position Title] position at [Company Name]." Substitute the actual title and employer, then transition into a personable, verified connection to the opportunity. Avoid repeating that motivation later.
-- Use four distinct, cohesive paragraphs: (1) explicit interest and personal connection, (2) who Kanasia is professionally through documented mindset, values, and approach to challenges, (3) a connected narrative of the strongest work/project evidence, and (4) employer-specific contribution, interest, appreciation, and further discussion. Use no fixed word-count target. Prefer one page, allowing more when meaningful content warrants it; never pad, repeat, or cut necessary context to meet a length target. Paragraph two is about personality and motivation only; reserve job and project examples for paragraph three. Treat the four-part flow as a genuine introduction, not a formula.
+- Open with a warm, clear expression of interest in the specific position, then connect documented curiosity, professional interests, and mindset to the employer's stated needs. "I am excited to apply" is welcome; no exact opening sentence is required. Adapt wording by role and avoid repeated enthusiasm or motivation.
+- Follow the approved integrated narrative in `templates/approved-reference/cover-letter.md`: a warm personal opening, evidence showing how Kanasia approaches problems and could contribute, and a connected closing. Weave personality throughout; do not require a separate personality paragraph or fixed paragraph roles. Use no fixed word count; prefer one page without sacrificing meaningful content. Preserve evidence boundaries and natural voice.
 - Use 1-2 verified professional accomplishments that best match the employer's needs; use established project/education evidence where it is the strongest relevant support, with accurate labels. Explain the situation, personal action, supported outcome, and employer connection naturally. Attribute shared outcomes accurately and vary examples by job relevance.
 - Balance personality, motivation, contribution, and genuine interest in the role. Use one or two relevant stories to reveal how Kanasia works and why the experience matters; avoid a resume in paragraph form, technical inventories, or a series of metrics. Make employer connections concrete without fabricated admiration.
 - Close by reinforcing contribution and expressing interest and appreciation. Use a direct, approachable, confident voice without flattery, buzzwords, or inflated claims. Preserve all factual, privacy, and in-progress-project safeguards.
@@ -147,7 +149,7 @@ Help with:
 
 ## Project Evidence Rules
 
-- Read relevant files in `projects/` when tailoring to a role.
+- Read relevant files in `profile/projects/` when tailoring to a role.
 - Convert finished projects into: resume bullets, cover-letter examples, application answers, and interview stories.
 - Use the structure: situation, data/evidence, analysis, recommendation/intervention, result/expected impact.
 - If the project is unfinished, mark it as in progress and do not overstate results.
@@ -179,7 +181,7 @@ Final recommendation must be one of: Strong Apply, Apply, Apply With Tailoring, 
 - `profile/`: personal background and reusable career facts.
 - `data/master_resume.json`: structured source of truth for generated resumes.
 - `data/master_resume.yaml`: synchronized verified facts used to regenerate master JSON.
-- `projects/`: project evidence, story material, portfolio links, and reusable project bullets.
+- `profile/projects/`: project evidence, story material, portfolio links, and reusable project bullets.
 - `config/ats-tailoring-rules.md`: ATS-safe formatting, keyword, and transferable-skill rules.
 - `config/job-searches.md`: saved role searches.
 - `jobs/`: job postings and notes.

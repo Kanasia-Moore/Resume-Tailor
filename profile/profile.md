@@ -104,7 +104,7 @@ Data Analytics undergraduate at Western Governors University with professional e
 
 ## Featured Projects
 
-Project evidence can also be expanded in `projects/`. Use those files to create stronger resume bullets, application stories, and interview examples.
+Project evidence can also be expanded in `profile/projects/`. Use those files to create stronger resume bullets, application stories, and interview examples.
 
 ### Amazon Operations Strategy and People Analytics Case Study
 
@@ -133,7 +133,7 @@ Project evidence can also be expanded in `projects/`. Use those files to create 
 
 Section 6 clarification: provided direct hands-on procedural training to new and existing coworkers, demonstrated complex claims and specialized codes, explained system actions and decisions, and troubleshot processing issues. Accepted coworker-referred claims and completed processing when appropriate. Informal peer trainer and experienced resource, with management encouragement; no formal training-program management, supervisory title, or independently authorized reassignment claimed.
 
-Expanded PGBA scope confirmed November 10, 2026: claim entry and processing; research and investigation of unfamiliar codes, inconsistencies, and deferrals; pricing-related processing and calculations; Other Health Insurance (OHI) and coordination of benefits; cross-referencing patient/insurance records; self-review under SOPs before quality assessments; decisions to resolve, refer, or escalate within assigned authority. Supported newer employees informally with workflow explanations and troubleshooting, with management encouragement. No formal trainer/management role, pricing-methodology design, policy ownership, or invented software/metrics. Source: `profile/pgba-experience-reference.md`.
+Expanded PGBA scope confirmed November 10, 2026: claim entry and processing; research and investigation of unfamiliar codes, inconsistencies, and deferrals; pricing-related processing and calculations; Other Health Insurance (OHI) and coordination of benefits; cross-referencing patient/insurance records; self-review under SOPs before quality assessments; decisions to resolve, refer, or escalate within assigned authority. Supported newer employees informally with workflow explanations and troubleshooting, with management encouragement. No formal trainer/management role, pricing-methodology design, policy ownership, or invented software/metrics. Source: `profile/experience-library.md`.
 
 - Organization: PGBA, Blue Cross Blue Shield
 - Location: Remote
@@ -145,7 +145,7 @@ Expanded PGBA scope confirmed November 10, 2026: claim entry and processing; res
 
 ### Transportation Security Officer
 
-Expanded TSA scope confirmed November 10, 2026: checkpoint lane/staffing rotation coordination, including taking responsibility for rotations when designated personnel were unavailable; hands-on employee training under established SOPs; trainee observation, feedback, progress records and reports; coordination with the training department; practical-instruction and assessment scheduling around operational needs; supervisory readiness review and required approvals. This confirms training-specific scheduling despite the earlier broad onboarding clarification. It does not imply HR onboarding administration, formal management, independent certification, or SOP authorship. Full source: `profile/tsa-experience-reference.md`.
+Expanded TSA scope confirmed November 10, 2026: checkpoint lane/staffing rotation coordination, including taking responsibility for rotations when designated personnel were unavailable; hands-on employee training under established SOPs; trainee observation, feedback, progress records and reports; coordination with the training department; practical-instruction and assessment scheduling around operational needs; supervisory readiness review and required approvals. This confirms training-specific scheduling despite the earlier broad onboarding clarification. It does not imply HR onboarding administration, formal management, independent certification, or SOP authorship. Full source: `profile/experience-library.md`.
 
 - Organization: Department of Homeland Security
 - Location: New York, NY
@@ -175,7 +175,7 @@ Expanded scope confirmed November 10, 2026: coordinated instructional rotations 
 
 ### Enumerator
 
-Expanded scope confirmed November 10, 2026: independent residential field visits; Census interviews and authorized proxy interviews; confidential PII and household-response entry on a government-issued mobile device; explanations of Census participation and community relevance; handling reluctant or difficult interactions; case observations and field-safety flags for subsequent visits. This was data collection and respondent engagement, not formal analysis, survey design, management, or supervision. Source: `profile/census-experience-reference.md`. Counts, response rates, exact software and geographic scope are unverified.
+Expanded scope confirmed November 10, 2026: independent residential field visits; Census interviews and authorized proxy interviews; confidential PII and household-response entry on a government-issued mobile device; explanations of Census participation and community relevance; handling reluctant or difficult interactions; case observations and field-safety flags for subsequent visits. This was data collection and respondent engagement, not formal analysis, survey design, management, or supervision. Source: `profile/experience-library.md`. Counts, response rates, exact software and geographic scope are unverified.
 
 - Organization: U.S. Census Bureau
 - Location: New York, NY
@@ -283,3 +283,52 @@ Answer these when ready so the agent can tailor stronger materials:
 
 - User confirms currently working on a distribution analysis project and a transportation dashboard. Both may be mentioned as work in progress in relevant applications.
 - Distribution project planned tools remain SQL, Python, and Power BI, as previously documented; implementation has not been confirmed. Transportation dashboard tools, dataset, scope, findings, and completion date have not been provided. Do not infer completed deliverables, metrics, results, or that these are the same project.
+
+## Professional strengths and capability reference
+
+User-provided context, November 14, 2026. Read alongside the resume, experience references, and project evidence. This is background for editorial judgment, not a set of claims to copy wholesale into applications.
+
+### Strengths and supporting context
+
+| Strength | User-described approach and documented support |
+|---|---|
+| Analytical problem-solving | Questions how processes operate, investigates inconsistencies, and considers underlying causes. Supported by PGBA deferral-code escalation and analytical projects. |
+| Attention to detail | Notices discrepancies and patterns through healthcare claims verification, security procedures, and dataset validation. |
+| Adaptability | Learns unfamiliar processes and responds to changing circumstances across healthcare, security, education, and project work. TSA equipment disruptions and adapted City Year activities provide examples. |
+| Communication | Explains procedures, trains coworkers, communicates operational concerns, and presents analytical findings. Values understandable, actionable information. |
+| Collaboration and coordination | Works with supervisors, coworkers, educators, and other stakeholders to coordinate responsibilities and address operational needs. |
+| Initiative and ownership | Identifies processing issues, recommends operational adjustments, and develops analytical projects. Does not imply formal management, system ownership, or unrestricted decision authority. |
+| Critical thinking and curiosity | Asks follow-up questions, challenges assumptions, and considers alternative explanations; interested in operational, financial, and human factors behind outcomes. |
+| Creativity | Develops ideas, visual presentations, and accessible explanations. Use specific documented examples when making accomplishment claims. |
+| Organization and prioritization | Recognizes deadlines, competing priorities, and resource constraints; continues developing these capabilities through academics and independent projects. Avoid implying mastery or quantified improvements without evidence. |
+
+Detailed employment evidence and authority limits are maintained in `profile/experience-library.md`; the strengths table above links that experience to professional qualities.
+
+### Capability levels
+
+**Demonstrated through project work**
+
+- SQL and BigQuery: data preparation, joins, validation, and analysis.
+- Tableau: dashboards examining business performance, profitability, margins, discounts, and KPIs.
+- Spreadsheet staffing model: workload, average handle time, capacity calculations, and alternative staffing scenarios. This is simulated analysis, not a deployed staffing change.
+- People analytics and operations research: employee-feedback themes, proposed operational interventions, and stakeholder presentation materials. Do not imply realized intervention outcomes.
+
+**Actively developing**
+
+- Python: data structures, functions, data processing, and analytical applications. Prior reported use or interview comfort does not establish advanced proficiency.
+- Excel: expanding capabilities; retain specific verified uses without inferring advanced formulas, modeling, or automation.
+- B.S. in Data Analytics at Western Governors University remains in progress; retain the established expected graduation date.
+
+**Introductory knowledge / insufficiently specified depth**
+
+The user requests this distinction but has not supplied a new exhaustive list of introductory tools. Retain existing qualifications such as recent Power BI familiarity; do not classify additional tools or infer advanced proficiency without evidence. The distribution analysis and transportation dashboard remain in progress under their existing documentation.
+
+### Professional interests
+
+Operations analytics, process improvement, performance reporting, workforce analytics, transportation and logistics, resource allocation, and business decision support. Interested in understanding what is happening, why, what could improve, and how to evaluate whether an intervention works. Interests alone do not establish domain experience or completed evaluation work.
+
+### Tailoring use
+
+Select strengths based on the employer's explicit needs and carefully labeled inferences. Use two or three relevant qualities in the summary, grounded in actual experience and analytical capabilities. Prioritize accomplishments that demonstrate those qualities. Accuracy-oriented work may favor attention to detail and analytical problem-solving; coordination may favor adaptability, communication, and initiative. Do not reuse a fixed descriptor list.
+
+Distinguish demonstrated work, developing skills, and introductory knowledge. Preserve employment, project, simulation, and proposed-outcome boundaries. Ask for evidence or clarification before using an unsupported claim; do not turn this background context into exaggerated achievements. This reference applies going forward and does not authorize changes to previously created resumes.

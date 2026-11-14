@@ -18,7 +18,7 @@ stories:
     gaps: Confirm the timeframe and measurement details before expanding on the approximate reduction.
   - name: TSA trainee instruction and readiness
     terms: training onboarding instruction schedules assessment readiness documentation procedures
-    source: profile/tsa-experience-reference.md
+    source: profile/experience-library.md
     situation: Trainees learned approved screening procedures while checkpoint operations continued.
     task: Provide instruction, observe development and coordinate documentation and assessments within supervisory approval requirements.
     action: Demonstrated procedures, gave feedback, recorded progress, coordinated practical instruction and assessment schedules, and communicated readiness to supervisors and training personnel.
@@ -26,7 +26,7 @@ stories:
     gaps: Choose one trainee episode; add observed progress only if remembered and verified. Avoid security-sensitive procedural details.
   - name: Global Superstore profitability project
     terms: SQL BigQuery Tableau dashboard data analysis validation profitability recommendations
-    source: projects/global-superstore-discount-strategy-profitability-analysis.md
+    source: profile/projects/global-superstore-discount-strategy-profitability-analysis.md
     situation: A portfolio dataset allowed investigation of sales that did not translate into sustainable profit.
     task: Prepare and compare sales, profit, discount and return information to identify performance concerns.
     action: Validated and joined Orders, Returns and People tables using SQL/BigQuery and built a Tableau dashboard to compare performance measures.
@@ -34,7 +34,7 @@ stories:
     gaps: Prepare exact join choices, validation checks and dashboard design decisions from the project.
   - name: Census resident engagement and confidential data collection
     terms: residents communication confidential information records independent field safety concerns
-    source: profile/census-experience-reference.md
+    source: profile/experience-library.md
     situation: Assigned residential visits involved unavailable or reluctant respondents and incomplete household information.
     task: Collect and document information under Census confidentiality and field-safety procedures.
     action: Explained participation, adapted communication, used authorized proxy interviews where appropriate, entered information on the government-issued device, and flagged safety concerns.

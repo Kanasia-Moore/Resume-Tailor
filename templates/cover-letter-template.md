@@ -6,6 +6,8 @@ Introduce the person behind the qualifications: who Kanasia is, what motivates h
 
 Read the job description, professional profile, voice preferences, experience references, and relevant project evidence. Identify the employer's main needs and select one or two examples connecting those needs to documented interests and professional direction. Keep this analysis out of the letter.
 
+Use the resume's employer-needs analysis to distinguish explicitly stated objectives from reasonable interpretations of the responsibilities. If the posting does not identify a specific business problem, do not invent one. Connect supported experience, projects, and strengths to how Kanasia could contribute to the stated work. Inferences belong in preparation notes with clear labels; the letter should acknowledge the role's demands naturally without asserting inside knowledge, diagnosing company failures, prescribing a solution, or guaranteeing results. Preserve the approved personal voice, curiosity, learning mindset, collaboration, and integrated narrative flow. Make purposeful changes where the contribution could be clearer, and retain effective language elsewhere.
+
 Allocate space by the strength and relevance of the evidence, not by whether it comes from employment or a project. Give projects greater emphasis when they best demonstrate the required skills, workplace experience greater emphasis when it is stronger, and combine them when their connection strengthens the narrative. Do not require equal attention or one example from each category.
 
 Before drafting, consider which examples most directly support the qualifications, whether a specific project would be stronger than a workplace example, whether combining them adds value, which details establish credibility, and what can remain in the resume without weakening the letter.
@@ -14,12 +16,11 @@ Use only verified responsibilities, education, projects, and accomplishments. Ne
 
 ## Write a flexible narrative
 
-Use four distinct, cohesive paragraphs for every cover letter:
+Open with a warm, clear expression of interest in the specific position, then connect documented curiosity, professional interests, and mindset to the employer's stated needs. "I am excited to apply" is welcome; no exact opening sentence is required. Adapt wording by role and avoid repeated enthusiasm or motivation.
 
-1. **Why I am reaching out:** Begin with "I am writing to express my interest in the [Position Title] position at [Company Name]." Substitute the actual position and company. Follow with a personable connection to documented curiosity, professional motivation, or career direction. The traditional expression of interest is standard; the following sentences should be engaging and specific. When asked to add this sentence to an approved introduction, retain that introduction in full rather than shortening or rewriting it.
-2. **Who I am:** Introduce the person behind the resume through documented mindset, values, and approach to unfamiliar challenges. Draw on curiosity, initiative, persistence, willingness to learn, and helping others where supported. Keep this paragraph about personality, professional motivations, and approach to work. Reserve all job and project examples for paragraph three. User-endorsed themes include asking questions, seeing the bigger picture, collaboration and exchanging ideas, independent initiative, and understanding why something matters as well as how to do it. Use reflective prose rather than generic soft-skill lists, repeated qualifications, or unsupported personality claims. Do not repeat the opening's motivation.
-3. **What shaped me:** Weave the strongest professional and project evidence into one cohesive narrative connected to paragraph two. Adapt emphasis to relevance rather than giving employment and projects equal space. Preserve useful methods, findings, and personal contributions without step-by-step reporting or separate STAR responses.
-4. **Why this opportunity makes sense:** Bring the story back to the employer, the work, and the contribution Kanasia hopes to make. Retain a natural, confident, personable tone. End with appreciation and interest in further discussion; avoid a closing that could apply to any role.
+Follow the approved integrated narrative in `templates/approved-reference/cover-letter.md`: a warm personal opening, evidence showing how Kanasia approaches problems and could contribute, and a connected closing. Weave personality throughout; do not require a separate personality paragraph or fixed paragraph roles. Use no fixed word count; prefer one page without sacrificing meaningful content. Preserve evidence boundaries and natural voice.
+
+Show the connection between an approach to problems, supporting evidence, and a useful contribution to the employer. Let curiosity, collaboration, initiative, and willingness to learn emerge throughout the story. Keep effective wording rather than rewriting for its own sake.
 
 When it strengthens the story, frame the transition toward operations and data analytics as a natural progression: prior experience with operational processes, workforce coordination, training, research, quality assurance, and problem-solving provides a foundation that education and analytical projects build upon. Select only the relevant, documented connections. Do not treat the transition as something requiring justification or force it into every letter.
 
@@ -29,20 +30,26 @@ Connect paragraphs into one cohesive narrative: who Kanasia is and what motivate
 
 When supported, connect practical operational experience with analytical projects through a shared approach to problems, such as observing workflow disruptions, investigating patterns, questioning assumptions, and developing recommendations. Treat this as a possible narrative connection, not a fixed TSA-to-projects template. Preserve personality alongside technical evidence.
 
-Use four body paragraphs excluding salutation and signature, with no fixed word-count target. Prefer one page, but allow more when meaningful content genuinely warrants it. Do not add filler to lengthen a letter or remove necessary context to meet a count. Let the flow be a genuine introduction: why I am reaching out, who I am, what shaped me, and why this opportunity matters. Adapt detail to the role and avoid repetition or inventories of tools and metrics.
+Use a flexible paragraph structure and no fixed word-count target. Prefer one page; allow more when meaningful content warrants it. Avoid padding, repetition, and unnecessary technical detail.
 
 ## Voice
 
+Use "Thank you for your consideration," followed by Kanasia Moore as the sign-off instead of "Sincerely." Keep a natural final body sentence expressing interest in further discussion, and avoid repeating a thank-you in the body.
+
 Personable but professional; confident without exaggeration; thoughtful, articulate, curious, and motivated; warm without becoming informal or overly emotional. Follow established voice preferences. Avoid corporate cliches, buzzwords, exaggerated enthusiasm, generic claims of passion or hard work, and overly polished or robotic phrasing.
 
-The user specifically approved the introduction and conclusion of the November 10, 2026 WebstaurantStore letter (`Applications/webstaurantstore-logistics-data-analyst-intern/_agent/cover-letter-draft.md`). Use their personable curiosity and connected, contribution-focused closing as tone references, not wording to repeat. The middle should continue that professional story with meaningful transitions connecting experience, interests, development, and the opportunity. Avoid separate STAR interview responses or expanded resume bullets; retain specific evidence that adds credibility and avoid repeating resume details without adding context or significance.
+The current approved reference is `templates/approved-reference/cover-letter.md`. Its warm opening and integrated evidence-led narrative supersede the earlier structure; adapt rather than copy its wording.
 
 ## Review
+
+Check repeated ideas as well as repeated words: curiosity, problem-solving, operational improvement, and desire to contribute should not be restated in every paragraph. Give each paragraph a distinct purpose and use transitions to build the story. Preserve useful explanations of approach, documented learning, and relevance to the employer; do not strip those details merely to reduce word count. Aim for a comfortable, readable one-page letter without shrinking the type to accommodate repetition.
 
 Confirm the letter shows both capabilities and personality, gives a meaningful reason for this opportunity, and uses one or two memorable examples. Verify factual claims against the profile and evidence. Do not imply expertise beyond documented experience.
 
 Check that the opening is authentic, the middle flows naturally, the strongest evidence receives appropriate emphasis, details support rather than overwhelm the story, motivations are grounded, and the conclusion connects confidently to the whole letter. If the middle resembles technical reports or behavioral interview answers, revise its narrative flow without removing important evidence.
 
-Check the four-paragraph sequence explicitly: interest before personal connection; professional identity before accomplishments; connected and appropriately weighted evidence; a relevant, confident conclusion. Each paragraph must contribute something distinct. Preserve the latest WebstaurantStore letter's personable tone, but do not reuse its wording mechanically. For structural revisions, rebuild the narrative rather than substituting synonyms or adding transition sentences.
+Check that the warm opening connects to the role, the evidence explains how Kanasia could contribute, personality remains visible throughout, and the closing follows naturally. Do not force personality and accomplishments into separate paragraphs.
 
 Produce the application-ready letter without planning notes. Apply this style by default to future cover letters. Preserve existing resume-tailoring and interview-preparation workflows.
+
+The final approved reference includes the repetition review: each paragraph adds a distinct point while preserving meaningful explanations of approach and relevance. Its PDF is saved beside the Markdown in `templates/approved-reference/`.

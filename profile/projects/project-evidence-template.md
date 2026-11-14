@@ -1,6 +1,6 @@
 # Project Evidence Template
 
-Copy this file into `projects/<project-name>.md` for each project you want to use in applications.
+Copy this file into `profile/projects/<project-name>.md` for each project you want to use in applications.
 
 ## Project Name
 

@@ -10,38 +10,116 @@ For each role, add rough notes first. Complete sentences are not required.
 
 ## Claims Processor | PGBA, Blue Cross Blue Shield
 
-### Expanded PGBA responsibilities — confirmed November 10, 2026
+#### Professional Experience Overview
 
-Complete supplied source: `profile/pgba-experience-reference.md`. Use for future tailoring only; existing application materials remain unchanged.
+Performed healthcare claims processing and administrative operations involving claim entry, deferral handling, pricing-related processing, Other Health Insurance (OHI) coordination, research, mathematical calculations, and quality assurance.
 
-#### Claims processing, research, and exceptions
+Worked with established Standard Operating Procedures (SOPs) to evaluate claims, verify information, identify processing issues, and determine appropriate next steps.
 
-- Entered and processed claims, reviewed information, handled deferrals, and researched issues in internal processing systems under established SOPs.
-- Investigated missing information, inconsistencies, unfamiliar codes, and processing complications; reviewed records to determine appropriate next steps.
-- Distinguished claims resolvable within assigned authority from those requiring reassignment, additional expertise, management clarification, or escalation.
-- Balanced routine processing with more complex claims requiring investigation and additional review.
+Developed strong procedural knowledge and became an informal resource for newer employees, providing guidance and assistance with claims-related questions and processes.
 
-#### Pricing-related processing and Other Health Insurance
+#### 1. Claims Processing and Administrative Operations
 
-- Progressed to pricing-related codes and processing activities, performing required mathematical calculations for pricing and deferral scenarios under established guidelines.
-- Performed Other Health Insurance (OHI) and coordination-of-benefits work, researching patient and insurance details and cross-referencing internal records.
-- Investigated missing or inconsistent information and verified calculations before proceeding with processing actions.
+- Entered and processed healthcare claims according to established procedures and processing requirements.
+- Reviewed claim information to determine appropriate processing actions.
+- Handled claim deferrals requiring additional review, information, or processing steps.
+- Determined when claims could be resolved independently and when they required reassignment or escalation.
+- Worked with internal processing systems to research claim information and complete assigned responsibilities.
+- Managed routine processing tasks alongside more complex claims requiring investigation or additional review.
 
-#### Quality assurance and procedural accuracy
+#### 2. Claims Research and Problem-Solving
 
-- Reviewed own completed work for accuracy and SOP adherence, checking for errors before recurring quality assessments.
-- Applied documented requirements and procedural knowledge to maintain consistent processing. This does not establish ownership of an independent QA or audit function.
+- Researched claim-related issues to identify missing information, inconsistencies, or processing complications.
+- Investigated unfamiliar or unusual processing codes to determine appropriate next steps.
+- Reviewed available system information and relevant records when evaluating claims.
+- Referred issues to appropriate personnel when they fell outside assigned responsibilities or authority.
+- Escalated particularly complex, unfamiliar, or unresolved matters to management.
+- Communicated with managers regarding processing concerns, unusual situations, and questions requiring clarification.
 
-#### Informal training, communication, and learning
+#### 3. Deferrals and Pricing-Related Processing
 
-- Provided hands-on procedural training and individualized guidance to newly onboarded employees and existing coworkers, demonstrating complex claims and specialized codes step by step.
-- Explained requirements, system actions, and processing decisions using practical examples and guided instruction; served as an informal resource for procedural and technical processing questions.
-- Troubleshot claims with colleagues by reviewing circumstances, identifying relevant procedures, and explaining potential resolutions.
-- Accepted coworker-referred claims they could not resolve independently and completed appropriate processing. This does not establish independent claims-reassignment authority.
-- Shared practical knowledge and received management encouragement to continue helping newer employees.
-- Section 6 replacement confirms direct instruction and knowledge transfer as an informal peer trainer; do not imply formal training-program management or a supervisory title.
-- Communicated with managers about unusual codes, unresolved claims, and processing concerns; collaborated with coworkers and routed issues appropriately.
-- Proactively requested clarification and instruction, independently researched unfamiliar requirements, and expanded knowledge into pricing-related processing and OHI coordination.
+- Processed claim deferrals involving additional investigation, calculations, or procedural review.
+- Advanced to handling pricing-related codes and processing activities.
+- Performed mathematical calculations required for certain pricing and deferral scenarios.
+- Reviewed relevant information to support accurate claim handling.
+- Applied processing guidelines and established procedures when evaluating pricing-related issues.
+
+#### 4. Other Health Insurance (OHI) Coordination
+
+- Performed claims-related work involving Other Health Insurance (OHI) and coordination of benefits.
+- Researched patient information and relevant insurance details to support claims processing.
+- Cross-referenced available patient and insurance information against internal system records.
+- Performed calculations associated with certain insurance coordination scenarios.
+- Investigated inconsistencies or missing information that could affect processing accuracy.
+- Verified information and calculations before proceeding with appropriate processing actions.
+
+#### 5. Quality Assurance and SOP Compliance
+
+- Reviewed completed work for accuracy and adherence to established Standard Operating Procedures.
+- Conducted self-checks to identify potential processing mistakes before quality review.
+- Followed documented processing requirements and quality standards.
+- Worked in an environment where claims were subject to recurring quality assessments.
+- Applied procedural knowledge to maintain consistent and accurate processing.
+
+#### 6. Employee Training, Hands-On Guidance, and Peer Support
+
+- Provided hands-on procedural training and individualized guidance to newly onboarded employees and existing coworkers.
+- Demonstrated how to process unfamiliar or complex claims, including those involving specialized processing codes and procedures.
+- Walked employees through claims processing activities step by step, explaining relevant requirements, system actions, and appropriate processing decisions.
+- Served as an informal point of contact for coworkers encountering unfamiliar claims, technical questions, or processing difficulties.
+- Assisted colleagues with troubleshooting claims by reviewing the circumstances, identifying the relevant procedures, and explaining potential resolutions.
+- Accepted claims referred by coworkers when they were unable to resolve them independently, completing the necessary processing when appropriate.
+- Used practical examples and guided instruction to help colleagues understand unfamiliar processing scenarios and become more confident handling similar claims independently.
+- Shared accumulated procedural knowledge and processing experience with team members.
+- Received management encouragement to continue supporting newer employees and sharing operational knowledge.
+
+**Nature of responsibility:** Informal peer trainer and experienced claims processing resource. Responsibilities involved direct procedural instruction, hands-on demonstrations, troubleshooting, and knowledge transfer, without a formal supervisory title.
+
+**Transferable competencies:** Employee onboarding support, hands-on training, procedural instruction, knowledge transfer, technical troubleshooting, peer mentoring, problem-solving, and cross-team collaboration.
+
+**Resume tailoring guidance:** This experience can support positions involving training coordination, onboarding support, operations assistance, quality assurance, and technical process support. Do not characterize it as management of a formal training program or independently authorized claims reassignment unless separately confirmed.
+
+#### 7. Communication and Cross-Team Coordination
+
+- Communicated regularly with managers regarding processing questions, unusual codes, and unresolved claims.
+- Referred or escalated claims to appropriate individuals or teams when additional authority or expertise was required.
+- Collaborated with coworkers to resolve processing questions and share operational knowledge.
+- Communicated complex procedural information to newer employees.
+- Sought clarification when necessary to ensure work was performed accurately.
+
+#### 8. Professional Initiative and Continuous Learning
+
+- Proactively requested clarification and additional instruction when unfamiliar with processing requirements.
+- Pursued a stronger understanding of claims procedures rather than relying on assumptions when handling unfamiliar situations.
+- Expanded working knowledge into more complex areas, including pricing-related processing and OHI coordination.
+- Applied accumulated experience to assist coworkers and support team knowledge-sharing.
+- Demonstrated initiative in identifying knowledge gaps and seeking the information necessary to perform work correctly.
+
+#### Demonstrated Professional Competencies
+
+**Operations and administration:** Healthcare claims processing, workflow execution, case handling, deferral management, issue escalation, operational support.
+
+**Analytical and technical:** Claims research, information verification, mathematical calculations, discrepancy investigation, pricing-related processing, coordination of benefits.
+
+**Quality and compliance:** SOP adherence, self-review, quality assurance, accuracy verification, procedural consistency.
+
+**Training and collaboration:** Peer mentoring, new employee assistance, procedural instruction, knowledge-sharing, management communication.
+
+**Problem-solving:** Unfamiliar code investigation, exception handling, independent research, escalation decisions, identifying and resolving information inconsistencies.
+
+**Professional strengths:** Attention to detail, independent learning, accountability, adaptability, communication, initiative, and technical proficiency.
+
+#### Important Instructions for Resume Tailoring
+
+- Do not characterize this position as basic data entry alone. The work also involved research, calculations, claims investigation, quality assurance, and exception handling.
+- Emphasize procedural accuracy, research, and analytical problem-solving when tailoring for analyst positions.
+- Emphasize processing workflows, issue escalation, documentation, and quality compliance when tailoring for operations positions.
+- Emphasize informal employee training, communication, and procedural guidance when tailoring for onboarding or training coordination positions.
+- Distinguish between independently processing claims and matters requiring management approval or escalation.
+- Do not claim formal supervisory authority, official training responsibilities, or project management ownership without additional evidence.
+- Do not invent claim volumes, quality scores, productivity percentages, financial savings, system names, or performance metrics.
+- Do not imply responsibility for designing insurance pricing methodologies or establishing claims policies.
+- Do not disclose confidential patient or healthcare information.
 
 #### Scope and tailoring guidance
 
@@ -65,41 +143,17 @@ Location: Remote
 - Reviewed claim data for missing, inconsistent, or incorrect information
 - Maintained structured documentation and standardized workflows
 
-### Systems, Tools, and Information Handled
-
-- Systems/tools used:
-- Types of information handled:
-- Claim codes, deferral codes, eligibility information, policy rules, provider/member details, or other data:
-- Any payer portals, internal systems, spreadsheets, queues, dashboards, or quality tools:
-
-### People and Communication
-
-- Teams or departments interacted with:
-- Communication channels used:
-- Escalation process:
-- Any patient/member, provider, supervisor, trainer, or peer communication:
-
-### Compliance, Accuracy, and Quality
-
-- Accuracy standards:
-- Quality checks:
-- Compliance rules followed:
-- Documentation requirements:
-- Production goals or quotas:
-
 ### Problems Solved / Examples
 
 - Noticed a recurring deferred-claims code on otherwise valid claims
 - Escalated the pattern
 - Manager investigated and found a system issue
 - Deferred claims later decreased by about 20%
-- Other patterns, errors, bottlenecks, or workflow issues noticed:
 
 ### Training / Leadership
 
 - Supported onboarding and training of new team members
 - Reinforced standardized processes and accuracy in claims handling
-- Any mentoring, shadowing, feedback, or documentation created:
 
 ### Keywords This Role Can Support
 
@@ -125,30 +179,80 @@ Location: Remote
 
 ## Transportation Security Officer | Department of Homeland Security
 
-### Expanded TSA responsibilities — confirmed November 10, 2026
+#### Professional Experience Overview
 
-Source: `profile/tsa-experience-reference.md`, the user's complete supplied overview. For future tailoring only; do not regenerate existing application materials.
+Performed transportation security screening and passenger-facing operational responsibilities in an airport environment. In addition to standard screening duties, supported checkpoint operations through lane coordination, workforce rotations, communication with leadership, and employee training.
 
-#### Checkpoint coordination and communication
+Participated in training and evaluating personnel according to established Standard Operating Procedures (SOPs), documenting trainee development and coordinating with supervisors and training personnel throughout the training process.
 
-- Provided passengers with information, instructions, and assistance during screening operations.
-- Coordinated lane operations, staffing needs, and workforce rotations with supervisors and leads; helped organize rotations to maintain coverage.
-- At times took responsibility for lane rotations when designated leadership or other personnel were unavailable; communicated changing conditions and operational needs to leadership.
-- Worked with passengers, coworkers, leads, supervisors, and training personnel and relayed updates across these groups.
+#### 1. Checkpoint Operations and Coordination
 
-#### Training and development
+- Conducted daily passenger-facing operations, providing information, instructions, and assistance while supporting security screening procedures.
+- Coordinated with supervisors and lead personnel regarding checkpoint lane operations, staffing needs, and workforce rotations.
+- Assisted with organizing personnel rotations to maintain operational coverage across checkpoint positions.
+- At times, took responsibility for coordinating lane rotations when designated leadership or other personnel were unavailable.
+- Communicated operational needs and changing lane circumstances to appropriate leadership.
 
-- Demonstrated approved procedures and provided hands-on instruction under established SOPs.
-- Observed trainee performance, monitored development from initial instruction toward final evaluation, and identified areas needing more practice.
-- Provided instructional feedback, explained expectations, and ensured trainees reviewed and understood relevant SOPs.
+#### 2. Employee Training and Development
 
-#### Documentation, scheduling, and approvals
+- Demonstrated approved screening procedures and operational practices in accordance with established SOPs.
+- Provided hands-on instruction to trainees, explaining procedures, expectations, and operational requirements.
+- Observed and evaluated trainees as they practiced assigned procedures.
+- Monitored trainee progress throughout the training period, from initial instruction through readiness for final evaluation.
+- Identified areas requiring additional training or practice based on observed performance.
+- Ensured trainees reviewed and understood relevant SOPs during their development.
 
-- Maintained individual trainee progress records and documented performance as training activities were completed.
-- Prepared progress reports and coordinated documentation and updates with training personnel.
-- Coordinated practical instruction and assessment schedules around operational requirements and personnel availability; communicated testing arrangements and readiness to supervisors.
-- Obtained required supervisory review/authorization and followed up on documentation and approvals before completion of relevant training or certification processes.
-- Supported trainees' transition from supervised instruction toward independent work.
+#### 3. Training Documentation and Reporting
+
+- Maintained records of individual trainee progress throughout the training process.
+- Documented trainee performance and development as training activities were completed.
+- Prepared and communicated trainee progress reports to appropriate training personnel.
+- Coordinated with the training department to provide relevant documentation and updates.
+- Supported the review of trainee readiness by documenting observations and progress toward required competencies.
+
+#### 4. Training Scheduling and Assessment Coordination
+
+- Coordinated training schedules and arranged appropriate days for practical instruction or assessments.
+- Communicated with relevant personnel regarding training availability and testing arrangements.
+- Helped organize training activities around operational requirements and personnel availability.
+- Coordinated with supervisors regarding trainee readiness and the scheduling of necessary evaluations.
+
+#### 5. Supervisory Communication and Certification Processes
+
+- Communicated trainee performance and readiness assessments to supervisors.
+- Obtained required supervisory review or authorization before trainees could complete the relevant training or certification process.
+- Coordinated with supervisors and training personnel to ensure training documentation and required approvals were addressed.
+- Supported the transition of trainees from supervised instruction toward independent performance of assigned responsibilities.
+
+**Authority clarification:** Participated in training, observation, documentation, and readiness recommendations. Final certification or authorization required the appropriate supervisory approval; do not describe this experience as independently certifying employees.
+
+#### 6. Communication and Operational Collaboration
+
+- Maintained regular communication with passengers, coworkers, leads, supervisors, and training personnel.
+- Relayed operational updates and staffing or lane coordination needs.
+- Collaborated with leadership and coworkers to maintain checkpoint operations.
+- Provided instructional feedback and communicated performance expectations to trainees.
+
+#### Demonstrated Professional Competencies
+
+**Operations and coordination:** Checkpoint operations, workforce rotation coordination, staffing coverage, operational communication, task organization.
+
+**Training and development:** Employee training, procedural demonstrations, competency observation, progress monitoring, trainee feedback.
+
+**Administrative and documentation:** Training records, progress reports, training coordination, assessment scheduling, documentation follow-through.
+
+**Compliance and quality:** SOP adherence, procedural consistency, training requirements, supervisory approvals.
+
+**Interpersonal skills:** Passenger communication, cross-team collaboration, instructional communication, adaptability, leadership initiative.
+
+#### Important Instructions for Resume Tailoring
+
+- This experience includes substantial employee training coordination and operational support in addition to security screening.
+- Highlight these responsibilities when relevant to onboarding, training coordination, administrative operations, workforce scheduling, or operational support positions.
+- Do not imply formal management authority or independent certification approval.
+- Do not invent the number of trainees, training completion rates, performance metrics, or systems used.
+- Do not disclose sensitive or nonpublic security procedures.
+- Preserve the distinction between independently performing coordination activities and responsibilities requiring supervisory authorization.
 
 #### Scope and future use
 
@@ -173,13 +277,6 @@ Location: New York, NY
 - Oversaw screening lane operations and supported passenger flow
 - Documented incidents and irregularities for operational follow-up
 
-### Systems, Tools, and Information Handled
-
-- Equipment or systems used:
-- Documentation/reporting systems:
-- Types of incidents or irregularities documented:
-- Types of operational data or performance information tracked:
-
 ### People and Communication
 
 - Communicated with travelers, officers, supervisors, and other airport staff
@@ -187,27 +284,17 @@ Location: New York, NY
 - Helped manage frustration, confusion, delays, or high-stress situations
 - Coordinated with team members during equipment disruptions or lane changes
 
-### Compliance, Accuracy, and Quality
-
-- Security procedures followed:
-- Safety/compliance standards:
-- Documentation expectations:
-- Performance expectations:
-- Examples of accuracy or attention to detail:
-
 ### Problems Solved / Examples
 
 - During equipment disruptions, suggested moving part of the team to an unoccupied lane to keep passengers moving
 - Helped maintain throughput and reduce passenger delays
 - The approach later became more common during busy periods
-- Other examples of de-escalation, workflow fixes, service recovery, or real-time judgment:
 
 ### Training / Leadership
 
 - Mentored and evaluated new officers
 - Created performance reports to assess readiness
 - Helped reinforce procedure, professionalism, and operational standards
-- Any coaching, informal leadership, or shift/team coordination:
 
 ### Keywords This Role Can Support
 
@@ -297,26 +384,11 @@ Location: New York, NY
 - Led math instruction for a 6th grade classroom
 - Adapted support strategies based on student performance and engagement
 
-### Systems, Tools, and Information Handled
-
-- Systems/tools used:
-- Student data tracked:
-- Attendance, behavior, academic progress, assessments, or engagement information:
-- Reports, spreadsheets, dashboards, or school systems:
-
 ### People and Communication
 
 - Communicated with students, teachers, AmeriCorps team members, and program staff
 - Supported students individually and in groups
 - Coordinated daily program activities
-- Any parent/family, school staff, or community communication:
-
-### Compliance, Accuracy, and Quality
-
-- Student data privacy or documentation expectations:
-- Attendance/behavior tracking requirements:
-- Program reporting standards:
-- Examples of accuracy or follow-through:
 
 ### Problems Solved / Examples
 
@@ -326,14 +398,12 @@ Location: New York, NY
 - Organized and delegated planning responsibilities, including flyer creation, event-information distribution, and movie selection; collaborated on communications and preparation.
 - Latest clarification (November 10, 2026): attendance, outcomes, and additional logistics remain unverified. Do not claim successful execution, positive feedback, or increased engagement without supporting information. Earlier notes about turnout and enjoyment are superseded by this clarification.
 - Tailoring relevance: initiative, event coordination, scheduling, logistics, task delegation, cross-group communication, contingency planning, adaptability, creative problem-solving, and teamwork. Suitable for administrative coordination, operations support, event coordination, and program assistance.
-- Other examples of adaptability, student support, event planning, or engagement:
 
 ### Training / Leadership
 
 - Led math instruction
 - Supported classroom routines
 - Helped coordinate team communication
-- Any mentoring, tutoring, lesson planning, or peer leadership:
 
 ### Keywords This Role Can Support
 
@@ -358,17 +428,81 @@ Location: New York, NY
 
 ## Enumerator | U.S. Census Bureau
 
-### Expanded Census responsibilities — confirmed November 10, 2026
+#### Professional Experience Overview
 
-Complete user-provided source: `profile/census-experience-reference.md`. For future tailoring only.
+Performed field-based data collection for the U.S. Census Bureau, visiting assigned residential addresses to gather population and household information.
 
-- Independently visited assigned residential addresses to collect population and household information under established Census interview, confidentiality, and field-safety procedures.
-- Recorded PII, household responses, case information, and relevant observations using a government-issued mobile device. Exact device model and software name are not specified.
-- Explained Census participation and how population information informs public funding and community planning; distributed information about online completion.
-- Addressed concerns about personal information and adapted communication to skeptical, frustrated, reluctant, or uncooperative residents while maintaining professionalism.
-- Conducted authorized proxy interviews with eligible alternative respondents, including neighbors, when residents were unavailable, had moved, or household information was incomplete. Recorded alternative-source information according to Census procedures.
-- Documented potentially unsafe situations and hostile interactions; flagged safety concerns in the collection system for enumerators making subsequent visits and recorded circumstances affecting future contact attempts.
-- Managed assigned field visits independently, adapting to incomplete information and changing field conditions while following required procedures.
+Communicated directly with residents, explained the purpose and importance of Census participation, recorded responses using government-issued mobile technology, and documented relevant field observations.
+
+Worked independently while following established Census procedures for data collection, confidentiality, respondent interactions, and field safety.
+
+#### 1. Field Data Collection
+
+- Visited assigned residential addresses to conduct Census interviews and gather household information.
+- Collected and recorded personally identifiable information (PII) and other required Census responses using a government-issued mobile device.
+- Followed established data collection procedures while documenting respondent information.
+- Recorded available information for assigned cases and identified situations where additional information was needed.
+- Distributed information explaining how residents could complete the Census online.
+
+#### 2. Public Communication and Respondent Engagement
+
+- Communicated directly with residents from a variety of backgrounds to request participation in Census interviews.
+- Explained the purpose of Census data collection and how population information informs public funding and community planning.
+- Addressed concerns from individuals who were reluctant to provide personal information.
+- Used clear explanations and interpersonal communication to encourage participation and build trust.
+- Adapted communication approaches when interacting with skeptical, frustrated, or uncooperative individuals.
+
+#### 3. Data Documentation and Recordkeeping
+
+- Entered household responses into a government-issued tablet or mobile data collection system.
+- Documented interview information and relevant observations associated with assigned residential cases.
+- Maintained records of information collected through direct interviews or authorized alternative sources.
+- Followed required procedures for handling confidential respondent information.
+
+#### 4. Alternative Information Collection and Proxy Interviews
+
+- Conducted authorized proxy interviews when information could not be obtained directly from the assigned household.
+- Contacted eligible alternative respondents, such as neighbors, to gather available information about a designated residence.
+- Used proxy interviews in situations involving unavailable residents, recent moves, or incomplete household information.
+- Recorded information obtained from alternative sources according to Census procedures.
+
+#### 5. Field Safety and Operational Documentation
+
+- Identified and documented potentially unsafe field situations, including hostile or belligerent respondent interactions.
+- Flagged relevant safety concerns in the field data collection system to inform enumerators who might subsequently visit the same location.
+- Documented circumstances that could affect future attempts to contact residents.
+- Maintained professional conduct when interacting with difficult or uncooperative respondents.
+
+#### 6. Independent Fieldwork and Accountability
+
+- Completed assigned residential visits independently.
+- Managed interactions with respondents while following required interview and documentation procedures.
+- Adapted to varying field circumstances, including unavailable residents, incomplete information, and difficult interactions.
+- Followed established requirements for completing assigned Census activities.
+
+#### Demonstrated Professional Competencies
+
+**Data and documentation:** Field data collection, mobile data entry, recordkeeping, information gathering, confidential data handling.
+
+**Communication:** Public engagement, active listening, explaining complex information, addressing concerns, interpersonal communication.
+
+**Field operations:** Independent assignments, procedural compliance, proxy interviews, situational awareness, safety reporting.
+
+**Problem-solving:** Respondent reluctance, incomplete information, alternative data collection methods, adapting to field conditions.
+
+**Professional skills:** Accountability, professionalism, discretion, patience, attention to detail, adaptability.
+
+#### Important Instructions for Resume Tailoring
+
+- This position involved direct field data collection and respondent engagement, not formal data analysis.
+- Emphasize data accuracy, documentation, confidentiality, and communication when relevant.
+- Highlight the ability to explain the purpose of data collection and encourage participation among reluctant respondents.
+- Recognize safety documentation and proxy interviews as additional operational responsibilities.
+- Do not claim responsibility for analyzing Census datasets, designing surveys, managing enumerator teams, or supervising field operations.
+- Do not invent response rates, number of households visited, geographic coverage, or performance metrics.
+- Do not disclose respondent information or confidential Census records.
+
+Complete user-provided source: `profile/experience-library.md`. For future tailoring only.
 
 Verified strengths: field data collection, mobile data entry, recordkeeping, confidential PII handling, public engagement, active listening, explaining information, respondent engagement, proxy interviewing, safety reporting, independent work, accountability, patience, discretion, and adaptability.
 
@@ -390,37 +524,16 @@ Location: New York, NY
 - Identified missing or inconsistent information
 - Resolved data gaps and maintained structured documentation
 
-### Systems, Tools, and Information Handled
-
-- Census device/app/system used:
-- Types of information collected:
-- Documentation or verification process:
-- Any maps, case lists, addresses, forms, or digital records:
-
 ### People and Communication
 
 - Interviewed community members
 - Explained purpose and process clearly
 - Built trust quickly with people who may have been busy, cautious, or confused
-- Handled refusals, unavailable households, or language/access issues:
-
-### Compliance, Accuracy, and Quality
-
-- Confidentiality requirements:
-- Data accuracy standards:
-- Documentation expectations:
-- Follow-up rules:
 
 ### Problems Solved / Examples
 
 - Resolved missing or inconsistent responses
 - Applied problem-solving to complete cases accurately
-- Other examples of persistence, communication, or accuracy:
-
-### Training / Leadership
-
-- Any training completed:
-- Any peer support or field coordination:
 
 ### Keywords This Role Can Support
 

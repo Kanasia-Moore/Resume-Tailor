@@ -22,10 +22,10 @@ The assistant can help you:
 - `data/job_links.csv`: optional application links for the Playwright assistant.
 - `data/job_tracker.csv`: application assistant activity log.
 - `data/master_resume.yaml`: synchronized verified facts used to regenerate master JSON.
-- `profile/profile.md`: your reusable career background.
-- `profile/experience-library.md`: deeper role-by-role notes used to tailor resumes, cover letters, application answers, and interviews.
+- `profile/profile.md`: career background, strengths, interests, and demonstrated versus developing capabilities.
+- `profile/experience-library.md`: consolidated job evidence, detailed responsibilities, examples, and authority limits; replaces separate employer reference files.
 - `profile/voice-and-answer-style.md`: examples and rules for keeping applications sounding like you.
-- `projects/`: project evidence that can become resume bullets, cover-letter examples, application answers, and interview stories.
+- `profile/projects/`: project evidence that can become resume bullets, cover-letter examples, application answers, and interview stories.
 - `config/ats-tailoring-rules.md`: ATS-safe formatting and tailoring rules.
 - `config/job-searches.md`: saved searches for analyst roles you want.
 - `jobs/`: saved job descriptions.
@@ -49,11 +49,11 @@ The repository is for the core agent and reusable personal sources. Keep it priv
 | `data/master_resume.json`, `data/master_resume.yaml` | Verified resume facts and the complete dynamically selected project library |
 | `data/original_resume.pdf` | Original user-supplied parsing input and hyperlink reference; this is not a generated application resume |
 | `data/applicant_profile.json` | Approved identity/link fields for browser assistance; no credentials |
-| `profile/`, `projects/` | Reusable career facts, voice, experience evidence, and analytical project evidence |
+| `profile/`, `profile/projects/` | Reusable career facts, voice, experience evidence, and analytical project evidence |
 | `.gitignore`, this README, `data/README.md` | Exclusion rules, audit, and setup instructions |
 | `Applications/.gitkeep`, `jobs/.gitkeep` | Preserve required empty working directories |
 
-The audited selection is 36 existing files. `Applications/` and `jobs/` contain only their placeholders in the portable copy. `output/` and runtime tracker files are created by existing commands when needed, so they need no placeholder.
+The source files are organized by purpose rather than a fixed file count. `Applications/` and `jobs/` contain only their placeholders in the portable copy. `output/` and runtime tracker files are created by existing commands when needed, so they need no placeholder.
 
 | Keep local; exclude from the snapshot | Examples |
 |---|---|
@@ -176,7 +176,7 @@ You do not need to make it perfect. Rough notes are useful. Codex can ask follow
 For projects, copy:
 
 ```text
-projects/project-evidence-template.md
+profile/projects/project-evidence-template.md
 ```
 
 into a new project file, then add links, context, tools, analysis, recommendations, and results.
@@ -405,7 +405,7 @@ The browser assistant is designed for review-first applying. It can open the app
 
 The Playwright application assistant reads `data/applicant_profile.json`, fills only safe repeatable fields, uploads the selected resume PDF when it finds a resume/CV upload field, flags custom or sensitive questions for manual review, pauses before submission, and logs activity in `data/job_tracker.csv`. It does not store or request phone numbers, passwords, SSN, date of birth, street address, demographic responses, disability status, veteran status, legal attestations, or other fields requiring personal judgment.
 
-The resume-as-code layer uses `data/master_resume.json` to reduce hallucinations. If a tool, degree, job, project, URL, or metric is not in the master resume, `profile/`, `projects/`, or a direct user update, the agent should not claim it.
+The resume-as-code layer uses `data/master_resume.json` to reduce hallucinations. If a tool, degree, job, project, URL, or metric is not in the master resume, `profile/`, `profile/projects/`, or a direct user update, the agent should not claim it.
 
 `data/master_resume.json` is a resume content library. Add new projects there without deleting older projects. The tailoring step ranks the project library for the target job, marks selected projects with `included: true`, and keeps unselected projects in `data/tailored_resume.json` with `included: false`.
 
