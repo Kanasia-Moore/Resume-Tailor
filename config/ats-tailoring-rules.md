@@ -158,3 +158,8 @@ Project ranking uses prioritized requirements and supported capabilities. Keep a
 ## Employer-needs reasoning
 
 Before tailoring, separate the posting's explicit objectives and responsibilities from reasonable inferences. Do not invent a specific internal failure, vacancy cause, or performance target. Rank verified experience and projects by how they support those needs, explaining the connection rather than merely matching keywords. Keep authority limits, shared outcomes, simulations, and developing skills clear. Preserve effective existing wording. The approved example in `templates/approved-reference/` illustrates this approach; it does not replace the master profile or require its specific examples in every application.
+
+
+## Confirmed summary preference   November 18, 2026
+
+Use only one or two strengths in the summary opening. Do not stack three descriptors such as "detail-oriented problem-solver and clear communicator." This is a limit on stacked strengths, not a request to shorten the overall summary. Preserve useful context about professional experience, studies, relevant capabilities, and contribution. Do not redo existing materials solely to apply this preference unless requested.
