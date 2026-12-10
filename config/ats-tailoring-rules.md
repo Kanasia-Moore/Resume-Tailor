@@ -142,6 +142,17 @@ The goal is not to maximize keyword density. The goal is to determine how well K
 
 ## Guardrails
 
+### Standing tailoring requirements (confirmed December 2, 2026)
+
+- Prioritize ATS compatibility while maintaining factual accuracy and natural, professional language. Improve discoverability and communicate verified qualifications without inflating candidacy.
+- Identify relevant job-description keywords, technical skills, competencies, and responsibilities; match them against verified professional experience, education, skills, and portfolio projects before editing.
+- Incorporate relevant terminology only where it accurately reflects existing evidence. Never fabricate qualifications, responsibilities, accomplishments, metrics, certifications, or technical proficiency.
+- Clearly distinguish professional experience from academic and independent portfolio projects; retain guided-project, simulation, proposed-outcome, and in-progress labels where applicable.
+- Flag unmet requirements explicitly rather than disguising them. Distinguish confirmed gaps from requirements needing clarification.
+- Preserve the established resume structure and ensure the exported document remains ATS-readable.
+- After every resume revision, provide a brief user-facing summary of changes made and remaining keyword or qualification gaps. Distinguish missing wording for supported experience from missing experience; do not insert unsupported keywords to close a gap. State when no additional gaps were identified.
+- These standing instructions do not authorize rewriting previously generated applications without a request.
+
 - Never invent completed degrees, job titles, companies, tools, certifications, metrics, or project outcomes.
 - Mark unfinished projects as in progress.
 - If a role requires a missing skill, name it as a gap or learning target instead of claiming it.
