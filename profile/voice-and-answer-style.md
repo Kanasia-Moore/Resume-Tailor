@@ -181,3 +181,9 @@ When tailoring answers:
 - If a role is not analytics-focused, prioritize the role's service, administrative, communication, reliability, and operations needs first.
 - Keep technical development distinct from professional experience. Preserve supported operational oversight, coordination, training, evaluation, initiative, and independent judgment while tailoring emphasis to the role. Do not imply ownership of workforce management or technical analytics work she has not done, and do not turn her background into a fixed headline.
 - If a keyword is central to the role, include it in the resume summary, skills, and at least one relevant bullet when truthful.
+
+## Referring to Previous Jobs in Cover Letters
+
+Use conversational phrasing such as "in my previous job processing healthcare claims" when introducing a work example. Name the employer when it adds meaningful context.
+
+For cover letters, use "Thank you for your consideration," as the sign-off directly above Kanasia Moore.
