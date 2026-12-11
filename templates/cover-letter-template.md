@@ -40,6 +40,8 @@ Sentence-opening preference (saved December 10, 2026, from the user's Stripe cov
 
 Use "Thank you for your consideration," followed by Kanasia Moore as the sign-off instead of "Sincerely." Keep a natural final body sentence expressing interest in further discussion, and avoid repeating a thank-you in the body.
 
+For cover letter PDFs, use 10 pt body text with 15 pt line spacing and 16 pt of additional space between paragraphs. Use a Markdown hard line break (two trailing spaces) after the sign-off so Kanasia Moore appears on the next line with normal line spacing.
+
 Personable but professional; confident without exaggeration; thoughtful, articulate, curious, and motivated; warm without becoming informal or overly emotional. Follow established voice preferences. Avoid corporate cliches, buzzwords, exaggerated enthusiasm, generic claims of passion or hard work, and overly polished or robotic phrasing.
 
 The current approved reference is `templates/approved-reference/cover-letter.md`. Its warm opening and integrated evidence-led narrative supersede the earlier structure; adapt rather than copy its wording.

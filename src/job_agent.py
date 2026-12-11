@@ -1163,16 +1163,25 @@ def export_pdf(markdown_file: Path, output: Path | None = None) -> None:
     html_text = markdown_lib.markdown(text)
     soup = BeautifulSoup(html_text, "html.parser")
     styles = getSampleStyleSheet()
+    is_cover_letter = "cover-letter" in markdown_file.stem
+    if is_cover_letter:
+        styles["BodyText"].leading = 15
     story = []
     for element in soup.find_all(["h1", "h2", "h3", "p", "li"]):
-        content = element.get_text(" ", strip=True)
+        for text_node in element.find_all(string=True):
+            text_node.replace_with(" ".join(text_node.split()))
+        for line_break in element.find_all("br"):
+            line_break.replace_with("\n")
+        content = element.get_text(" ", strip=False).strip()
         if not content:
             continue
         style_name = {"h1": "Title", "h2": "Heading2", "h3": "Heading3"}.get(element.name, "BodyText")
         if element.name == "li":
             content = f"- {content}"
-        story.append(Paragraph(content.replace("&", "&amp;"), styles[style_name]))
-        story.append(Spacer(1, 8))
+        lines = content.splitlines()
+        paragraph = "<br/>".join(line.strip().replace("&", "&amp;") for line in lines if line.strip())
+        story.append(Paragraph(paragraph, styles[style_name]))
+        story.append(Spacer(1, 10 if is_cover_letter else 8))
     doc = SimpleDocTemplate(str(output), pagesize=LETTER, title=markdown_file.stem)
     doc.build(story)
     console.print(f"[green]Exported PDF:[/green] {output}")
