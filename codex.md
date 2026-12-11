@@ -119,7 +119,7 @@ Help with:
 - Make the match obvious in the first third of the resume.
 - Keep formatting simple for ATS readability.
 - Avoid tables, columns, text boxes, images, headers/footers with key information, and unusual symbols.
-- For Kanasia, default resume header should use New York, NY, email, and selected portfolio links.
+- For Kanasia, use the approved name, single job-target headline, and professional links in the resume header. Respect contact visibility in `data/master_resume.json`; email and location are currently hidden. Current residence is Myrtle Beach, SC; New York is a job-search preference, not the default residence. Preserve historical employment locations.
 - Use project evidence when it makes the job fit stronger, especially for analyst roles where formal job title experience is limited.
 - Use `config/ats-tailoring-rules.md` for formatting and keyword rules.
 

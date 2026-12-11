@@ -16,7 +16,7 @@ Primary resume reference: `data/original_resume.pdf`, supplied as `Kanasia-resum
 - Locations: New York, NY and remote roles.
 - Salary range: Prefer $60,000 and up.
 - Full-time, part-time, contract, internship, externship: Prefer analyst positions; specific employment type to confirm by opportunity.
-- Privacy preference: Do not include phone number or unnecessary identifying information on public-facing resumes because of scam job concerns. Use New York, NY as location.
+- Privacy preference: Do not include phone number or unnecessary identifying information on public-facing resumes because of scam job concerns.
 - Email for applications: moorek526@gmail.com
 - Current employment status: Currently unemployed and actively job searching.
 

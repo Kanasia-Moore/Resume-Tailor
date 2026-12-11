@@ -33,7 +33,6 @@ Use these rules when creating resumes and application materials.
 ## Formatting Safety
 
 - Use standard fonts when generating designed documents: Calibri, Arial, or Tahoma.
-- Use 10-12 pt body text and 14-16 pt bold section headings.
 - Use uniform margins around 0.7-1.0 inch.
 - Avoid tables, text boxes, columns, icons, rating bars, timelines, and skill bubbles.
 - Avoid headers/footers for important contact information.

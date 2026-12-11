@@ -36,6 +36,8 @@ Use a flexible paragraph structure and no fixed word-count target. Prefer one pa
 
 ## Voice
 
+Sentence-opening preference (saved December 10, 2026, from the user's Stripe cover-letter feedback): vary sentence openings, especially in the opening paragraph. Avoid consecutive or excessive sentences starting with "I," "I am," or "I would." Keep first person where natural and retain a warm personal voice; do not replace it with awkward passive constructions or remove useful evidence merely to reduce pronouns. This is a style preference, not a ban on "I" or a request to shorten the letter. Apply to future drafting and requested revisions; do not automatically rewrite previous application materials.
+
 Use "Thank you for your consideration," followed by Kanasia Moore as the sign-off instead of "Sincerely." Keep a natural final body sentence expressing interest in further discussion, and avoid repeating a thank-you in the body.
 
 Personable but professional; confident without exaggeration; thoughtful, articulate, curious, and motivated; warm without becoming informal or overly emotional. Follow established voice preferences. Avoid corporate cliches, buzzwords, exaggerated enthusiasm, generic claims of passion or hard work, and overly polished or robotic phrasing.

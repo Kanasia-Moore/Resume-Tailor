@@ -25,6 +25,8 @@ Lead tailored summaries with one or two relevant, demonstrated professional qual
 
 ## Cover Letter Standard
 
+- Vary cover-letter sentence openings, particularly in the first paragraph. Avoid consecutive or excessive sentences beginning with "I," "I am," or "I would," while retaining natural first-person language and warmth. This preference comes from the Stripe cover-letter correction and was saved December 10, 2026. It does not mean banning "I," shortening the letter, or rewriting previous applications without a request.
+
 - Omit availability and work-location logistics from cover letters: start dates, hours, in-person availability, and relocation arrangements belong in application answers or interviews unless explicitly requested in the letter. Keep the focus on motivation, evidence, and contribution.
 
 - Preferred sign-off: "Thank you for your consideration," followed by Kanasia Moore. Replace "Sincerely" and move any duplicate body thank-you into this sign-off; preserve a natural final sentence inviting further discussion.
