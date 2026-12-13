@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from resume_layout import DEFAULT_CSS, DEFAULT_TEMPLATE, render_tailored
+from resume_layout import ATS_CSS, ATS_TEMPLATE, DEFAULT_CSS, DEFAULT_TEMPLATE, render_tailored
 from validate_resume import (
     DEFAULT_HTML, DEFAULT_MASTER, DEFAULT_PDF, DEFAULT_REPORT, DEFAULT_TAILORED,
     OUTPUT_DIR, read_json, validate, write_hyperlink_report,
@@ -48,8 +48,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Render tailored resume JSON to HTML and PDF.")
     parser.add_argument("--master", type=Path, default=DEFAULT_MASTER)
     parser.add_argument("--tailored", type=Path, default=DEFAULT_TAILORED)
-    parser.add_argument("--template", type=Path, default=DEFAULT_TEMPLATE)
-    parser.add_argument("--css", type=Path, default=DEFAULT_CSS)
+    parser.add_argument("--layout", choices=("standard", "ats"), default="standard")
+    parser.add_argument("--template", type=Path)
+    parser.add_argument("--css", type=Path)
     parser.add_argument("--html", type=Path, default=DEFAULT_HTML)
     parser.add_argument("--pdf", type=Path, default=DEFAULT_PDF)
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
@@ -62,7 +63,9 @@ def main() -> None:
             print(f"ERROR: {error}")
         raise SystemExit(1)
 
-    html_path = write_html(args.tailored, args.template, args.css, args.html, master_path=args.master)
+    template = args.template or (ATS_TEMPLATE if args.layout == "ats" else DEFAULT_TEMPLATE)
+    css = args.css or (ATS_CSS if template.resolve() == ATS_TEMPLATE else DEFAULT_CSS)
+    html_path = write_html(args.tailored, template, css, args.html, master_path=args.master)
     write_hyperlink_report(args.master, args.tailored, args.report, html_path)
 
     html_errors = validate(args.master, args.tailored, html_path)

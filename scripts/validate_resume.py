@@ -201,11 +201,17 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
     errors.extend(check_no_disallowed_contact_fields(tailored))
 
     if html_path and html_path.exists():
+        from bs4 import BeautifulSoup
+
         html = html_path.read_text(encoding="utf-8")
-        headings = ["Professional Summary", "Professional Experience", "Education"]
-        if any(tailored["skills"].get(category) for category in REQUIRED_SKILL_CATEGORIES[1:]):
-            headings.append("Technical Skills")
-        headings.extend(["Featured Projects", "Strengths"])
+        document = BeautifulSoup(html, "html.parser")
+        if document.select_one("header.resume-header"):
+            headings = ["Technical Skills", "Featured Projects", "Professional Experience", "Education"]
+        else:
+            headings = ["Professional Summary", "Professional Experience", "Education"]
+            if any(tailored["skills"].get(category) for category in REQUIRED_SKILL_CATEGORIES[1:]):
+                headings.append("Technical Skills")
+            headings.extend(["Featured Projects", "Strengths"])
         positions = [html.find(f"<h2>{heading}</h2>") for heading in headings]
         if -1 in positions or positions != sorted(positions):
             errors.append("Rendered sections are missing or out of order: " + ", ".join(headings) + ".")
@@ -221,16 +227,14 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
             if expected not in html and escaped_expected not in html:
                 errors.append(f"HTML missing anchor for URL: {url}")
         blocked_pattern = r"\b(?:" + "|".join(re.escape(term) for term in DISALLOWED_CONTACT_KEYS) + r")\b"
-        from bs4 import BeautifulSoup
-
-        document = BeautifulSoup(html, "html.parser")
         header = document.find("header")
         if header and re.search(blocked_pattern, header.get_text(" ", strip=True), flags=re.I):
             errors.append("HTML contains a disallowed contact label.")
         if any(item.get("role") == "Enumerator" and item.get("organization") == "U.S. Census Bureau"
                for item in master.get("professional_experience", [])):
             census = next((entry for entry in document.select(".entry")
-                           if entry.select_one(".entry-heading strong").get_text(strip=True) == "Enumerator"
+                           if (role := entry.select_one(".entry-heading strong"))
+                           and role.get_text(strip=True) == "Enumerator"
                            and "U.S. Census Bureau" in entry.get_text()), None)
             bullets = {li.get_text(strip=True) for li in census.select("li")} - {""} if census else set()
             if len(bullets) < 2:

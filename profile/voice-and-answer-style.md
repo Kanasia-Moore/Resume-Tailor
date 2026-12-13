@@ -25,10 +25,9 @@ Lead tailored summaries with one or two relevant, demonstrated professional qual
 
 ## Cover Letter Standard
 
-- Follow `templates/cover-letter-template.md` and the approved HTC example in `templates/approved-reference/cover-letter.md` for every future cover letter.
-- Introduce the role and relevant interests briefly. Demonstrate capabilities through verified experience and completed projects, then connect them to the employer's work in the closing body paragraph. Adjust the balance of employment and portfolio evidence to the role.
-- Use a direct, conversational first-person voice and meaningful verified results. For internships, pair contribution with learning. For regular employment, lead with contribution.
-- Keep internal analysis and availability or relocation details out of the letter unless the user requests those details. The default close is "Thank you for your time and consideration." followed by Kanasia Moore.
+- Follow `templates/cover-letter-template.md` and the approved HTC example in `templates/approved-reference/cover-letter.md`. Use Introduce, Demonstrate, Connect. Adapt the balance of verified work and projects to the role.
+- Use natural first person, varied sentence openings, and conversational phrasing when introducing past jobs.
+- Keep internal analysis and availability or relocation details out of the letter unless requested.
 
 ## Voice Principles
 
@@ -162,9 +161,3 @@ When tailoring answers:
 - If a role is not analytics-focused, prioritize the role's service, administrative, communication, reliability, and operations needs first.
 - Keep technical development distinct from professional experience. Preserve supported operational oversight, coordination, training, evaluation, initiative, and independent judgment while tailoring emphasis to the role. Do not imply ownership of workforce management or technical analytics work she has not done, and do not turn her background into a fixed headline.
 - If a keyword is central to the role, include it in the resume summary, skills, and at least one relevant bullet when truthful.
-
-## Referring to Previous Jobs in Cover Letters
-
-Use conversational phrasing such as "in my previous job processing healthcare claims" when introducing a work example. Name the employer when it adds meaningful context.
-
-Use the sign-off in the approved cover letter writing guide.

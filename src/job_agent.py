@@ -1122,9 +1122,11 @@ def render_resume_pdf(
     html: Path = typer.Option(OUTPUT_RESUME_HTML, help="Output HTML file."),
     pdf: Path = typer.Option(OUTPUT_RESUME_PDF, help="Output PDF file."),
     report: Path = typer.Option(OUTPUT_HYPERLINK_REPORT, help="Output hyperlink report."),
+    ats: bool = typer.Option(False, "--ats", help="Use the original single-column ATS layout."),
 ) -> None:
     """Render tailored JSON through HTML/CSS to a clickable-link PDF via Playwright."""
-    run_script("render_pdf.py", "--master", str(master), "--tailored", str(tailored), "--html", str(html), "--pdf", str(pdf), "--report", str(report))
+    run_script("render_pdf.py", "--master", str(master), "--tailored", str(tailored), "--html", str(html),
+               "--pdf", str(pdf), "--report", str(report), "--layout", "ats" if ats else "standard")
 
 
 @app.command("resume-pipeline")

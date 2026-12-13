@@ -11,6 +11,8 @@ from validate_resume import ROOT, read_json
 
 DEFAULT_TEMPLATE = ROOT / "templates" / "resume.html"
 DEFAULT_CSS = ROOT / "templates" / "resume.css"
+ATS_TEMPLATE = ROOT / "templates" / "ats" / "resume.html"
+ATS_CSS = ATS_TEMPLATE.with_name("resume.css")
 
 STRENGTH_ICON_PATHS = {
     "shield-check": "M12 22c4-2 8-5 8-10V5l-8-3-8 3v7c0 5 4 8 8 10z M9 12l2 2 4-4",
@@ -56,16 +58,17 @@ def section(title: str, content: str, class_name: str = "") -> str:
     return f"<section{class_attr}>\n<h2>{esc(title)}</h2>\n{content}\n</section>"
 
 
-def render_experience(item: dict, bullets: list[str]) -> str:
+def render_experience(item: dict, bullets: list[str], *, ats: bool = False) -> str:
     bullet_html = "\n".join(f"<li>{esc(bullet)}</li>" for bullet in bullets)
     employer = " · ".join(value for value in (item["organization"], item.get("location")) if value)
+    context_tag = "div" if ats else "p"
     return f"""
     <article class="entry">
       <div class="entry-heading">
         <strong>{esc(item["role"])}</strong>
         <span class="date">{esc(item["date"])}</span>
       </div>
-      <p class="context">{esc(employer)}</p>
+      <{context_tag} class="context">{esc(employer)}</{context_tag}>
       <ul>{bullet_html}</ul>
     </article>
     """
@@ -85,7 +88,7 @@ def render_education(item: dict, dates: dict, statuses: dict) -> str:
     """
 
 
-def render_project(project: dict, description: str, display_title: str) -> str:
+def render_project(project: dict, description: str, display_title: str, *, ats: bool = False) -> str:
     title = esc(display_title)
     destinations = {
         (project.get("link") or {}).get("url"): "Open project",
@@ -93,6 +96,10 @@ def render_project(project: dict, description: str, display_title: str) -> str:
         project.get("github_url"): "Open GitHub repository",
         project.get("dashboard_url"): "Open dashboard",
     }
+    if ats:
+        links = " ".join(anchor({"label": label, "url": url}) for url, label in destinations.items() if url)
+        return (f'<article class="entry"><div><strong>{title}</strong> {links}</div>'
+                f'<div>{esc(description)}</div></article>')
     links = "".join(
         f'<span class="external-icon"><a class="project-link" href="{esc(url)}"'
         f' aria-label="{esc(label)}: {esc(project["title"])}"></a></span>'
@@ -149,6 +156,7 @@ def render_preview(master: dict, selection: dict, *, strength_ids: list[str] | N
 
 def render_tailored(data: dict, master: dict, template_path: Path, css_path: Path) -> str:
     selection = read_json(DEFAULT_SELECTION)
+    ats = template_path.resolve() == ATS_TEMPLATE
     general = not data.get("tailoring", {}).get("job_description") and data.get("headline") == master.get("headline")
     contact = data.get("render_contact", {})
     links = [anchor(link) for link in data.get("links", {}).values()]
@@ -181,7 +189,9 @@ def render_tailored(data: dict, master: dict, template_path: Path, css_path: Pat
                 bullets.append(next((bullet for bullet in ranked if bullet in candidates), candidates[0]))
         else:
             bullets = ranked[:EXPERIENCE_BULLET_LIMITS.get(role, 3)]
-        experience.append(render_experience(item, [short_bullets.get((role, bullet), bullet) for bullet in bullets]))
+        experience.append(render_experience(
+            item, [short_bullets.get((role, bullet), bullet) for bullet in bullets], ats=ats
+        ))
 
     skills = normalize_skills(data["skills"])
     verified_skills = {skill for values in skills.values() for skill in values}
@@ -214,28 +224,39 @@ def render_tailored(data: dict, master: dict, template_path: Path, css_path: Pat
             title = f"{selection['project_titles'].get(title, title)} ({status.capitalize()})"
         else:
             title = selection["project_titles"].get(title, title)
-        projects.append(render_project(project, description, title))
+        projects.append(render_project(project, description, title, ats=ats))
 
     strengths = select_strengths(master, data.get("strength_ids", selection["strengths"]))
     headline = selection["headline"] if general else data.get("headline")
     summary = data["professional_summary"]
     if general and summary == master.get("professional_summary"):
         summary = selection["summary"]
+    if ats:
+        groups = {
+            "Strengths": [strength["title"] for strength in strengths],
+            "Tools/Languages": skills["Tools/Languages"],
+            "Data Management": skills["Data Management"],
+            "Software/Platforms": skills["Software/Platforms"],
+        }
+        skills_html = "\n".join(f'<p><strong>{esc(label)}</strong> | {esc(", ".join(values))}</p>'
+                                for label, values in groups.items() if values)
+    else:
+        skills_html = render_skills(groups, verified_skills)
     return render_layout(
         data, headline, summary, links,
         experience="\n".join(experience),
-        skills=render_skills(groups, verified_skills),
+        skills=skills_html,
         projects="\n".join(projects), strengths=strengths,
         education_dates=selection.get("education_dates", {}),
         education_status=selection.get("education_status", {}),
-        template_path=template_path, css_path=css_path,
+        template_path=template_path, css_path=css_path, ats=ats,
     )
 
 
 def render_layout(data: dict, headline: str, summary: str, links: list[str], *,
                   experience: str, skills: str, projects: str, strengths: list[dict],
                   education_dates: dict, education_status: dict, template_path: Path = DEFAULT_TEMPLATE,
-                  css_path: Path = DEFAULT_CSS) -> str:
+                  css_path: Path = DEFAULT_CSS, ats: bool = False) -> str:
     blocks = {
         "CSS": css_path.read_text(encoding="utf-8"),
         "NAME": esc(data["name"]),
@@ -251,4 +272,13 @@ def render_layout(data: dict, headline: str, summary: str, links: list[str], *,
         "PROJECTS": section("Featured Projects", projects, "projects"),
         "STRENGTHS": section("Strengths", "\n".join(render_strength(strength) for strength in strengths)),
     }
+    if ats:
+        contact_row = " | ".join(filter(None, links))
+        blocks["HEADER"] = (
+            f'<header class="resume-header"><h1>{esc(data["name"])}</h1>'
+            f'<div class="contact-row">{contact_row}</div><div class="headline">{esc(headline)}</div>'
+            '<hr class="header-divider"></header>'
+        )
+        blocks["SUMMARY"] = esc(summary)
+        blocks["SECTIONS"] = "\n".join(blocks[key] for key in ("SKILLS", "PROJECTS", "EXPERIENCE", "EDUCATION"))
     return re.sub(r"\{\{([A-Z]+)\}\}", lambda match: blocks[match[1]], template_path.read_text(encoding="utf-8"))

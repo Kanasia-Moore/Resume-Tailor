@@ -7,6 +7,7 @@ from pathlib import Path
 
 from parse_resume_to_json import build_master_resume
 from render_pdf import render_html, write_html, render_pdf
+from resume_layout import ATS_CSS, ATS_TEMPLATE
 from tailor_resume import SECTION_ORDER, tailor, skill_catalog, analyze_job, select_contextual_skills
 from validate_resume import validate, write_hyperlink_report
 
@@ -114,6 +115,14 @@ class ResumePipelineTests(unittest.TestCase):
             html = Path(temp) / 'resume.html'
             path.write_text(json.dumps(data), encoding='utf-8')
             html.write_text(rendered, encoding='utf-8')
+            self.assertEqual([], validate(self.master_path, path, html))
+            ats = render_html(data, ATS_TEMPLATE, ATS_CSS)
+            ats_headings = ['Technical Skills', 'Featured Projects', 'Professional Experience', 'Education']
+            ats_positions = [ats.index(f'<h2>{heading}</h2>') for heading in ats_headings]
+            self.assertEqual(sorted(ats_positions), ats_positions)
+            self.assertIn('Myrtle Beach, SC', ats)
+            self.assertNotIn('class="external-icon"', ats)
+            html.write_text(ats, encoding='utf-8')
             self.assertEqual([], validate(self.master_path, path, html))
 
     def test_target_positioning_preserves_verified_facts(self):

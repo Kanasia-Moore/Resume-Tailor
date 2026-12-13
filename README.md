@@ -420,6 +420,8 @@ Start-Process output/resume_preview.html
 
 The regular `resume-pipeline` and `render-resume-pdf` commands use this design for tailored resumes. The renderer keeps the original bullets in JSON and uses a compact selection and short project descriptions in the PDF. Set `display_description` on an included project to supply reviewed, job-specific display copy.
 
+For the original single-column ATS layout, run `python src/job_agent.py render-resume-pdf --ats`. It uses the same tailored JSON and contact preferences. Supply different `--html` and `--pdf` destinations to keep both exports.
+
 Run `python scripts/render_resume_preview.py` to generate both the preview and `output/resume_preview.pdf`. Pass `--html` or `--pdf` to choose different destinations.
 
 Edit `templates/resume.html` and `templates/resume.css` for layout and style. Edit `data/resume_preview.json` for the summary, projects, strengths, and experience selection. Experience bullet numbers start at zero and refer to the corresponding role's bullets in `data/master_resume.json`. Review those selections after reordering source bullets.
@@ -444,7 +446,7 @@ Hyperlinks are protected data. The tailoring step must copy actual URL values fr
 
 ## Contextual skill matching
 
-The YAML/JSON ? HTML/CSS ? PDF pipeline prioritizes job-matched skills and retains foundational analytics tools with verified evidence. A tailored headline combines Kanasia?s analytics background with the target function. Keep her name, LinkedIn, GitHub, Tableau, and Myrtle Beach, SC in the header. Source-backed `skill_evidence` entries define aliases, involvement levels, and equivalence groups; the master facts remain authoritative. Required skills outrank preferred ones, overlapping labels are deduplicated, and unknown requirements are flagged. The default general resume stays unchanged unless explicitly regenerated.
+The YAML/JSON to HTML/CSS to PDF pipeline prioritizes job-matched skills and retains foundational analytics tools with verified evidence. The tailored headline pairs Data Analyst with the target function. Keep the approved name, LinkedIn, GitHub, Tableau, and Myrtle Beach, SC in the header. Source-backed `skill_evidence` entries define aliases, involvement levels, and equivalence groups. Required skills outrank preferred ones, overlapping labels are deduplicated, and unknown requirements are flagged.
 
 `analyze` and `ats` show evidence-based requirements without an ATS score. `tailor-resume-json` also writes `output/matching_review.json` with selected/omitted skills, evidence pointers, and gaps. Optional reviewed headline/summary overrides remain available. The automatic pass can tailor the headline and summary, rank projects, and reorder original bullets; it does not invent or automatically rewrite accomplishments.
 

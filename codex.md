@@ -96,10 +96,10 @@ Help with:
 - Treat hyperlink URL fields as protected data. Do not rewrite, remove, guess, or hallucinate URLs. Actual URL values must come from `data/master_resume.json` unless the user explicitly provides a new URL. Generate/review `output/hyperlink_report.json` before PDF export.
 - Use one concise professional headline and render skill phrases in title case.
 - Tailor resumes conservatively. Keep the approved two-column typography and spacing. One page is ideal when the content fits cleanly, but two pages is acceptable when relevant projects and experience improve the application.
-- Prefer phrase-level edits to existing bullets over adding new bullets. The goal is a sharper version of Kanasia's resume, not a newly written long resume.
+- Tailor through emphasis. Select and reorder verified bullets and projects by relevance, strength of evidence, and how they complement each other. Use concise, sourced display wording while keeping the original claims in the evidence library.
 - Keep the summary to one compact paragraph and avoid over-explaining the career transition.
 - Featured Projects must include at least three distinct relevant verified projects on every resume. Rank the complete library for each posting; allow more than three when useful. Fail clearly if fewer than three verified projects are available, rather than inventing evidence.
-- Keep most project and experience entries to 3-4 bullets. Add a 5th bullet only when the original already had that space or a high-priority job requirement cannot be covered elsewhere.
+- Use a short description for each featured project. Keep experience within the renderer's role-specific bullet limits, including two distinct Census bullets.
 - Avoid bloated keyword stuffing, long explanatory bullets, repeated concepts, and anything that makes the resume look like "writing and more writing."
 - Keep visual hierarchy clear: primary names/titles may be bold, while secondary details such as project type, employer/location/date, certificate detail, or degree/program status should use restrained styling.
 - Keep the existing four skill categories in tailored JSON. In the PDF, group the selected technical skills in the sidebar and show evidence-backed strengths in their own section.
@@ -118,8 +118,8 @@ Help with:
 - For high-priority requirements, include exact job-posting terms in the summary, skills, and relevant bullets when truthful.
 - Make the match obvious in the first third of the resume.
 - Keep formatting simple for ATS readability.
-- Use the approved two-column resume template with selectable text, body-level contact information, and decorative outline icons.
-- For Kanasia, default resume header should use New York, NY, email, and selected portfolio links.
+- Use the approved two-column resume template by default, with selectable text, body-level contact information, and decorative outline icons. Use the original single-column ATS template when an application calls for it.
+- Respect the contact flags in `data/master_resume.json`. The current default shows Myrtle Beach, SC, LinkedIn, GitHub, and Tableau. Email is hidden and phone is omitted. New York remains a job-search preference. Preserve historical employment locations.
 - Use project evidence when it makes the job fit stronger, especially for analyst roles where formal job title experience is limited.
 - Use `config/ats-tailoring-rules.md` for formatting and keyword rules.
 

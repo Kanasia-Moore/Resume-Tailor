@@ -16,7 +16,7 @@ Primary resume reference: `data/original_resume.pdf`, supplied as `Kanasia-resum
 - Locations: New York, NY and remote roles.
 - Salary range: Prefer $60,000 and up.
 - Full-time, part-time, contract, internship, externship: Prefer analyst positions; specific employment type to confirm by opportunity.
-- Privacy preference: Do not include phone number or unnecessary identifying information on public-facing resumes because of scam job concerns. Use New York, NY as location.
+- Privacy preference: Do not include phone number or unnecessary identifying information on public-facing resumes because of scam job concerns.
 - Email for applications: moorek526@gmail.com
 - Current employment status: Currently unemployed and actively job searching.
 
@@ -198,7 +198,7 @@ Expanded scope confirmed November 10, 2026: independent residential field visits
 
 - Degree: Bachelor of Science in Data Analytics.
 - Expected graduation: December 2027.
-- Resume display: Western Governors University; Bachelor of Science in Data Analytics; Expected Graduation: December 2027. Preserve existing certifications.
+- Resume display: Western Governors University | Present. List the B.S. in Data Analytics as in progress and preserve existing certifications. Keep the expected graduation date in background records.
 
 ## Links
 
@@ -319,7 +319,7 @@ Detailed employment evidence and authority limits are maintained in `profile/exp
 
 - Python: data structures, functions, data processing, and analytical applications. Prior reported use or interview comfort does not establish advanced proficiency.
 - Excel: expanding capabilities; retain specific verified uses without inferring advanced formulas, modeling, or automation.
-- B.S. in Data Analytics at Western Governors University remains in progress; retain the established expected graduation date.
+- B.S. in Data Analytics at Western Governors University remains in progress. Use the established expected graduation date when an application asks for it.
 
 **Introductory knowledge / insufficiently specified depth**
 
