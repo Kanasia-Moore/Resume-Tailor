@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 import yaml
 from pypdf import PdfReader
 
+from validate_resume import REQUIRED_SECTION_ORDER
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -215,10 +216,10 @@ def build_master_resume(source_pdf: Path, yaml_file: Path, existing_master: dict
         },
         "name": candidate.get("name", "Kanasia Moore"),
         "headline": candidate.get("headline", "Data Analyst"),
-        "section_order": ["skills", "featured_projects", "professional_experience", "education"],
+        "section_order": REQUIRED_SECTION_ORDER.copy(),
         "email": candidate.get("email", "moorek526@gmail.com"),
         "location": candidate.get("location", "New York, NY"),
-        "render_contact": existing_master.get("render_contact", {"email": False, "location": False}),
+        "render_contact": {"email": False, "location": True, **existing_master.get("render_contact", {})},
         "links": {
             "linkedin": link_object("LinkedIn", linkedin_url),
             "portfolio": link_object((existing_master.get("links", {}).get("portfolio") or {}).get("label", "GitHub"), portfolio_url),

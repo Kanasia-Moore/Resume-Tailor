@@ -72,9 +72,13 @@ class InterviewPrepTests(unittest.TestCase):
                 folder=job_agent.build_application_package(job,include_research=False)
                 self.assertTrue((folder/'interview-prep.md').exists())
                 self.assertFalse((folder/'_agent/interview-prep.md').exists())
+                cover=folder/'_agent/cover-letter-draft.md'
+                reference=job_agent.COVER_REFERENCE.read_text(encoding='utf-8').strip()
+                self.assertIn(reference,cover.read_text(encoding='utf-8'))
                 (folder/'interview-prep.md').unlink()
                 job_agent.draft(job)
                 self.assertTrue((folder/'interview-prep.md').exists())
+                self.assertIn(reference,cover.read_text(encoding='utf-8'))
 
 
 if __name__=='__main__':

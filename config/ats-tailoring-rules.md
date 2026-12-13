@@ -4,18 +4,21 @@ Use these rules when creating resumes and application materials.
 
 ## Resume Strategy
 
-- General resume headline: `Data Analytics Undergraduate | Operations, People & Workforce Analytics`. Use this exact headline for the untargeted general resume; continue tailoring the single existing headline for individual job applications.
+- Use `Data Analyst | Operations & Workforce Analytics` for the general resume. For tailored resumes, keep the Data Analyst professional identity and adapt the functional focus. Preserve historical employment titles.
+- Keep at least two distinct bullets for the U.S. Census Bureau Enumerator role. Show household data collection or documentation separately from resolving missing or inconsistent responses.
+- Show Western Governors University as Present and leave the projected graduation date out of the resume.
 - General resume summary baseline (adapt to the opportunity): "Data Analytics undergraduate at Western Governors University with professional experience in transportation operations, quality assurance, and high-volume workflows. Developing practical skills in SQL, Python, Excel, and data visualization through projects focused on operational performance, workforce planning, and business decision-making. Ready to contribute analytical and operational skills while continuing to learn in a collaborative environment."
 - Use a hybrid chronological structure for career transition roles.
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/master_resume.json` and the synchronized YAML and supporting evidence for verified content. Use the approved royal purple two-column template for new resumes. Read the main column first (header, summary, experience), then the sidebar (education, technical skills, featured projects, strengths). Select at least three distinct relevant projects and three evidence-backed strengths by default. Retain the complete project library in tailored JSON. Use one confident job-target headline and preserve approved contact visibility.
 - For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
-- Summary baseline: use the updated general summary in `data/master_resume.json`, tailoring the contribution to each job while retaining established operational experience and accurately describing analytics education and project work.
+- Keep tailored summaries to about three or four lines. Pair established professional experience with verified analytical capabilities and a relevant application of those capabilities.
+- Prioritize existing experience bullets using transferable competencies, initiative, measurable outcomes, and the contribution each bullet makes alongside the rest of the resume. Keep evidence with distinct value and favor complementary competencies across roles. The reviewed signals in `data/resume_experience_signals.json` reference zero-based master experience bullet positions and need review when source bullets are reordered.
 - Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
 - Ground experience wording in the original resume and verified experience notes. Explain why work mattered only when supported; attribute shared outcomes accurately. Do not invent authority, metrics, responsibilities, tools, or analytical software use. Kanasia is developing her technical analytics career, not beginning her professional career; internship and entry-level positioning must preserve the value of her established professional experience.
 - Review employment and project bullets for clear scope, individual contribution, and supported impact or purpose. Prioritize the strongest evidence for the employer's actual needs. Highlight initiative, problem-solving, coordination, and leadership-related responsibilities only where documented; distinguish coordination or informal peer support from formal management. If a measured outcome is unavailable, explain the supported purpose without presenting an intended benefit as an achieved result. Not every bullet needs a metric or every element of a fixed formula.
 - Keep bullets concise, natural, and easy to scan. Remove repetition and unnecessary formality without stripping meaningful scope or technical evidence. Preserve bullets that already communicate the contribution effectively. Integrate relevant ATS terms naturally when supported by the work; never keyword-stuff, inflate proficiency, or sacrifice clarity to match a posting. These checks apply to future tailoring and do not trigger automatic rewrites of existing application documents.
 - Reduce repetitive wording and overlapping displayed skills without oversimplifying responsibilities. Keep the full project library and project selection logic; distinguish proposed or simulated outcomes from measured professional results.
-- Keep the resume single-column and top-to-bottom readable.
+- Keep the approved two-column resume selectable, with the main column preceding the sidebar in the document reading order.
 - Use standard headings:
   - FEATURED PROJECTS
   - PROFESSIONAL EXPERIENCE
@@ -33,21 +36,19 @@ Use these rules when creating resumes and application materials.
 ## Formatting Safety
 
 - Use standard fonts when generating designed documents: Calibri, Arial, or Tahoma.
-- Use 10-12 pt body text and 14-16 pt bold section headings.
-- Use uniform margins around 0.7-1.0 inch.
-- Avoid tables, text boxes, columns, icons, rating bars, timelines, and skill bubbles.
+- Use the typography, margins, section dividers, and icon styles in `templates/resume.css`. Keep text in normal flow and avoid tables, rating bars, and timelines.
 - Avoid headers/footers for important contact information.
 - Use plain ASCII hyphen bullets when maximum parser safety matters.
 - Use bold for section headings and primary names/titles only. Do not bold secondary details.
 - Use italics for secondary details when useful, such as project type, employer/location/date, certificate detail, or program status.
-- Always keep `TECHNICAL SKILLS` in four labeled subcategories: `Strengths`, `Tools/Languages`, `Data Management`, and `Software/Platforms`, in that order. Tailor the individual items inside each category to the posting, but do not rename, remove, or add categories.
+- Keep the existing skill categories in tailored JSON. Group selected technical skills in the sidebar and render three strengths from the verified strengths library in a separate section.
 - Never fabricate a skill, strength, tool, platform, competency, responsibility, result, leadership experience, or project outcome solely because it appears in a job description.
 - Skills may be supported by the master resume, professional experience, project evidence, profile notes, or direct user updates. Do not restrict skill matching only to items already named in the master resume's skills list.
 - Treat projects as evidence of applied professional capability while clearly distinguishing project work from paid professional experience.
 
 ## Keyword Strategy
 
-- Keep tailored headlines concise: use the job's core title (for example, `Data Analyst`), omitting parenthetical seniority labels such as `(Entry-Level)`. Keep the full employer posting title in job notes. Preserve the approved general headline for untailored resumes.
+- Pair Data Analyst with a concise functional focus. Keep the full posting title in job notes.
 
 - Use exact terms from the job posting when truthful.
 - Put high-priority terms in the summary, skills, projects, and relevant bullets.
@@ -164,7 +165,7 @@ The goal is not to maximize keyword density. The goal is to determine how well K
 
 Use the matching review to inspect selected and excluded skills, evidence, partial matches, and unknown requirements. The matcher is deliberately conservative: it does not infer regulatory expertise from a government job title or infer SOP authorship from adherence. Confidentiality, specific techniques, ownership, advanced proficiency, and experience durations require their own evidence. Recent Power BI familiarity does not establish advanced Power BI experience or a completed distribution project.
 
-Project ranking uses prioritized requirements and supported capabilities. Keep at least three distinct verified projects, but identify lower-relevance selections when the library has limited domain-specific evidence. Preserve the latest confirmed layout: summary, Technical Skills, Featured Projects, Professional Experience, Education. Tailor summaries to actual matched skills, and reorder original experience/project bullets before considering sourced wording changes.
+Project ranking uses prioritized requirements and supported capabilities. Keep at least three distinct verified projects, but identify lower-relevance selections when the library has limited domain-specific evidence. Use the approved two-column layout. Tailor summaries to actual matched skills, and reorder original experience/project bullets before considering sourced wording changes.
 
 ## Employer-needs reasoning
 

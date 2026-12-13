@@ -55,21 +55,21 @@ assert not errors, errors
 write_hyperlink_report(master, source, agent/'hyperlink-report.json', rendered)
 reader = PdfReader(pdf)
 assert summary in unicodedata.normalize('NFKC', ' '.join(' '.join(p.extract_text().split()) for p in reader.pages))
-letter = '''Dear MSCI Hiring Team,
+letter = '''To the MSCI Hiring Team,
 
-I am excited to apply for the Data Transformation internship. I am pursuing a B.S. in Data Analytics at Western Governors University, building on professional experience in healthcare claims, transportation operations, and community service. I enjoy investigating information that does not add up and making it easier for others to understand what needs attention. The opportunity to support reporting and decision-making in MSCI's Data organization connects those interests with the analytical work I am developing.
+I'm excited to apply for the Data Transformation internship at MSCI. I'm pursuing a B.S. in Data Analytics at Western Governors University and am interested in reporting, process improvement, and how teams use data to make decisions.
 
-At PGBA, I noticed a recurring deferral-code pattern on otherwise valid claims and escalated it for review. Management's subsequent investigation and system correction reduced deferred claims by about 20%. That experience reinforced the value of looking beyond an individual case, explaining what I noticed, and bringing an issue to the people who could address it. At the Department of Homeland Security, I also maintained trainee progress records and communicated performance information to training personnel, supporting readiness reviews while keeping final approvals with supervisors. These experiences would help me approach MSCI's operational records and reporting with care and follow-through.
+At PGBA, I reviewed healthcare claims, resolved discrepancies, and identified a recurring deferral code on otherwise valid claims. The subsequent system correction reduced deferred claims by about 20%. In transportation security, I maintained trainee progress records and communicated performance information to training staff for readiness reviews.
 
-My project work is helping me connect that operational perspective with analysis and communication. In an independent staffing simulation, I used Google Sheets to translate demand into staffing requirements and compare coverage scenarios. In a separate operations case study, I used Claude to identify themes in supplied employee feedback and developed a five-slide presentation explaining a proposed pilot and how its impact could be evaluated. I have also built a guided n8n workflow that turns form submissions into Gmail follow-up drafts. Each project has given me practice organizing information around a practical question and explaining what the evidence supports.
+In an independent staffing simulation, I used Google Sheets to calculate hourly staffing needs and compare coverage scenarios. For a separate operations case study, I analyzed employee feedback and prepared a presentation outlining a proposed pilot and how its impact could be evaluated.
 
-I would welcome the opportunity to bring that approach to MSCI's reporting, presentation materials, and process improvement work while learning from the Data Transformation Officer and the broader team.
+I'd bring experience checking records, identifying patterns, and communicating findings to MSCI's reporting and process improvement work. I'm interested in learning how the Data Transformation team organizes information and turns it into reporting others can use.
 
-Thank you for your consideration,
+Thank you for your time and consideration.
 Kanasia Moore'''
 (agent/'cover-letter.md').write_text(letter, encoding='utf-8')
 letter_html = agent/'cover-letter.html'
-letter_html.write_text('<html><head><meta charset="utf-8"><style>@page{size:Letter;margin:.8in}body{font-family:Calibri,Arial,sans-serif;font-size:11pt;line-height:1.35}p{margin:0 0 14px}</style></head><body>' + ''.join('<p>'+html.escape(p).replace('\n','<br>')+'</p>' for p in letter.split('\n\n')) + '</body></html>', encoding='utf-8')
+letter_html.write_text('<html><head><meta charset="utf-8"><style>@page{size:Letter;margin:.8in}body{font-family:Calibri,Arial,sans-serif;font-size:10pt;line-height:15pt}p{margin:0 0 24pt}</style></head><body>' + ''.join('<p>'+html.escape(p).replace('\n','<br>')+'</p>' for p in letter.split('\n\n')) + '</body></html>', encoding='utf-8')
 render_pdf(letter_html, folder/'final-cover-letter.pdf')
 for p in [folder/'interview-prep.md', folder/'research-brief.md']:
     if p.exists():

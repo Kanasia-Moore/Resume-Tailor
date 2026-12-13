@@ -13,21 +13,22 @@
       "https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis",
       "https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing"
     ],
-    "positioning_override": "User-approved general headline: Data Analytics Undergraduate | Operations, People & Workforce Analytics. Reference PDF regenerated with required skills-first order; individual applications retain job-target headlines."
+    "positioning_override": "Use Data Analyst as professional positioning and tailor the functional focus. Preserve historical employment titles."
   },
   "name": "Kanasia Moore",
-  "headline": "Data Analytics Undergraduate | Operations, People & Workforce Analytics",
+  "headline": "Data Analyst | Operations & Workforce Analytics",
   "section_order": [
+    "professional_experience",
+    "education",
     "skills",
     "featured_projects",
-    "professional_experience",
-    "education"
+    "strengths"
   ],
   "email": "moorek526@gmail.com",
   "location": "Myrtle Beach, SC",
   "render_contact": {
     "email": false,
-    "location": false
+    "location": true
   },
   "links": {
     "linkedin": {

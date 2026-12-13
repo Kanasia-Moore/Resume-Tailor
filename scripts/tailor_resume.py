@@ -6,6 +6,7 @@ import unicodedata
 from copy import deepcopy
 from pathlib import Path
 
+from validate_resume import REQUIRED_SECTION_ORDER
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -13,7 +14,17 @@ DEFAULT_MASTER = DATA_DIR / "master_resume.json"
 DEFAULT_JOB = DATA_DIR / "job_description.txt"
 DEFAULT_OUTPUT = DATA_DIR / "tailored_resume.json"
 DEFAULT_MAX_PROJECTS = 3
-SECTION_ORDER = ["skills", "featured_projects", "professional_experience", "education"]
+SECTION_ORDER = REQUIRED_SECTION_ORDER
+EXPERIENCE_BULLET_LIMITS = {"AmeriCorps Member": 2, "Enumerator": 2}
+EXPERIENCE_SIGNALS_PATH = DATA_DIR / "resume_experience_signals.json"
+FOUNDATIONAL_TOOLS = ("SQL", "Python", "Excel", "Tableau", "BigQuery", "Pandas")
+FUNCTIONAL_AREAS = (
+    ("Inventory & Operations", ("inventory", "stock levels", "receiving", "stock control")),
+    ("Distribution & Logistics", ("distribution", "logistics", "supply chain", "freight", "fulfillment")),
+    ("Workforce & Resource Planning", ("workforce", "staffing", "resource planning", "capacity planning", "people analytics")),
+    ("Finance & Reporting", ("financial", "finance", "financial reporting", "budgeting", "forecasting")),
+    ("Business Operations", ("operations", "operational", "process improvement", "workflow")),
+)
 SKILL_CATEGORY_ALIASES = {
     "tools/languages": "Tools/Languages",
     "tools/language": "Tools/Languages",
@@ -58,7 +69,7 @@ def read_json(path: Path) -> dict:
 
 
 def read_text(path: Path) -> str:
-    return path.read_text(encoding="utf-8") if path.exists() else ""
+    return path.read_text(encoding="utf-8-sig") if path.exists() else ""
 
 
 def keywords(text: str) -> set[str]:
@@ -113,9 +124,12 @@ def skill_catalog(master: dict) -> list[dict]:
     for category, labels in normalize_skills(master.get("skills", {})).items():
         for index, label in enumerate(labels):
             category_pointer = category.replace("/", "~1")
+            terms = [label]
+            if category == "Software/Platforms" and label.startswith("Microsoft "):
+                terms.append(label.removeprefix("Microsoft "))
             catalog[label] = {"skill": label, "category": category,
                               "sources": [f"/skills/{category_pointer}/{index}"],
-                              "terms": [label], "level": "verified", "group": label.casefold()}
+                              "terms": terms, "level": "verified", "group": label.casefold()}
     for entry in master.get("skill_evidence", []):
         base = catalog.get(entry["skill"], {})
         catalog[entry["skill"]] = {**base, **deepcopy(entry)}
@@ -221,6 +235,17 @@ def select_contextual_skills(master: dict, analysis: dict, catalog: list[dict]) 
             decision["reason"] = "Supported by cited master evidence and a prioritized job requirement."
             selected[category].append(decision["skill"])
             groups.add(decision["group"])
+    tools = selected["Tools/Languages"]
+    by_skill = {decision["skill"]: decision for decision in decisions}
+    for label in FOUNDATIONAL_TOOLS:
+        decision = by_skill.get(label)
+        if not decision or not decision["evidence"] or decision["selected"] or decision["requirements"]:
+            continue
+        if decision["group"] in groups:
+            continue
+        tools.append(label)
+        groups.add(decision["group"])
+        decision.update(selected=True, reason="Retained as a verified foundational analytics tool.")
     return selected, decisions
 
 
@@ -237,27 +262,107 @@ def contextual_score(text: str, analysis: dict, catalog: list[dict]) -> int:
     return sum(weights.values())
 
 
-def target_headline(description: str, fallback: str) -> str:
-    """Only infer from an explicit title line, never from an industry label."""
+def rank_experience(experience: list[dict], analysis: dict, catalog: list[dict]) -> None:
+    """Prioritize a complementary set of verified bullets across the resume."""
+    signals = read_json(EXPERIENCE_SIGNALS_PATH)
+    skill_groups = {entry["skill"]: entry["group"] for entry in catalog}
+    demand = {}
+    for requirement in analysis["requirements"]:
+        for match in requirement["matches"]:
+            if match["status"] == "supported":
+                group = skill_groups[match["skill"]]
+                demand[group] = max(demand.get(group, 0), requirement["weight"])
+
+    # Reserve the Census competencies that will appear regardless of job rank.
+    covered = set()
+    if any(item["role"] == "Enumerator" and item.get("included") is not False for item in experience):
+        covered.update(("data_collection", "data_quality"))
+    for item in experience:
+        if item.get("included") is False:
+            continue
+        role = item["role"]
+        role_signals = signals.get(role, {})
+        ranked = []
+        for index, bullet in enumerate(item.get("bullets", [])):
+            signal = role_signals.get(str(index), {})
+            groups = signal.get("groups", [])
+            semantic = max((demand.get(group, 0) for group in groups), default=0)
+            direct = min(contextual_score(bullet, analysis, catalog), 6)
+            score = semantic + 0.5 * direct + 2 * signal.get("strength", 0)
+            ranked.append((bullet, groups, score))
+
+        selected = []
+        for _ in range(min(len(ranked), EXPERIENCE_BULLET_LIMITS.get(role, 3))):
+            def selection_score(candidate):
+                _, groups, score = candidate
+                primary = groups[0] if groups else ""
+                return score - (5 if primary in covered else 0)
+
+            best = max(ranked, key=selection_score)
+            ranked.remove(best)
+            bullet, groups, _ = best
+            selected.append(bullet)
+            if groups and role != "Enumerator":
+                covered.add(groups[0])
+
+        item["bullets"] = selected + [
+            bullet for bullet, _, _ in sorted(ranked, key=lambda candidate: candidate[2], reverse=True)
+        ]
+
+
+def target_headline(description: str, analysis: dict) -> str:
+    """Describe the candidate's discipline and the target work, without claiming the title."""
+    title = ""
     for line in [line for line in description.splitlines() if line.strip()][:6]:
-        title = re.split(r"\s+[—–|]\s+", line.strip().lstrip("# "))[-1]
-        title = re.sub(r"^(?:role|title|job title):\s*", "", title, flags=re.I)
-        title = re.sub(r"\s*\((?:entry.level|junior|senior)\)\s*", "", title, flags=re.I).strip()
-        if len(title) < 85 and re.fullmatch(r"(?:[\w/&.,-]+\s+){0,9}(?:analyst|intern|coordinator|specialist)", title, re.I):
-            return title
-    return fallback
+        line = re.sub(r"^(?:role|title|job title):\s*", "", line.strip().lstrip("# "), flags=re.I)
+        if len(line) < 85 and re.search(r"\b(?:analyst|intern|coordinator|specialist|associate)\b", line, re.I):
+            title = line
+            break
+
+    def relevance(area):
+        _, terms = area
+        title_matches = sum(matches_term(title, term) for term in terms)
+        duty_weight = max(
+            (item["weight"] for item in analysis["requirements"]
+             if any(matches_term(item["text"], term) for term in terms)),
+            default=0,
+        )
+        return title_matches, duty_weight
+
+    area = max(FUNCTIONAL_AREAS, key=relevance)
+    focus = area[0] if relevance(area) != (0, 0) else "Business & Operational Insights"
+    return f"Data Analyst | {focus}"
 
 
 def contextual_summary(master: dict, skills: dict) -> str:
-    focus = skills["Data Management"][:3] or skills["Strengths"][:3]
-    tools = skills["Tools/Languages"][:3]
     opening = master.get("tailoring_profile", {}).get("summary_opening") or master.get("professional_summary", "").split(". ")[0] + "."
-    if not focus and not tools:
-        return master.get("professional_summary", "")
-    def phrase(items):
-        return ", ".join(items[:-1]) + ", and " + items[-1] if len(items) > 2 else " and ".join(items)
-    focus_text = [s.lower().replace("kpi", "KPI").replace("sop", "SOP") for s in focus]
-    return opening + (" Brings experience in " + phrase(focus_text) + "." if focus else "") + (" Technical skills include " + phrase(tools) + "." if tools else "")
+    analytical_focus = {
+        "Data Validation": "data validation",
+        "Data Cleaning": "data preparation",
+        "Exploratory Data Analysis": "exploratory analysis",
+        "Record Verification": "record verification",
+        "Operations Analysis": "operations analysis",
+        "Process Improvement": "operational problem-solving",
+        "Root-Cause Analysis": "root-cause analysis",
+        "Workforce Analytics": "workforce analysis",
+        "KPI Reporting": "KPI reporting",
+        "Dashboard Development": "dashboard development",
+    }
+    applied_tools = {
+        "Excel": "Excel-based analysis",
+        "SQL": "SQL analysis",
+        "BigQuery": "SQL analysis",
+        "Python": "Python-based analysis",
+        "Pandas": "Python-based analysis",
+        "Google Sheets": "spreadsheet modeling",
+        "Tableau": "Tableau reporting",
+    }
+    focus = next((analytical_focus[label] for label in skills["Data Management"] if label in analytical_focus), "")
+    if not focus and "Data Validation" in normalize_skills(master.get("skills", {}))["Data Management"]:
+        focus = analytical_focus["Data Validation"]
+    tool = next((applied_tools[label] for label in skills["Tools/Languages"] if label in applied_tools), "")
+    value = " and ".join(dict.fromkeys(filter(None, (focus, tool))))
+    return f"{opening} Skilled in {value}." if value else opening
 
 
 def score_project(project: dict, job_words: set[str]) -> int:
@@ -308,7 +413,7 @@ def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_P
     if analysis:
         tailored["skills"], decisions = select_contextual_skills(master, analysis, catalog)
         tailored["professional_summary"] = contextual_summary(master, tailored["skills"])
-        tailored["headline"] = target_headline(job_description, master.get("headline", ""))
+        tailored["headline"] = target_headline(job_description, analysis)
     if headline:
         tailored["headline"] = re.sub(r"\s*\((?:entry.level|junior|senior)\)\s*", "", headline, flags=re.I).strip()
     if summary:
@@ -319,7 +424,7 @@ def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_P
         "job_description": "data/job_description.txt" if job_description else None,
         "notes": [
             "Identity/contact fields and URL fields are copied from the master resume.",
-            "Skills are filtered using requirement priority, semantic aliases, cited evidence, and deduplication.",
+            "Job-matched skills lead, followed by verified foundational analytics tools.",
             "Experience and project bullets may be reordered, but no factual text is automatically rewritten.",
             "The full master project library is preserved; excluded projects are kept with included=false.",
         ],
@@ -328,9 +433,10 @@ def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_P
 
     if analysis:
         tailored["featured_projects"] = select_projects(master.get("featured_projects", []), job_words, max_projects, analysis=analysis, catalog=catalog)
-        for entry in tailored["professional_experience"] + tailored["featured_projects"]:
+        rank_experience(tailored["professional_experience"], analysis, catalog)
+        for entry in tailored["featured_projects"]:
             entry["bullets"] = sorted(entry.get("bullets", []), key=lambda bullet: contextual_score(bullet, analysis, catalog), reverse=True)
-            if entry in tailored["featured_projects"] and entry.get("status", "").casefold() in {"in progress", "in development", "planned"} and "in progress" not in entry.get("context", "").casefold():
+            if entry.get("status", "").casefold() in {"in progress", "in development", "planned"} and "in progress" not in entry.get("context", "").casefold():
                 entry["context"] = entry.get("context", "") + " — In Progress"
         review = {"job_analysis": analysis, "skill_decisions": decisions,
                   "gaps_or_clarifications": [{"requirement": r["text"], "priority": r["priority"],
@@ -339,7 +445,7 @@ def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_P
                       for r in analysis["requirements"] if r["priority"] in {"required", "responsibility", "preferred"} and (r["manual_review"] or not r["matches"] or any(m["status"] != "supported" for m in r["matches"]))],
                   "project_selection": [{"title": p["title"], "included": p["included"],
                       "reason": "Ranked by supported job requirements; minimum three distinct verified projects retained."} for p in tailored["featured_projects"]],
-                  "experience_policy": "Reordered original bullets only; SOP adherence is not SOP development, and recent familiarity is not expertise."}
+                  "experience_policy": "Prioritized job relevance, strength of verified evidence, and complementary competencies. Original bullets are preserved."}
         for decision in decisions:
             entry = next(e for e in catalog if e["skill"] == decision["skill"])
             decision["represented_in"] = []
@@ -348,6 +454,11 @@ def tailor(master: dict, job_description: str, max_projects: int = DEFAULT_MAX_P
                 if any(matches_term(corpus, term) for term in entry.get("terms", [entry["skill"]])):
                     decision["represented_in"].append(label)
         tailored["tailoring"]["matching_review"] = review
+        from select_resume_strengths import default_strength_ids, select_strengths
+
+        tailored["strength_ids"] = [
+            strength["id"] for strength in select_strengths(master, default_strength_ids(), job_description)
+        ]
     else:
         tailored["featured_projects"] = select_projects(master.get("featured_projects", []), set(), max_projects)
 

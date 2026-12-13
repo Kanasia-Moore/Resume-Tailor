@@ -4,14 +4,14 @@ candidate:
   employment_status: currently unemployed and actively job searching
   privacy:
     omit_phone_by_default: true
-    public_resume_location: New York, NY
+    public_resume_location: Myrtle Beach, SC
   email: moorek526@gmail.com
   links:
     linkedin: http://www.linkedin.com/in/kanasia-moore
     github: https://github.com/Kanasia-Moore
     tableau: https://public.tableau.com/app/profile/kanasia.moore/vizzes
     portfolio: https://github.com/Kanasia-Moore
-  headline: Data Analytics Undergraduate | Operations, People & Workforce Analytics
+  headline: Data Analyst | Operations & Workforce Analytics
 targets:
   primary_roles:
   - Data Analyst
@@ -278,13 +278,13 @@ education:
   status: ''
   date: October 2025
 resume_rules:
-  layout: header, summary, skills, featured_projects, professional_experience, education for every role
+  layout: header, summary, professional experience in the main column; education, technical skills, featured projects, strengths in the sidebar
   style_reference: templates/resume-visual-style.md
   pdf_exports:
   - final resume
   - final cover letter
   ats_safety:
-    single_column: true
+    main_column_first: true
     avoid_tables: true
     avoid_headers_footers_for_contact: true
     avoid_text_boxes: true
@@ -311,9 +311,7 @@ source_reference:
   - https://github.com/Kanasia-Moore/Operational-Strategy-and-Attrition-Analysis/blob/f7afa8369e6eb38209cd1eb7e6eda068c170b0d7/Case_Study/Pilot_Intervention/Amazon_Pilot_Intervention.pdf
   - https://github.com/Kanasia-Moore/Global-Superstore-Discount-Strategy-Profitability-Analysis
   - https://docs.google.com/spreadsheets/d/1dj9k_3SdyoLMdJHhQDleF5OHCKRcSs3k5XV0J45vDa0/edit?usp=sharing
-  positioning_override: 'User-approved general headline: Data Analytics Undergraduate | Operations, People & Workforce
-    Analytics. Reference PDF regenerated with required skills-first order; individual applications retain job-target
-    headlines.'
+  positioning_override: 'Use Data Analyst as professional positioning and tailor the functional focus. Preserve historical employment titles.'
 skill_evidence:
 - skill: Organization
   category: Strengths

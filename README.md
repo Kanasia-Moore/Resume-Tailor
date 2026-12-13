@@ -15,7 +15,7 @@ The assistant can help you:
 ## Folder Map
 
 - `codex.md`: instructions Codex should follow in this workspace.
-- `data/original_resume.pdf`: original resume used for visual reference and hyperlink extraction.
+- `data/original_resume.pdf`: historical resume used for factual reference and hyperlink extraction.
 - `data/master_resume.json`: structured resume source generated from the original resume and verified facts.
 - `data/tailored_resume.json`: job-specific resume data generated from the master JSON.
 - `data/applicant_profile.json`: safe browser-assist profile fields only; no phone number, passwords, or sensitive identity fields.
@@ -31,7 +31,7 @@ The assistant can help you:
 - `jobs/`: saved job descriptions.
 - `templates/`: resume and cover-letter templates.
 - `templates/resume.html`: HTML resume template for final resumes.
-- `templates/resume.css`: CSS stylesheet for the compact resume style.
+- `templates/resume.css`: CSS for the approved royal purple two-column resume.
 - `Applications/`: one folder per job application. Top-level files are for you; `_agent/` files are background work for Codex.
 - `application-tracker.md`: lightweight tracker for jobs you find and apply to.
 - `src/job_agent.py`: helper script for repeatable tasks.
@@ -409,15 +409,42 @@ The resume-as-code layer uses `data/master_resume.json` to reduce hallucinations
 
 `data/master_resume.json` is a resume content library. Add new projects there without deleting older projects. The tailoring step ranks the project library for the target job, marks selected projects with `included: true`, and keeps unselected projects in `data/tailored_resume.json` with `included: false`.
 
+### Preview and export the standard resume
+
+From the repository root with the project's Python environment active, generate the standalone HTML preview:
+
+```powershell
+python scripts/render_resume_preview.py --preview-only
+Start-Process output/resume_preview.html
+```
+
+The regular `resume-pipeline` and `render-resume-pdf` commands use this design for tailored resumes. The renderer keeps the original bullets in JSON and uses a compact selection and short project descriptions in the PDF. Set `display_description` on an included project to supply reviewed, job-specific display copy.
+
+Run `python scripts/render_resume_preview.py` to generate both the preview and `output/resume_preview.pdf`. Pass `--html` or `--pdf` to choose different destinations.
+
+Edit `templates/resume.html` and `templates/resume.css` for layout and style. Edit `data/resume_preview.json` for the summary, projects, strengths, and experience selection. Experience bullet numbers start at zero and refer to the corresponding role's bullets in `data/master_resume.json`. Review those selections after reordering source bullets.
+
+Choose and reorder the strength IDs in the selection file, or pass three or more distinct IDs as repeated `--strength` options. Find the available IDs, descriptions, matching terms, and evidence references in `data/resume_strengths.json`. Use three strengths for the one-page layout and check the PDF if you add more.
+
+```powershell
+python scripts/render_resume_preview.py --strength data-interpretation --strength resource-allocation --strength quality-assurance
+```
+
+To rank strengths automatically, pass a saved job posting instead. This uses the same requirement weighting as resume tailoring. The configured selection supplies the number of strengths and the fallback order when relevance scores tie. In the preview command, job-based ranking applies only to Strengths. In the full tailoring workflow, the ordered selection is written to `strength_ids` in tailored JSON and can be reviewed or reordered before export.
+
+```powershell
+python scripts/render_resume_preview.py --job-description data/job_description.txt
+```
+
 Hyperlinks are protected data. The tailoring step must copy actual URL values from `data/master_resume.json`; it may adjust display labels or surrounding wording only when appropriate. Before PDF export, the renderer writes `output/hyperlink_report.json` listing master links, tailored links, rendered HTML links, intentionally excluded links, and missing or changed links that must be fixed before export.
 
 ## Current resume reference and layout
 
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/master_resume.json` and the synchronized YAML and supporting evidence for verified content. Use the approved royal purple two-column template for new resumes. Read the main column first (header, summary, experience), then the sidebar (education, technical skills, featured projects, strengths). Select at least three distinct relevant projects and three evidence-backed strengths by default. Retain the complete project library in tailored JSON. Use one confident job-target headline and preserve approved contact visibility.
 
 ## Contextual skill matching
 
-The existing YAML/JSON -> HTML/CSS -> PDF pipeline now filters skills by job responsibilities rather than repeating the entire master list. Source-backed `skill_evidence` entries define aliases, involvement levels, and equivalence groups; the master facts remain authoritative. Required skills outrank preferred ones, overlapping labels are deduplicated, and unknown requirements are flagged. The default general resume stays unchanged unless explicitly regenerated.
+The YAML/JSON ? HTML/CSS ? PDF pipeline prioritizes job-matched skills and retains foundational analytics tools with verified evidence. A tailored headline combines Kanasia?s analytics background with the target function. Keep her name, LinkedIn, GitHub, Tableau, and Myrtle Beach, SC in the header. Source-backed `skill_evidence` entries define aliases, involvement levels, and equivalence groups; the master facts remain authoritative. Required skills outrank preferred ones, overlapping labels are deduplicated, and unknown requirements are flagged. The default general resume stays unchanged unless explicitly regenerated.
 
 `analyze` and `ats` show evidence-based requirements without an ATS score. `tailor-resume-json` also writes `output/matching_review.json` with selected/omitted skills, evidence pointers, and gaps. Optional reviewed headline/summary overrides remain available. The automatic pass can tailor the headline and summary, rank projects, and reorder original bullets; it does not invent or automatically rewrite accomplishments.
 

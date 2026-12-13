@@ -1,0 +1,51 @@
+{
+  "quality-assurance": {
+    "title": "Quality Assurance",
+    "description": "Claim verification and discrepancy resolution.",
+    "icon": "shield-check",
+    "terms": ["claims review", "record verification", "data accuracy", "quality checks"],
+    "sources": ["/professional_experience/0/bullets/0", "/professional_experience/0/bullets/2"]
+  },
+  "workflow-coordination": {
+    "title": "Workflow Coordination",
+    "description": "Staffing adjustments to maintain throughput.",
+    "icon": "workflow",
+    "terms": ["workflow", "staffing rotations", "scheduling coordination", "throughput"],
+    "sources": ["/professional_experience/1/bullets/3", "/professional_experience/1/bullets/4"]
+  },
+  "performance-evaluation": {
+    "title": "Performance Evaluation",
+    "description": "Trainee readiness assessments and progress tracking.",
+    "icon": "clipboard-check",
+    "terms": ["performance assessment", "trainee readiness", "performance reports"],
+    "sources": ["/professional_experience/1/bullets/2", "/professional_experience/1/bullets/6"]
+  },
+  "process-improvement": {
+    "title": "Process Improvement",
+    "description": "Flagged recurring claims deferrals for correction.",
+    "icon": "trend-up",
+    "terms": ["issue escalation", "process optimization", "continuous improvement", "workflow improvement"],
+    "sources": ["/professional_experience/0/bullets/1"]
+  },
+  "resource-allocation": {
+    "title": "Resource Allocation",
+    "description": "Modeled staffing needs against hourly demand.",
+    "icon": "calendar",
+    "terms": ["capacity planning", "staffing model", "staffing needs", "workforce planning"],
+    "sources": ["/featured_projects/2/bullets/0", "/featured_projects/2/bullets/2"]
+  },
+  "staff-training": {
+    "title": "Staff Training and Development",
+    "description": "Hands-on instruction in standardized procedures.",
+    "icon": "book",
+    "terms": ["staff training", "hands-on training", "onboarding", "mentoring", "coaching"],
+    "sources": ["/professional_experience/0/bullets/8", "/professional_experience/1/bullets/5"]
+  },
+  "data-interpretation": {
+    "title": "Data Interpretation",
+    "description": "Used profit and return metrics to identify category risks.",
+    "icon": "chart",
+    "terms": ["data analysis", "profitability analysis", "KPI reporting", "dashboard analysis", "data visualization"],
+    "sources": ["/featured_projects/1/bullets/1", "/featured_projects/1/bullets/2"]
+  }
+}

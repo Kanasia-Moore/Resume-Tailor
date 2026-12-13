@@ -1,20 +1,30 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <title>Tailored Resume</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{NAME}} | Resume</title>
     <style>
 {{CSS}}
     </style>
   </head>
   <body>
     <main class="resume">
-{{HEADER}}
-      <section class="summary">
-        <p>{{SUMMARY}}</p>
-      </section>
-
-{{SECTIONS}}
+      <div class="main-column">
+        <header>
+          <h1>{{NAME}}</h1>
+          <p class="headline">{{HEADLINE}}</p>
+          <div class="contact">{{CONTACT}}</div>
+        </header>
+{{SUMMARY}}
+{{EXPERIENCE}}
+      </div>
+      <aside class="sidebar">
+{{EDUCATION}}
+{{SKILLS}}
+{{PROJECTS}}
+{{STRENGTHS}}
+      </aside>
     </main>
   </body>
 </html>

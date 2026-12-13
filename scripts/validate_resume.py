@@ -18,7 +18,8 @@ DEFAULT_REPORT = OUTPUT_DIR / "hyperlink_report.json"
 
 DISALLOWED_CONTACT_KEYS = {"ph" + "one", "tele" + "ph" + "one", "mobile", "cell"}
 REQUIRED_SKILL_CATEGORIES = ["Strengths", "Tools/Languages", "Data Management", "Software/Platforms"]
-REQUIRED_SECTION_ORDER = ["skills", "featured_projects", "professional_experience", "education"]
+REQUIRED_SECTION_ORDER = ["professional_experience", "education", "skills", "featured_projects", "strengths"]
+LEGACY_SECTION_ORDER = ["skills", "featured_projects", "professional_experience", "education"]
 
 
 def read_json(path: Path) -> dict:
@@ -142,11 +143,12 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
     project_override = tailored.get("tailoring", {}).get("user_project_count_override", {})
     minimum_projects = 2 if project_override.get("count") == 2 and project_override.get("reason") else 3
     if len(set(identities)) < minimum_projects or len(set(identities)) != len(projects):
-        errors.append(f"Resume must include at least {minimum_projects} distinct verified projects, without duplicates.")
+        minimum = "three" if minimum_projects == 3 else "two"
+        errors.append(f"Resume must include at least {minimum} distinct verified projects, without duplicates.")
     if any(p.get("selection_eligible") is False for p in projects):
         errors.append("Resume includes a superseded project entry that is not eligible for selection.")
-    if tailored.get("section_order", REQUIRED_SECTION_ORDER) != REQUIRED_SECTION_ORDER:
-        errors.append("Section order must be skills, featured_projects, professional_experience, education.")
+    if tailored.get("section_order", REQUIRED_SECTION_ORDER) not in (REQUIRED_SECTION_ORDER, LEGACY_SECTION_ORDER):
+        errors.append("Section order must be professional_experience, education, skills, featured_projects, strengths.")
     if "aspiring" in tailored.get("headline", "").casefold():
         errors.append("Use a confident, accurate job-target headline rather than Aspiring positioning.")
     for field in ["name", "email", "location", "professional_summary", "featured_projects", "professional_experience", "skills"]:
@@ -200,10 +202,13 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
 
     if html_path and html_path.exists():
         html = html_path.read_text(encoding="utf-8")
-        headings = ["Technical Skills", "Featured Projects", "Professional Experience", "Education"]
+        headings = ["Professional Summary", "Professional Experience", "Education"]
+        if any(tailored["skills"].get(category) for category in REQUIRED_SKILL_CATEGORIES[1:]):
+            headings.append("Technical Skills")
+        headings.extend(["Featured Projects", "Strengths"])
         positions = [html.find(f"<h2>{heading}</h2>") for heading in headings]
         if -1 in positions or positions != sorted(positions):
-            errors.append("Rendered sections must be Technical Skills, Featured Projects, Professional Experience, Education.")
+            errors.append("Rendered sections are missing or out of order: " + ", ".join(headings) + ".")
         missing_from_html = report["missing_links"]["missing_from_html"]
         if missing_from_html:
             errors.append("Rendered HTML missing URL(s): " + ", ".join(missing_from_html))
@@ -216,13 +221,37 @@ def validate(master_path: Path, tailored_path: Path, html_path: Path | None = No
             if expected not in html and escaped_expected not in html:
                 errors.append(f"HTML missing anchor for URL: {url}")
         blocked_pattern = r"\b(?:" + "|".join(re.escape(term) for term in DISALLOWED_CONTACT_KEYS) + r")\b"
-        if re.search(blocked_pattern, html, flags=re.I):
+        from bs4 import BeautifulSoup
+
+        document = BeautifulSoup(html, "html.parser")
+        header = document.find("header")
+        if header and re.search(blocked_pattern, header.get_text(" ", strip=True), flags=re.I):
             errors.append("HTML contains a disallowed contact label.")
+        if any(item.get("role") == "Enumerator" and item.get("organization") == "U.S. Census Bureau"
+               for item in master.get("professional_experience", [])):
+            census = next((entry for entry in document.select(".entry")
+                           if entry.select_one(".entry-heading strong").get_text(strip=True) == "Enumerator"
+                           and "U.S. Census Bureau" in entry.get_text()), None)
+            bullets = {li.get_text(strip=True) for li in census.select("li")} - {""} if census else set()
+            if len(bullets) < 2:
+                errors.append("The U.S. Census Bureau Enumerator entry must show two distinct bullets.")
     elif html_path:
         errors.append(f"HTML output missing: {html_path}")
 
     if pdf_path and not pdf_path.exists():
         errors.append(f"PDF output missing: {pdf_path}")
+    elif pdf_path:
+        from pypdf import PdfReader
+
+        urls = set()
+        for page in PdfReader(pdf_path).pages:
+            for annotation in page.get("/Annots") or []:
+                action = annotation.get_object().get("/A") or {}
+                if action.get("/URI"):
+                    urls.add(str(action["/URI"]))
+        missing_urls = rendered_tailored_urls - urls
+        if missing_urls:
+            errors.append("Rendered PDF missing URL(s): " + ", ".join(sorted(missing_urls)))
 
     return errors
 

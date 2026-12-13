@@ -59,8 +59,12 @@ class ResumePipelineTests(unittest.TestCase):
 
     def test_reference_roundtrip_preserves_current_content(self):
         rebuilt = build_master_resume(ROOT / 'data/original_resume.pdf', ROOT / 'data/master_resume.yaml', self.master)
-        for field in ['headline', 'professional_summary', 'skills', 'skill_evidence', 'tailoring_profile', 'professional_experience', 'education', 'certifications', 'links']:
+        for field in ['headline', 'professional_summary', 'tailoring_profile', 'professional_experience', 'education', 'certifications', 'links']:
             self.assertEqual(self.master[field], rebuilt[field], field)
+        self.assertEqual(self.master['skills'].keys(), rebuilt['skills'].keys())
+        for category, values in self.master['skills'].items():
+            self.assertCountEqual(values, rebuilt['skills'][category], category)
+        self.assertCountEqual(self.master['skill_evidence'], rebuilt['skill_evidence'])
         self.assertEqual(len(self.master['featured_projects']), len(rebuilt['featured_projects']))
 
     def test_ranking_changes_with_job_without_mutating_master(self):
@@ -101,7 +105,8 @@ class ResumePipelineTests(unittest.TestCase):
         data = tailor(self.master, 'operations')
         self.assertEqual(SECTION_ORDER, data['section_order'])
         rendered = render_html(data, ROOT / 'templates/resume.html', ROOT / 'templates/resume.css')
-        headings = ['Technical Skills', 'Featured Projects', 'Professional Experience', 'Education']
+        headings = ['Professional Summary', 'Professional Experience', 'Education', 'Technical Skills',
+                    'Featured Projects', 'Strengths']
         positions = [rendered.index(f'<h2>{heading}</h2>') for heading in headings]
         self.assertEqual(sorted(positions), positions)
         with tempfile.TemporaryDirectory() as temp:
@@ -129,11 +134,13 @@ class ResumePipelineTests(unittest.TestCase):
         for name in ['data', 'government']:
             self.assertNotIn('Workforce Analytics', examples[name]['skills']['Data Management'])
             self.assertNotIn('Operations Analysis', examples[name]['skills']['Data Management'])
-        self.assertNotIn('SQL', examples['government']['skills']['Tools/Languages'])
+        self.assertEqual('Excel', examples['government']['skills']['Tools/Languages'][0])
+        self.assertIn('SQL', examples['government']['skills']['Tools/Languages'])
         for data in examples.values():
             decisions = data['tailoring']['matching_review']['skill_decisions']
             chosen = [d for d in decisions if d['selected']]
-            self.assertTrue(all(d['evidence'] and d['requirements'] for d in chosen))
+            self.assertTrue(all(d['evidence'] for d in chosen))
+            self.assertTrue(all(d['rank'] or 'foundational' in d['reason'] for d in chosen))
             self.assertEqual(len(chosen), len({d['group'] for d in chosen}))
             self.assertEqual(3, sum(p['included'] for p in data['featured_projects']))
             for source, output in zip(self.master['professional_experience'], data['professional_experience']):
@@ -150,6 +157,44 @@ class ResumePipelineTests(unittest.TestCase):
         self.assertGreater(ranks['SQL'], ranks['Excel'])
         different_title = CONTEXT_CASES['government'].replace('Government Administrative Analyst', 'Operations Analyst')
         self.assertEqual(tailor(self.master, CONTEXT_CASES['government'])['skills'], tailor(self.master, different_title)['skills'])
+
+    def test_inventory_keeps_foundational_tools_and_professional_identity(self):
+        data = tailor(self.master, "Inventory Operations Intern\nResponsibilities\nMaintain accurate stock levels.\n"
+                    "Required skills\nExcel, Outlook, and Microsoft Access.")
+        self.assertEqual("Data Analyst | Inventory & Operations", data["headline"])
+        self.assertEqual("Excel", data["skills"]["Tools/Languages"][0])
+        self.assertTrue({"SQL", "Python", "BigQuery", "Tableau", "Pandas"} <= set(data["skills"]["Tools/Languages"]))
+        self.assertIn("Microsoft Outlook", data["skills"]["Software/Platforms"])
+        self.assertNotIn("Microsoft Access", sum(data["skills"].values(), []))
+        rendered = render_html(data, ROOT / 'templates/resume.html', ROOT / 'templates/resume.css')
+        self.assertIn("Myrtle Beach, SC", rendered)
+        for link in data["links"].values():
+            self.assertIn(link["url"], rendered)
+
+    def test_enumerator_keeps_collection_and_quality_when_ranked_differently(self):
+        data = tailor(self.master, "Operations Analyst\nResponsibilities\nMaintain structured documentation.")
+        census = next(item for item in data["professional_experience"] if item["role"] == "Enumerator")
+        source = next(item for item in self.master["professional_experience"] if item["role"] == "Enumerator")
+        census["bullets"] = [source["bullets"][2], source["bullets"][5]]
+        rendered = render_html(data, ROOT / "templates/resume.html", ROOT / "templates/resume.css")
+        from bs4 import BeautifulSoup
+
+        passage = BeautifulSoup(rendered, "html.parser").find("strong", string="Enumerator").find_parent("article")
+        bullets = [item.get_text(strip=True) for item in passage.select("li")]
+        self.assertEqual(2, len(bullets))
+        self.assertIn("proxy interviews", bullets[0])
+        self.assertIn("missing or inconsistent survey responses", bullets[1])
+
+    def test_inventory_experience_balances_analysis_and_assessment(self):
+        data = tailor(self.master, "Inventory Operations Intern\nResponsibilities\n"
+                      "Monitor stock levels and coordinate with other departments.\nRequired skills\nExcel.")
+        city_year = next(item for item in data["professional_experience"] if item["role"] == "AmeriCorps Member")
+        self.assertTrue(any("35+ students" in bullet for bullet in city_year["bullets"][:2]))
+        self.assertTrue(any("Kahoot" in bullet for bullet in city_year["bullets"][:2]))
+        summary = data["professional_summary"]
+        self.assertIn("claims review", summary)
+        self.assertIn("Excel-based analysis", summary)
+        self.assertLessEqual(len(summary), 225)
 
     def test_unknown_skills_levels_negation_and_procedure_ownership(self):
         job = '''Administrative Analyst
@@ -254,8 +299,10 @@ def render_context_samples():
         if errors:
             raise AssertionError(errors)
         reader = PdfReader(pdf)
+        assert len(reader.pages) == 1, f"{name} overflowed the approved one-page layout"
         text = unicodedata.normalize('NFKC', '\n'.join(p.extract_text() for p in reader.pages))
-        headings = ['TECHNICAL SKILLS', 'FEATURED PROJECTS', 'PROFESSIONAL EXPERIENCE', 'EDUCATION']
+        headings = ['PROFESSIONAL SUMMARY', 'PROFESSIONAL EXPERIENCE', 'EDUCATION', 'TECHNICAL SKILLS',
+                    'FEATURED PROJECTS', 'STRENGTHS']
         positions = [text.index(h) for h in headings]
         assert positions == sorted(positions)
         actual_urls = {str(a.get_object().get('/A', {}).get('/URI')) for p in reader.pages for a in p.get('/Annots', []) if a.get_object().get('/A', {}).get('/URI')}

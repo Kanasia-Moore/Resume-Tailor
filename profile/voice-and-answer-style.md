@@ -25,29 +25,10 @@ Lead tailored summaries with one or two relevant, demonstrated professional qual
 
 ## Cover Letter Standard
 
-- Omit availability and work-location logistics from cover letters: start dates, hours, in-person availability, and relocation arrangements belong in application answers or interviews unless explicitly requested in the letter. Keep the focus on motivation, evidence, and contribution.
-
-- Preferred sign-off: "Thank you for your consideration," followed by Kanasia Moore. Replace "Sincerely" and move any duplicate body thank-you into this sign-off; preserve a natural final sentence inviting further discussion.
-
-- Connect the personal narrative to the employer's stated needs using the resume's needs analysis. Separate explicit objectives from reasonable inferences in preparation notes; never present an inferred internal problem as fact. Explain how verified capabilities could help with the role's work without turning the letter into a proposal, diagnosis, or promise of results. Preserve curiosity, willingness to learn, collaboration, and the approved integrated narrative; make only purposeful changes.
-
-- Approved reference (November 14, 2026): `templates/approved-reference/cover-letter.md`, including its warmer opening. This supersedes the older fixed opening and separate personality-paragraph structure. Preserve the integrated employer-needs narrative while adapting wording and evidence to each opportunity.
-
-- Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
-- Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
-- Open with a warm, clear expression of interest in the specific position, then connect documented curiosity, professional interests, and mindset to the employer's stated needs. "I am excited to apply" is welcome; no exact opening sentence is required. Adapt wording by role and avoid repeated enthusiasm or motivation.
-- Follow the approved integrated narrative in `templates/approved-reference/cover-letter.md`: a warm personal opening, evidence showing how Kanasia approaches problems and could contribute, and a connected closing. Weave personality throughout; do not require a separate personality paragraph or fixed paragraph roles. Use no fixed word count; prefer one page without sacrificing meaningful content. Preserve evidence boundaries and natural voice.
-- Use 1-2 verified professional accomplishments that best match the employer's needs; use established project/education evidence where it is the strongest relevant support, with accurate labels. Explain the situation, personal action, supported outcome, and employer connection naturally. Attribute shared outcomes accurately and vary examples by job relevance.
-- Balance personality, motivation, contribution, and genuine interest in the role. Use one or two relevant stories to reveal how Kanasia works and why the experience matters; avoid a resume in paragraph form, technical inventories, or a series of metrics. Make employer connections concrete without fabricated admiration.
-- When relevant, present the move toward operations and data analytics as a natural progression from documented professional experience, interests, education, and developing technical skills. Connect that foundation to the next step without apologizing for the transition or forcing it into every letter.
-- Choose metrics only when they demonstrate meaningful contribution, add credibility, or strengthen the role connection. Preserve relevant methods, tools, and specific findings when needed to establish capability, while keeping their significance clear; never invent a lesson or motivation.
-- Allocate emphasis and detail by relevance and evidence strength, without a fixed employment/project split. Lead with projects or workplace experience as appropriate, or connect both when that creates a stronger story. Explain a relevant project's investigation, approach, and findings sufficiently to establish credibility without turning the letter into a technical report. Do not sacrifice meaningful evidence for brevity or personality for technical detail.
-- Maintain a connected narrative across paragraphs, linking motivation, experience, contribution, and the opportunity as a meaningful next step. Apply the storytelling refinements in `templates/cover-letter-template.md` alongside the existing guidelines.
-
-
-- Close by reinforcing contribution and expressing interest and appreciation. Use a direct, approachable, confident voice without flattery, buzzwords, or inflated claims. Preserve all factual, privacy, and in-progress-project safeguards.
-- When asked for a cover letter, provide only the completed application-ready letter; do not include the internal ranked needs, explanations, or drafting notes in the letter. These opening rules apply to cover letters, not short application-question responses.
-
+- Follow `templates/cover-letter-template.md` and the approved HTC example in `templates/approved-reference/cover-letter.md` for every future cover letter.
+- Introduce the role and relevant interests briefly. Demonstrate capabilities through verified experience and completed projects, then connect them to the employer's work in the closing body paragraph. Adjust the balance of employment and portfolio evidence to the role.
+- Use a direct, conversational first-person voice and meaningful verified results. For internships, pair contribution with learning. For regular employment, lead with contribution.
+- Keep internal analysis and availability or relocation details out of the letter unless the user requests those details. The default close is "Thank you for your time and consideration." followed by Kanasia Moore.
 
 ## Voice Principles
 
@@ -186,4 +167,4 @@ When tailoring answers:
 
 Use conversational phrasing such as "in my previous job processing healthcare claims" when introducing a work example. Name the employer when it adds meaningful context.
 
-For cover letters, use "Thank you for your consideration," as the sign-off directly above Kanasia Moore.
+Use the sign-off in the approved cover letter writing guide.

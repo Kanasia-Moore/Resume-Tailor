@@ -15,11 +15,9 @@ import requests
 import typer
 import yaml
 from bs4 import BeautifulSoup
-from reportlab.lib import colors
 from reportlab.lib.pagesizes import LETTER
-from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
-from reportlab.lib.units import inch
-from reportlab.platypus import HRFlowable, Paragraph, SimpleDocTemplate, Spacer
+from reportlab.lib.styles import getSampleStyleSheet
+from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer
 from rich.console import Console
 from rich.table import Table
 
@@ -32,6 +30,7 @@ APPLICATIONS_DIR = ROOT / "Applications"
 PROFILE_FILE = ROOT / "profile" / "profile.md"
 RESUME_TEMPLATE = ROOT / "templates" / "resume-template.md"
 COVER_TEMPLATE = ROOT / "templates" / "cover-letter-template.md"
+COVER_REFERENCE = ROOT / "templates" / "approved-reference" / "cover-letter.md"
 CONFIG_DIR = ROOT / "config"
 SEARCHES_FILE = CONFIG_DIR / "job-searches.md"
 TRACKER_FILE = ROOT / "application-tracker.md"
@@ -254,111 +253,6 @@ def run_script(script_name: str, *args: str) -> None:
     subprocess.run(command, check=True, cwd=str(ROOT))
 
 
-def build_resume_pdf(markdown_file: Path, output: Path) -> None:
-    text = read_file(markdown_file)
-    html_text = markdown_lib.markdown(text)
-    soup = BeautifulSoup(html_text, "html.parser")
-
-    doc = SimpleDocTemplate(
-        str(output),
-        pagesize=LETTER,
-        title=markdown_file.stem,
-        leftMargin=0.65 * inch,
-        rightMargin=0.65 * inch,
-        topMargin=0.45 * inch,
-        bottomMargin=0.5 * inch,
-    )
-
-    styles = {
-        "name": ParagraphStyle(
-            "ResumeName",
-            fontName="Helvetica-Bold",
-            fontSize=18,
-            leading=21,
-            alignment=1,
-            spaceAfter=4,
-        ),
-        "links": ParagraphStyle(
-            "ResumeLinks",
-            fontName="Helvetica",
-            fontSize=9,
-            leading=11,
-            alignment=1,
-            textColor=colors.HexColor("#0f4aa3"),
-            spaceAfter=8,
-        ),
-        "body": ParagraphStyle(
-            "ResumeBody",
-            fontName="Helvetica",
-            fontSize=9.2,
-            leading=11.2,
-            spaceAfter=4,
-        ),
-        "bullet": ParagraphStyle(
-            "ResumeBullet",
-            fontName="Helvetica",
-            fontSize=9.1,
-            leading=10.8,
-            leftIndent=12,
-            firstLineIndent=-8,
-            spaceAfter=2.5,
-        ),
-        "section": ParagraphStyle(
-            "ResumeSection",
-            fontName="Helvetica-Bold",
-            fontSize=10.5,
-            leading=12,
-            alignment=1,
-            spaceBefore=6,
-            spaceAfter=4,
-        ),
-        "subhead": ParagraphStyle(
-            "ResumeSubhead",
-            fontName="Helvetica-Bold",
-            fontSize=9.5,
-            leading=11.2,
-            spaceBefore=4,
-            spaceAfter=2,
-        ),
-    }
-
-    story = []
-    seen_first_paragraph = False
-    for element in soup.find_all(["h1", "h2", "h3", "p", "li"]):
-        content = element.get_text(" ", strip=True)
-        if not content:
-            continue
-
-        if element.name == "h1":
-            story.append(Paragraph(content, styles["name"]))
-            continue
-
-        if element.name == "h2":
-            story.append(Spacer(1, 3))
-            story.append(HRFlowable(width="100%", thickness=0.6, color=colors.black, spaceBefore=1, spaceAfter=3))
-            story.append(Paragraph(content.upper(), styles["section"]))
-            story.append(HRFlowable(width="100%", thickness=0.6, color=colors.black, spaceBefore=1, spaceAfter=4))
-            continue
-
-        if element.name == "h3":
-            story.append(Paragraph(content, styles["subhead"]))
-            continue
-
-        if element.name == "li":
-            story.append(Paragraph(f"- {content}", styles["bullet"]))
-            continue
-
-        if element.name == "p":
-            # The first paragraph after the name is usually the centered link row.
-            if not seen_first_paragraph and ("linkedin" in content.lower() or "github" in content.lower() or "tableau" in content.lower()):
-                story.append(Paragraph(content, styles["links"]))
-            else:
-                story.append(Paragraph(content, styles["body"]))
-            seen_first_paragraph = True
-
-    doc.build(story)
-
-
 def markdown_results(title: str, query: str, results: list[tuple[str, str, str]]) -> str:
     lines = [f"## {title}", "", f"Query: `{query}`", ""]
     for index, (result_title, link, snippet) in enumerate(results, start=1):
@@ -378,6 +272,25 @@ def print_results(title: str, query: str, results: list[tuple[str, str, str]]) -
     for index, (result_title, link, snippet) in enumerate(results, start=1):
         table.add_row(str(index), result_title, link, snippet)
     console.print(table)
+
+
+def cover_letter_draft(company: str, role: str, keywords: str) -> str:
+    return f"""# {company} - {role} Cover Letter Draft
+
+Use the job description and verified experience and project evidence to write the final letter. Use the example below for style and adapt the facts to this employer.
+
+## Target Keywords and Themes
+
+{keywords}
+
+## Writing Guide
+
+{read_file(COVER_TEMPLATE).strip()}
+
+## Approved Style Example
+
+{read_file(COVER_REFERENCE).strip()}
+"""
 
 
 def build_application_package(job_file: Path, include_research: bool = True) -> Path:
@@ -408,14 +321,14 @@ def build_application_package(job_file: Path, include_research: bool = True) -> 
 
 - Supported job-specific skills to prioritize: {matched_skills}
 - Use `_agent/matching-review.json` for required/preferred distinctions, evidence citations, involvement levels, and gaps. Keyword counts are only a secondary reference.
-- Education handling: Western Governors University; Bachelor of Science in Data Analytics; Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
-- Layout and positioning: follow `config/ats-tailoring-rules.md` and the current general resume baseline in `data/master_resume.json`; for every role, select at least three distinct relevant projects and order technical skills, projects, experience, education. Tailor confident headline and summary wording from the current master baseline.
+- Education handling: list the Bachelor of Science in Data Analytics at Western Governors University as Present. Preserve existing certifications and show the degree as in progress.
+- Layout and positioning: follow `config/ats-tailoring-rules.md` and the current general resume baseline in `data/master_resume.json`; select at least three distinct relevant projects and three supported strengths. Put the summary and experience in the main column, with education, technical skills, projects, and strengths in the sidebar. Tailor confident headline and summary wording from the current master baseline.
 
 ## Resume Draft Workspace
 
 Use the profile below and the resume template to produce the final tailored resume.
 
-Important resume tailoring rule: keep Kanasia's resume compact and visually close to her original resume. Do not create a longer resume just to add keywords. Prefer small phrase-level changes to existing summary, skills, project bullets, and experience bullets. Keep the summary to one paragraph and keep most entries to 3-4 bullets. Add a bullet only when a major job requirement cannot be covered truthfully in an existing line.
+Important resume tailoring rule: keep Kanasia's resume compact in the approved royal purple layout. Do not create a longer resume just to add keywords. Prefer small phrase-level changes to existing summary, skills, project bullets, and experience bullets. Keep the summary to one paragraph and keep most entries to 3-4 bullets. Add a bullet only when a major job requirement cannot be covered truthfully in an existing line.
 
 ### Profile Source
 
@@ -426,22 +339,7 @@ Important resume tailoring rule: keep Kanasia's resume compact and visually clos
 {read_file(RESUME_TEMPLATE)}
 """
 
-    cover = f"""# {company} - {role} Cover Letter Draft
-
-## Target Angle
-
-Use the job description, profile, documented motivations, experience library, and project evidence to connect the employer's needs with Kanasia's interests and contribution. Follow templates/cover-letter-template.md: use a warm, role-specific expression of interest, connect personal curiosity to employer needs, and weave professional mindset into evidence of potential contribution. Use the approved integrated narrative rather than a fixed opening or a separate personality paragraph. No fixed word-count target; prefer one page while retaining meaningful content. Show how she works and why this opportunity fits her direction. Do not repeat motivations or resume summaries, inventory tools and metrics, or fabricate personal stories or employer admiration. Adapt employment versus project emphasis to relevance. Keep preparation notes out of the letter.
-
-Use only 1-2 strong examples. Show what Kanasia noticed, what she did, how she thought about the problem or responsibility, and why that matters for this employer. Clearly distinguish professional experience from portfolio or simulated project work. Avoid generic openings such as "I am excited to apply," "I would bring strong...," or qualification lists.
-
-## Keywords and Themes
-
-{keyword_text}
-
-## Draft Workspace
-
-{read_file(COVER_TEMPLATE)}
-"""
+    cover = cover_letter_draft(company, role, keyword_text)
 
     ats_lines = [
         "# ATS-Style Review",
@@ -586,12 +484,12 @@ Use this package to create polished application materials.
 4. Read the files in this package.
 5. Produce a polished tailored resume and cover letter for Kanasia.
 6. Preserve the existing header and professional links exactly; do not add contact information. Keep exactly one dynamically generated job-targeted headline and the summary directly beneath it.
-7. List Western Governors University, Bachelor of Science in Data Analytics, Expected Graduation: December 2027. Preserve existing certifications and do not imply degree completion.
+7. List the Bachelor of Science in Data Analytics at Western Governors University as Present. Preserve existing certifications and show the degree as in progress.
 8. Emphasize operations analytics, workforce analytics, people analytics, process improvement, systems-building, SQL, Tableau, reporting, and workflow improvement when they match the job.
 9. For the resume, prioritize ATS/job-screening match first: exact role language, required skills, tools, and top-third alignment.
-10. Preserve existing styling and compact bullet density. Follow `config/ats-tailoring-rules.md`: every resume uses technical skills, projects, experience, education after the header and summary, with at least three distinct relevant projects. Use the current general resume baseline from `data/master_resume.json` and present a developing analyst with established operational experience; tailor entry-level summaries to practical capabilities and contributions.
+10. Use the finalized two-column resume design. Keep the summary and experience in the main column and education, technical skills, featured projects, and strengths in the sidebar. Use a Data Analyst headline with a role-specific focus. Follow `config/ats-tailoring-rules.md` for verified foundational skills, distinct Census bullets, and a concise summary grounded in professional experience and analytical capabilities.
 11. Tailor by editing existing wording first. Add new lines only for high-priority requirements that cannot fit into existing bullets.
-12. For the cover letter and application answers, preserve more of Kanasia's voice while still using important role keywords.
+12. Write the cover letter using `templates/cover-letter-template.md` and the approved HTC reference in `templates/approved-reference/cover-letter.md`. Keep application answers in Kanasia's established voice.
 13. Avoid obviously AI-generated language in all final materials.
 14. Run an ATS-style review and revise once before final export.
 
@@ -879,22 +777,11 @@ def draft(job_file: Path) -> None:
 
 ## Resume Draft
 
-Tailoring rule: keep this close to Kanasia's original resume. Make targeted wording swaps for the job posting instead of adding more and more text.
+Tailoring rule: use Kanasia's approved royal purple layout. Make targeted wording swaps for the job posting instead of adding more and more text.
 
 {read_file(RESUME_TEMPLATE)}
 """
-    cover = f"""# Cover Letter Draft: {company} - {role}
-
-> First draft created by the local helper. Review and replace bracketed placeholders before submitting.
-
-## Target Keywords and Themes
-
-{keywords}
-
-## Cover Letter Draft
-
-{read_file(COVER_TEMPLATE)}
-"""
+    cover = cover_letter_draft(company, role, keywords)
     brief = f"""# Research Brief and Interview Prep: {company} - {role}
 
 ## Role Summary
@@ -1152,12 +1039,10 @@ def ats(job_file: Path, resume_file: Path, limit: int = 30) -> None:
 
 @app.command("export-pdf")
 def export_pdf(markdown_file: Path, output: Path | None = None) -> None:
-    """Export a markdown file to a simple ATS-friendly PDF."""
+    """Export a cover letter or another non-resume Markdown document to PDF."""
     output = output or markdown_file.with_suffix(".pdf")
     if is_resume_file(markdown_file):
-        build_resume_pdf(markdown_file, output)
-        console.print(f"[green]Exported PDF:[/green] {output}")
-        return
+        raise typer.BadParameter("Use render-resume-pdf with tailored JSON to export the standard resume.")
 
     text = read_file(markdown_file)
     html_text = markdown_lib.markdown(text)
@@ -1181,7 +1066,7 @@ def export_pdf(markdown_file: Path, output: Path | None = None) -> None:
         lines = content.splitlines()
         paragraph = "<br/>".join(line.strip().replace("&", "&amp;") for line in lines if line.strip())
         story.append(Paragraph(paragraph, styles[style_name]))
-        story.append(Spacer(1, 10 if is_cover_letter else 8))
+        story.append(Spacer(1, 18 if is_cover_letter else 8))
     doc = SimpleDocTemplate(str(output), pagesize=LETTER, title=markdown_file.stem)
     doc.build(story)
     console.print(f"[green]Exported PDF:[/green] {output}")

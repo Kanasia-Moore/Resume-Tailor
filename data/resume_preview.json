@@ -1,0 +1,63 @@
+{
+  "headline": "Data Analyst | Operations & Workforce Analytics",
+  "summary": "Data analytics undergraduate with experience in high-volume claims review, transportation operations, and staff training. Portfolio projects use SQL, Tableau, and spreadsheets to analyze profitability and staffing needs.",
+  "experience_bullets": {
+    "Claims Processor": [0, 1, 2],
+    "Transportation Security Officer": [0, 2, 3],
+    "AmeriCorps Member": [0, 2, 3],
+    "Enumerator": [0, 1]
+  },
+  "required_experience_groups": {
+    "Enumerator": {
+      "data_collection": [0, 5],
+      "data_quality": [1]
+    }
+  },
+  "experience_overrides": {
+    "Claims Processor": {
+      "0": "Reviewed and processed 200+ healthcare claims daily, checking eligibility, claim details, and policy compliance.",
+      "1": "Flagged a recurring deferral code on valid claims. The system fix reduced deferred claims by about 20%.",
+      "2": "Addressed gaps and inconsistencies in claim data and documented cases for follow-up."
+    },
+    "Transportation Security Officer": {
+      "0": "Oversaw screening lanes and coordinated team workflows to keep passengers moving safely and efficiently.",
+      "2": "Mentored new officers and wrote performance reports assessing their readiness against operational standards.",
+      "3": "Recommended and coordinated staff moves to an available lane during equipment disruptions to maintain throughput and limit delays."
+    },
+    "AmeriCorps Member": {
+      "0": "Analyzed academic, behavioral, and attendance data for 35+ students to guide classroom and after-school support.",
+      "2": "Created weekly Kahoot assessments to measure retention and identify learning gaps.",
+      "3": "Coordinated daily program activities and team communication to support students."
+    },
+    "Enumerator": {
+      "0": "Collected and recorded household data through interviews.",
+      "1": "Resolved missing or inconsistent survey responses to improve data completeness and accuracy.",
+      "5": "Conducted authorized proxy interviews to collect missing household information."
+    }
+  },
+  "education_dates": {
+    "October 2025": "Oct. 2025"
+  },
+  "education_status": {
+    "Western Governors University": "Present"
+  },
+  "technical_skills": {
+    "Programming & Databases": ["SQL", "Python", "BigQuery", "Pandas"],
+    "Visualization & Reporting": ["Tableau", "Excel", "Google Sheets"],
+    "Analytics": ["Data Validation", "KPI Reporting", "Data Visualization"]
+  },
+  "projects": {
+    "Amazon Operations Strategy & People Analytics Project": "Analyzed employee feedback and proposed staggered breaks to address burnout.",
+    "Global Superstore Discount Strategy & Profitability Analysis": "Compared discounts, margins, and returns to identify low-margin categories.",
+    "Staffing Model Project": "Modeled nearly 5,000 orders and found capacity gaps in 52 of 65 simulated hours."
+  },
+  "additional_project_descriptions": {
+    "Workflow Automation Project": "Used n8n and the Gmail API to turn form submissions into standardized follow-up drafts."
+  },
+  "project_titles": {
+    "Amazon Operations Strategy & People Analytics Project": "Amazon People Analytics",
+    "Global Superstore Discount Strategy & Profitability Analysis": "Superstore Profitability",
+    "Staffing Model Project": "Workforce Staffing Model"
+  },
+  "strengths": ["quality-assurance", "workflow-coordination", "performance-evaluation"]
+}

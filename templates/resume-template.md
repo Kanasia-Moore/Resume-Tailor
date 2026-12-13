@@ -1,63 +1,34 @@
-<!-- Required order for every role: header, summary, technical skills, projects, experience, education. Dynamically select at least three distinct verified projects. Preserve professional links and approved contact visibility. -->
+<!-- Draft the content in document reading order. Use templates/resume.html and templates/resume.css for layout. -->
 
-# [Existing name, unchanged]
+# [Name]
 
-[Existing professional links, unchanged]
+[One job-target headline]
 
-[Existing dynamically generated job-targeted headline; exactly one headline]
+[Approved professional links and contact details]
 
-[One job-tailored professional summary directly beneath the headline. Use the current general baseline in data/master_resume.json and tailor practical capabilities and contributions to the target role.]
+## PROFESSIONAL SUMMARY
 
-## TECHNICAL SKILLS
-
-Strengths: [Verified professional competencies.]
-
-Tools/Languages: [Verified technical tools and languages.]
-
-Data Management: [Verified analytical and process capabilities.]
-
-Software/Platforms: [Verified software suites and applications.]
-
-## FEATURED PROJECTS
-
-### [Project Name] | [Project Type] [Date]
-
-- [Conservative edit of an existing project bullet using action + analysis/workflow + result/recommendation.]
-- [Conservative edit of an existing project bullet with tools, data, workflow, stakeholder, or operational impact.]
-- [Conservative edit of an existing project bullet with truthful keyword alignment from the job posting.]
-
-### [Project Name] | [Project Type] [Date]
-
-- [ATS-targeted project bullet.]
-- [Project bullet.]
-- [Project bullet.]
-
-### [Third distinct relevant project] | [Project Type] [Date]
-
-- [Verified project bullet.]
-- [Verified project bullet.]
-- [Verified project bullet.]
+[One concise paragraph grounded in relevant experience.]
 
 ## PROFESSIONAL EXPERIENCE
 
-### [Role Title] | [Organization] [Location] [Dates]
+### [Role] | [Employer] | [Location] | [Dates]
 
-- [Conservative edit of an existing bullet with exact job language where truthful.]
-- [Action + scope + tool/process + result.]
-- [Action + operational/data/process impact.]
-
-### [Role Title] | [Organization] [Location] [Dates]
-
-- [Conservative edit of an existing bullet with exact job language where truthful.]
-- [Action + scope + tool/process + result.]
-- [Action + operational/data/process impact.]
+- [Lead with the strongest verified evidence for the role.]
+- [Retain useful metrics and preserve attribution.]
 
 ## EDUCATION
 
-Western Governors University
+[Degree, institution, and current enrollment status. List Western Governors University as Present. Include verified certifications.]
 
-Bachelor of Science in Data Analytics
+## TECHNICAL SKILLS
 
-Expected Graduation: December 2027
+[Group verified, role-relevant tools, platforms, and analytical skills.]
 
-Coursera | Google Data Analytics Professional Certificate | October 2025
+## FEATURED PROJECTS
+
+[Select three distinct verified projects. Give each a concise description and preserve its source link.]
+
+## STRENGTHS
+
+[Select and order three verified strengths from data/resume_strengths.json.]

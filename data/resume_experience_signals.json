@@ -1,0 +1,37 @@
+{
+  "Claims Processor": {
+    "0": {"groups": ["high_volume_processing", "data_quality", "compliance"], "strength": 3},
+    "1": {"groups": ["process_improvement", "issue_escalation"], "strength": 3},
+    "2": {"groups": ["documentation", "data_quality"], "strength": 2},
+    "3": {"groups": ["training", "procedure_adherence"], "strength": 2},
+    "4": {"groups": ["issue_escalation", "research"], "strength": 2},
+    "5": {"groups": ["quantitative_analysis", "procedure_adherence"], "strength": 1},
+    "6": {"groups": ["data_quality", "research"], "strength": 2},
+    "8": {"groups": ["training", "communication"], "strength": 2},
+    "10": {"groups": ["problem solving", "training"], "strength": 2}
+  },
+  "Transportation Security Officer": {
+    "0": {"groups": ["safety", "operations_analysis"], "strength": 2},
+    "1": {"groups": ["risk_assessment", "documentation"], "strength": 2},
+    "2": {"groups": ["performance_evaluation", "reporting"], "strength": 2},
+    "3": {"groups": ["scheduling coordination", "operations_analysis"], "strength": 3},
+    "4": {"groups": ["workforce", "scheduling coordination"], "strength": 2},
+    "5": {"groups": ["training", "procedure_adherence"], "strength": 2},
+    "6": {"groups": ["documentation", "reporting"], "strength": 1}
+  },
+  "AmeriCorps Member": {
+    "0": {"groups": ["performance_analysis", "exploration"], "strength": 3},
+    "1": {"groups": ["instruction", "adaptability"], "strength": 2},
+    "2": {"groups": ["assessment_design", "performance_evaluation"], "strength": 3},
+    "3": {"groups": ["scheduling coordination", "communication"], "strength": 1},
+    "6": {"groups": ["scheduling coordination", "adaptability"], "strength": 1},
+    "7": {"groups": ["logistics", "communication"], "strength": 1},
+    "11": {"groups": ["logistics", "organization"], "strength": 2},
+    "13": {"groups": ["adaptability", "logistics"], "strength": 2}
+  },
+  "Enumerator": {
+    "0": {"groups": ["data_collection"], "strength": 2},
+    "1": {"groups": ["data_quality"], "strength": 2},
+    "5": {"groups": ["data_collection", "procedure_adherence"], "strength": 1}
+  }
+}

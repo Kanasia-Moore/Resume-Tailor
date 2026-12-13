@@ -76,16 +76,16 @@ Help with:
 
 - Tailored summaries should lead with one or two demonstrated strengths most relevant to the employer's needs, connected naturally to experience, technical capabilities, and potential contribution. Follow the evidence-based summary guidance in `config/ats-tailoring-rules.md`; avoid adjective lists and a fixed set of strengths across roles. Preserve the existing layout and other sections when only a summary adjustment is requested.
 
-- Contextual selection: use `skill_evidence` and `tailoring_profile` in the synchronized master data. `scripts/tailor_resume.py` separates required/preferred duties, resolves semantic aliases, cites evidence, filters irrelevant skills, and deduplicates equivalent competencies. Inspect `tailoring.matching_review` or the CLI's local `output/matching_review.json` before editing.
+- Contextual selection: use `skill_evidence` and `tailoring_profile` in the synchronized master data. `scripts/tailor_resume.py` separates required/preferred duties, resolves semantic aliases, cites evidence, prioritizes job-matched skills and retains verified foundational tools, and deduplicates equivalent competencies. Inspect `tailoring.matching_review` or the CLI's local `output/matching_review.json` before editing.
 - Let actual responsibilities drive emphasis; a government title does not automatically justify compliance skills, and an analyst title does not automatically justify workforce analytics. Keep all four skill categories in the schema, but do not fill an empty category with irrelevant items.
 - SOP adherence means reading, understanding, and applying procedures, not authoring SOPs or owning compliance programs. Preserve involvement levels, recent tool familiarity, simulation labels, and in-progress status.
 - Context applies to headlines, summaries, project selection, and experience emphasis. The automatic pass reorders original bullets without rewriting claims; review any wording changes against sources. Flag missing skills, advanced proficiency, credentials, and experience-duration requirements instead of inserting keywords.
 
 
-- Tailored headlines use the core job title without parenthetical seniority labels such as `(Entry-Level)`. Keep the full employer title in job/research notes. Preserve the approved default headline on untailored resumes.
+- Use Data Analyst as the professional headline identity and tailor its functional focus. Preserve historical employment titles. Keep at least two U.S. Census Bureau bullets that distinguish data collection from resolving discrepancies.
 
 - Start from `templates/resume-template.md`.
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/master_resume.json` and the synchronized YAML and supporting evidence for verified content. Use the approved royal purple two-column template for new resumes. Read the main column first (header, summary, experience), then the sidebar (education, technical skills, featured projects, strengths). Select at least three distinct relevant projects and three evidence-backed strengths by default. Retain the complete project library in tailored JSON. Use one confident job-target headline and preserve approved contact visibility.
 - For internships, present Kanasia as a developing analyst transitioning from an established operational background into analytics. Emphasize technical skills, relevant projects, transferable professional experience, and willingness to learn without implying senior or established analyst experience or diminishing her professional background. For entry-level roles, tailor the summary to practical capabilities and professional contributions. Continue matching the existing single job-targeted headline and summary to each job description; never add another headline, subtitle, or position label.
 - Summary baseline: use the updated general summary in `data/master_resume.json`, tailoring the contribution to each job while retaining established operational experience and accurately describing analytics education and project work.
 - Professional experience should show accurate responsibility, ownership, independent judgment, and contribution: use supported verbs for overseeing operations, coordinating workflows, resolving discrepancies, training colleagues, evaluating information, and making decisions. Aim for 3-4 distinct, substantive bullets per major role; allow flexibility for relevant evidence and do not remove meaningful scope merely to shorten the resume. Retain verified metrics, operational details, documentation, and examples of initiative.
@@ -94,15 +94,15 @@ Help with:
 - Use the JSON -> HTML/CSS -> Playwright PDF pipeline for final resumes so hyperlinks remain clickable and layout is controlled by CSS.
 - Treat `data/master_resume.json` as a project library. Never overwrite or remove older projects when new projects are added. Tailoring should select, exclude, and reorder projects only in `data/tailored_resume.json` using `included`.
 - Treat hyperlink URL fields as protected data. Do not rewrite, remove, guess, or hallucinate URLs. Actual URL values must come from `data/master_resume.json` unless the user explicitly provides a new URL. Generate/review `output/hyperlink_report.json` before PDF export.
-- Include a concise role-applied-to headline in final tailored resumes and render skill phrases in title case.
-- Tailor resumes conservatively. Keep the same general visual density as Kanasia's original resume. One page is ideal when the content fits cleanly, but two pages is acceptable when relevant projects and experience improve the application.
+- Use one concise professional headline and render skill phrases in title case.
+- Tailor resumes conservatively. Keep the approved two-column typography and spacing. One page is ideal when the content fits cleanly, but two pages is acceptable when relevant projects and experience improve the application.
 - Prefer phrase-level edits to existing bullets over adding new bullets. The goal is a sharper version of Kanasia's resume, not a newly written long resume.
 - Keep the summary to one compact paragraph and avoid over-explaining the career transition.
 - Featured Projects must include at least three distinct relevant verified projects on every resume. Rank the complete library for each posting; allow more than three when useful. Fail clearly if fewer than three verified projects are available, rather than inventing evidence.
 - Keep most project and experience entries to 3-4 bullets. Add a 5th bullet only when the original already had that space or a high-priority job requirement cannot be covered elsewhere.
 - Avoid bloated keyword stuffing, long explanatory bullets, repeated concepts, and anything that makes the resume look like "writing and more writing."
 - Keep visual hierarchy clear: primary names/titles may be bold, while secondary details such as project type, employer/location/date, certificate detail, or degree/program status should use restrained styling.
-- Always maintain exactly four labeled subcategories in `TECHNICAL SKILLS`: `Strengths`, `Tools/Languages`, `Data Management`, and `Software/Platforms`, in that order. Tailor the individual items inside each category to the target role, but do not rename, remove, or add skill categories.
+- Keep the existing four skill categories in tailored JSON. In the PDF, group the selected technical skills in the sidebar and show evidence-backed strengths in their own section.
 - `Tools/Languages` contains verified technical tools, programming/query languages, analytical platforms, and role-relevant technologies.
 - `Data Management` contains demonstrated analytical, operational, data, and process capabilities such as data collection, cleaning, validation, analysis, visualization, workforce analytics, operations analysis, root-cause analysis, process improvement, workflow analysis, KPI reporting, or equivalent role-supported capabilities.
 - `Software/Platforms` contains software suites, workplace platforms, collaboration systems, and other applications Kanasia has experience using.
@@ -118,24 +118,19 @@ Help with:
 - For high-priority requirements, include exact job-posting terms in the summary, skills, and relevant bullets when truthful.
 - Make the match obvious in the first third of the resume.
 - Keep formatting simple for ATS readability.
-- Avoid tables, columns, text boxes, images, headers/footers with key information, and unusual symbols.
+- Use the approved two-column resume template with selectable text, body-level contact information, and decorative outline icons.
 - For Kanasia, default resume header should use New York, NY, email, and selected portfolio links.
 - Use project evidence when it makes the job fit stronger, especially for analyst roles where formal job title experience is limited.
 - Use `config/ats-tailoring-rules.md` for formatting and keyword rules.
 
 ## Cover Letter Rules
 
-- Every job application package must include a tailored cover letter alongside the tailored resume, even if the user only supplies a job link or asks to apply. Save `final-cover-letter.pdf` in the application folder and its source in `_agent/`. This standing preference was explicitly confirmed November 10, 2026.
+- Follow `templates/cover-letter-template.md` and the approved HTC example in `templates/approved-reference/cover-letter.md` for every future cover letter.
+- Introduce the role and relevant interests briefly. Demonstrate capabilities through verified experience and completed projects, then connect them to the employer's work in the closing body paragraph. Adjust the balance of employment and portfolio evidence to the role.
+- Use a direct, conversational first-person voice and meaningful verified results. For internships, pair contribution with learning. For regular employment, lead with contribution.
+- Keep internal analysis and availability or relocation details out of the letter unless the user requests those details. The default close is "Thank you for your time and consideration." followed by Kanasia Moore.
 
-- Follow `templates/cover-letter-template.md` as the authoritative employer-focused cover-letter standard. It supersedes older opening and length guidance.
-- Before writing, privately identify and rank the employer's three main needs from the job description, then match them to verified evidence. Keep the analysis and drafting notes out of the finished letter.
-- Open with a warm, clear expression of interest in the specific position, then connect documented curiosity, professional interests, and mindset to the employer's stated needs. "I am excited to apply" is welcome; no exact opening sentence is required. Adapt wording by role and avoid repeated enthusiasm or motivation.
-- Follow the approved integrated narrative in `templates/approved-reference/cover-letter.md`: a warm personal opening, evidence showing how Kanasia approaches problems and could contribute, and a connected closing. Weave personality throughout; do not require a separate personality paragraph or fixed paragraph roles. Use no fixed word count; prefer one page without sacrificing meaningful content. Preserve evidence boundaries and natural voice.
-- Use 1-2 verified professional accomplishments that best match the employer's needs; use established project/education evidence where it is the strongest relevant support, with accurate labels. Explain the situation, personal action, supported outcome, and employer connection naturally. Attribute shared outcomes accurately and vary examples by job relevance.
-- Balance personality, motivation, contribution, and genuine interest in the role. Use one or two relevant stories to reveal how Kanasia works and why the experience matters; avoid a resume in paragraph form, technical inventories, or a series of metrics. Make employer connections concrete without fabricated admiration.
-- Close by reinforcing contribution and expressing interest and appreciation. Use a direct, approachable, confident voice without flattery, buzzwords, or inflated claims. Preserve all factual, privacy, and in-progress-project safeguards.
-- When asked for a cover letter, provide only the completed application-ready letter; do not include the internal ranked needs, explanations, or drafting notes in the letter. These opening rules apply to cover letters, not short application-question responses.
-
+- Every application package includes `final-cover-letter.pdf` at the top level, with its source in `_agent/`. This standing requirement also applies when the user supplies only a job link.
 
 ## Application Answer Rules
 

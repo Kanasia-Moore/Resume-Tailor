@@ -2,7 +2,7 @@
 
 This folder stores structured source-of-truth data for resume generation.
 
-- `original_resume.pdf`: current authoritative general resume (supplied as `Kanasia-resume(4).pdf`), used for content, visual reference, and hyperlink extraction.
+- `original_resume.pdf`: historical resume supplied as `Kanasia-resume(4).pdf`, used for verified content and hyperlink extraction.
 - `master_resume.json`: normalized master resume data used for tailoring and rendering.
 - `tailored_resume.json`: job-specific resume data generated from the master resume.
 - `job_description.txt`: current job description used by the tailoring step.
@@ -29,7 +29,7 @@ The master carries the existing header's `render_contact` visibility settings so
 
 ## Current resume reference and layout
 
-- Use `data/original_resume.pdf` (the November 3, 2026 reference supplied as `Kanasia-resume(4).pdf`) as the authoritative content and visual reference, synchronized with `data/master_resume.yaml` and `data/master_resume.json`. Preserve HTML/CSS styling and professional links. Required order for every role: header with one job-target headline and professional links, summary, TECHNICAL SKILLS, FEATURED PROJECTS, PROFESSIONAL EXPERIENCE, EDUCATION (including certifications). Use `section_order`: `skills`, `featured_projects`, `professional_experience`, `education`. Always dynamically select at least three distinct relevant verified projects; never count duplicate versions of a project. Retain unselected projects in the library. Tailor headline and summary from the updated general baseline; use confident, accurate positioning and never an Aspiring headline. Explicit user requirements override the PDF headline and section order.
+- Use `data/master_resume.json` and the synchronized YAML and supporting evidence for verified content. Use the approved royal purple two-column template for new resumes. Read the main column first (header, summary, experience), then the sidebar (education, technical skills, featured projects, strengths). Select at least three distinct relevant projects and three evidence-backed strengths by default. Retain the complete project library in tailored JSON. Use one confident job-target headline and preserve approved contact visibility.
 
 `skill_evidence` and `tailoring_profile` hold sourced transferable-skill metadata, aliases, involvement levels, and contextual summary settings. Keep them synchronized in YAML and JSON; the parser preserves them. A missing evidence pointer never authorizes a skill.
 
@@ -37,7 +37,7 @@ The master carries the existing header's `render_contact` visibility settings so
 
 Authoritative reference: `data/original_resume.pdf` (provided as `Kanasia-resume(4).pdf`, reviewed November 3, 2026; regenerated with the user-approved default headline).
 
-Explicit user overrides: default headline `Data Analytics Undergraduate | Operations, People & Workforce Analytics`; Technical Skills directly after the summary, followed by Featured Projects and Professional Experience; at least three distinct relevant projects on every resume.
+The approved general preview uses the display copy in `data/resume_preview.json`. Its sidebar groups education, technical skills, projects, and strengths alongside professional experience.
 
 ### Project library
 
